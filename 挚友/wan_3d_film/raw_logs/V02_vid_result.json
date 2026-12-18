@@ -1,0 +1,22 @@
+{
+  "request_id": "9ca44b13-320e-9a5a-95f7-bd19637448b4",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "bbab9a67-133d-41ab-8308-011c3219c312",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:02:11.917",
+    "scheduled_time": "2026-12-17 18:05:16.158",
+    "end_time": "2026-12-17 18:08:14.780",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/02/20261217/cf99eaa7/568400d3e19342a192e34ac7e6845188-metadata_YYBHkizy_0f9f5817bc05.mp4?Expires=1797588493&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=t1f5%2B%2BIg9R%2F7hbMHGa6Dk1mMXLE%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，缓慢贴近的电影弧线推镜：雨夜窗外细雨绵绵，暖黄路灯光轻柔映在林屿清秀的脸庞和细银圆框眼镜镜片上；林屿轻轻晃了一下手中的酒杯，浅抿一口，微微垂眸看向手中亮起的手机屏幕，指尖悬在屏幕上方轻轻敲打又犹豫停住，轻轻叹息一声，自然眨眼，眼底满是温柔隐忍的深情，动作细腻真实、零穿模。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

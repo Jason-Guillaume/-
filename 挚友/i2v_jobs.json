@@ -1,0 +1,162 @@
+[
+  {
+    "clip_id": "CLIP_01",
+    "shot_id": "S04",
+    "time_range": "0:15–0:23",
+    "target_duration_sec": 8,
+    "start_frame_asset": "KEY_01",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Slow gentle push-in. Rain streaks slide smoothly down window glass; Lin Yu subtly blinks, lifts one index finger to gently push the bridge of his round silver glasses, lowers his gaze slightly with a quiet sigh; amber streetlamp bokeh softly shimmers outside. Keep hand-drawn 2D watercolor animation texture intact, zero distortion."
+  },
+  {
+    "clip_id": "CLIP_02",
+    "shot_id": "S10",
+    "time_range": "1:04–1:13",
+    "target_duration_sec": 9,
+    "start_frame_asset": "KEY_02",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Warm sunset breeze gently sways both characters' hair and clothes while golden ginkgo leaves drift lazily across the frame; Su Qing playfully taps a tiny white star onto the polaroid edge with a bright crescent-eye laugh as Lin Yu blinks shyly and smiles softly. Gentle 2D anime frame motion."
+  },
+  {
+    "clip_id": "CLIP_03",
+    "shot_id": "S11",
+    "time_range": "1:13–1:21",
+    "target_duration_sec": 8,
+    "start_frame_asset": "KEY_03",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Soft wisps of steam curl lazily up from the warm milk and oden bowls; Lin Yu gently pushes the paper cup an inch closer while Su Qing places a piece of radish into his bowl with chopsticks and smiles warmly; summer rain patters lightly against the misty window behind."
+  },
+  {
+    "clip_id": "CLIP_04",
+    "shot_id": "S12",
+    "time_range": "1:21–1:29",
+    "target_duration_sec": 8,
+    "start_frame_asset": "KEY_04",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Gentle winter snowflakes drift softly through the warm golden streetlamp halo; Lin Yu finishes tucking his light-gray scarf snug around Su Qing's neck with cute blushing ears trying to hold a pout, while Su Qing laughs happily tugging his cardigan sleeve."
+  },
+  {
+    "clip_id": "CLIP_05",
+    "shot_id": "S14",
+    "time_range": "1:37–1:45",
+    "target_duration_sec": 8,
+    "start_frame_asset": "KEY_06",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Steady autumn rain streams down off the tilted clear umbrella canopy; Su Qing reaches gently upward on tiptoe dabbing a raindrop near Lin Yu's cheek with a soft tissue while Lin Yu holds the umbrella firmly tilted over her, blinking softly in quiet restraint; neon reflections shimmer on wet asphalt."
+  },
+  {
+    "clip_id": "CLIP_06",
+    "shot_id": "S18",
+    "time_range": "2:04–2:09",
+    "target_duration_sec": 5,
+    "start_frame_asset": "KEY_07",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Cold autumn rain falls steadily under the amber streetlamp; Su Qing waves briefly over her shoulder under the clear star-sticker umbrella and jogs smoothly away into the misty street, while Lin Yu remains quietly seated on the left half of the bench as a single wet autumn leaf drifts onto the empty seat beside him."
+  },
+  {
+    "clip_id": "CLIP_07",
+    "shot_id": "S19",
+    "time_range": "2:09–2:15",
+    "target_duration_sec": 6,
+    "start_frame_asset": "KEY_08",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Steady rain falls between foreground and background; across the rain-slicked street under the wide dark-pine-green umbrella, Gu Chuan tenderly finishes adjusting Su Qing's scarf while Su Qing laughs warmly; foreground Lin Yu stands completely still watching silently as rain ripples in street puddles."
+  },
+  {
+    "clip_id": "CLIP_08",
+    "shot_id": "S20",
+    "time_range": "2:15–2:22",
+    "target_duration_sec": 7,
+    "start_frame_asset": "KEY_09",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Rain streaks trickle slowly down the convenience store window behind them; Gu Chuan bows politely with a gentle sincere smile, smoothly setting the neatly folded clear umbrella and warm coffee cup down on the wooden bar; Lin Yu looks up and gives a calm polite nod."
+  },
+  {
+    "clip_id": "CLIP_09",
+    "shot_id": "S25",
+    "time_range": "2:48–2:56",
+    "target_duration_sec": 8,
+    "start_frame_asset": "KEY_11A",
+    "end_frame_asset": "KEY_11B",
+    "mode": "start_end_frame",
+    "motion_prompt": "START-TO-END TRANSITION: Outside the rain-streaked glass, Su Qing starts smiling warmly reaching toward Gu Chuan's arm, then her eyes abruptly catch Lin Yu's gaze through the wet glass—her reaching hand FREEZES mid-air and pulls half an inch back toward her coat cuff as her expression shifts into flustered, guilty apology. Subtle passing car warm light sweeps gently across the raindrop glass."
+  },
+  {
+    "clip_id": "CLIP_10",
+    "shot_id": "S28",
+    "time_range": "3:10–3:16",
+    "target_duration_sec": 6,
+    "start_frame_asset": "KEY_12A",
+    "end_frame_asset": "KEY_12B",
+    "mode": "start_end_frame",
+    "motion_prompt": "START-TO-END TRANSITION: Soft golden passing headlight sweeps gently across Lin Yu's glasses lenses; the quiet heaviness melts completely from his eyes as he slowly lifts his right hand near the rain-beaded glass and gives an open, relaxed, genuinely warm farewell wave and liberating smile."
+  },
+  {
+    "clip_id": "CLIP_11",
+    "shot_id": "S32",
+    "time_range": "3:28–3:31",
+    "target_duration_sec": 3,
+    "start_frame_asset": "KEY_13",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Crisp macro close-up in bright warm-white room light: Lin Yu's calm steady fingers smoothly and cleanly peel the curled tiny white-star sticker completely off the curved white umbrella handle in one gentle decisive motion."
+  },
+  {
+    "clip_id": "CLIP_12",
+    "shot_id": "S33",
+    "time_range": "3:31–3:40",
+    "target_duration_sec": 9,
+    "start_frame_asset": "KEY_14",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Smooth side-tracking shot following Lin Yu walking steadily across the rain-slicked neon crosswalk; he subtly adjusts his clean bare transparent umbrella so it stays perfectly centered over both dry shoulders, rain beading smoothly off the clear canopy, his expression peaceful and resolute."
+  },
+  {
+    "clip_id": "CLIP_13",
+    "shot_id": "S35",
+    "time_range": "3:48–3:57",
+    "target_duration_sec": 9,
+    "start_frame_asset": "KEY_15A",
+    "end_frame_asset": "KEY_15B",
+    "mode": "start_end_frame",
+    "motion_prompt": "START-TO-END TRANSITION: Post-rain mist shimmers softly under the warm amber streetlamp; Lin Yu's raised hand pauses respectfully 1cm before Su Qing's hair, gestures kindly toward her slightly skewed scarf, then lowers smoothly as he steps half a pace back with a calm accepting smile and gentle farewell nod; teary-eyed Su Qing touches her scarf and nods gratefully while distant Gu Chuan waits calmly."
+  },
+  {
+    "clip_id": "CLIP_14",
+    "shot_id": "S38",
+    "time_range": "4:15–4:26",
+    "target_duration_sec": 11,
+    "start_frame_asset": "KEY_16",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Extreme slow-motion poetic close-up: silver moonlight shimmers softly on Lin Yu's glasses; a SINGLE luminous clear raindrop rolls slowly and gracefully down the outside of his round lens like an unshed tear; Lin Yu peacefully closes his eyes for a deep steady breath, then opens them clear and serene."
+  },
+  {
+    "clip_id": "CLIP_15",
+    "shot_id": "S40",
+    "time_range": "4:38–4:50",
+    "target_duration_sec": 6,
+    "start_frame_asset": "KEY_17",
+    "end_frame_asset": null,
+    "mode": "single_start_frame",
+    "motion_prompt": "Radiant spring morning dust motes float in golden sunbeams inside the bright convenience store; Lin Yu smiles warmly bending gently to hand the pastel yogurt bottle down into the delighted tiny girl's outstretched hands while the silver paper-airplane charm on his canvas tote glints lightly."
+  },
+  {
+    "clip_id": "CLIP_16",
+    "shot_id": "S41",
+    "time_range": "4:50–5:03",
+    "target_duration_sec": 13,
+    "start_frame_asset": "KEY_18A",
+    "end_frame_asset": "KEY_18B",
+    "mode": "start_end_frame",
+    "motion_prompt": "START-TO-END TRANSITION: Early-spring sunrise breeze sways tender green plane-tree leaves; Lin Yu walks right beneath the glowing vintage streetlamp, and right on the beat the overhead amber lamp bulb snaps cleanly OFF; Lin Yu pauses, looks up at the unlit lamp and the vast rose-gold dawn sky with a bright amused, completely healed smile while his bangs ruffle gently and the crisp morning star twinkles high above."
+  }
+]

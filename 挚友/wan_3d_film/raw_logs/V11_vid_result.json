@@ -1,0 +1,22 @@
+{
+  "request_id": "9420119f-b00d-976d-9dd0-e5fd807c41d6",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "f220773b-a55d-4d07-a531-0d6fa8774620",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:15:06.343",
+    "scheduled_time": "2026-12-17 18:17:24.230",
+    "end_time": "2026-12-17 18:20:04.569",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/86/20261217/cf99eaa7/28f793bae8604c35805dc3ae1311629f-metadata_awYcMM64_d772c45f0851.mp4?Expires=1797589202&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=H2YTim6VzIe%2BxXGPdO5IGqo7VfI%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，极具电影张力的缓慢推近特写镜头：窗外雨滴不断滑落，林屿静静低垂视线盯着温热的茶面，喉结极轻地滚动了一下，慢慢眨了眨眼将眼底微微泛起的水光压回心底，随后抬起头对着画面外礼貌而平静地轻轻点了点头，露出一个克制体面、让人瞬间破防的温柔浅笑，全程细腻真实。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "request_id": "d6810c46-8195-9aec-960f-d42a597e7373",
+  "model": "wan2.7-image-pro",
+  "output": {
+    "task_id": "eee67a8a-652d-436f-96bf-a7fc60eee623",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 17:54:24.767",
+    "scheduled_time": "2026-12-17 17:54:24.826",
+    "end_time": "2026-12-17 17:54:37.083",
+    "choices": [
+      {
+        "message": {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "image",
+              "image": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/db/20261217/c866f433/46186bcd-e920-46c4-a5d6-da14cc56f481_0.png?Expires=1797587675&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=JVpUb0ZtgpPv1CKN7LdI4Pqh7KY%3D"
+            }
+          ]
+        },
+        "finish_reason": "stop"
+      }
+    ],
+    "finished": true
+  },
+  "usage": {
+    "image_count": 1,
+    "input_tokens": 9782,
+    "output_tokens": 2,
+    "total_tokens": 9784,
+    "size": "1280*720"
+  }
+}

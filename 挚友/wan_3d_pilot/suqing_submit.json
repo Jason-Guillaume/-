@@ -1,0 +1,10 @@
+{
+  "endpoint": "/api/v1/services/aigc/image-generation/generation",
+  "resp": {
+    "output": {
+      "task_id": "9775a6a6-502c-4746-bb61-1e24a184cc46",
+      "task_status": "PENDING"
+    },
+    "request_id": "ec03651c-18f8-96a9-acab-69d162258276"
+  }
+}

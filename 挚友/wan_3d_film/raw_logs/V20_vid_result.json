@@ -1,0 +1,22 @@
+{
+  "request_id": "f0a1ef07-1d6c-97a0-a973-d7bcc2f8c1e7",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "46426790-800c-4cca-b97c-c1dca6f5d3c7",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:27:52.605",
+    "scheduled_time": "2026-12-17 18:28:51.510",
+    "end_time": "2026-12-17 18:31:42.644",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/28/20261217/cf99eaa7/4365e34d85be4f62ae72d8dbd65d5e00-metadata_Kmy3LEPg_f366e00e25c1.mp4?Expires=1797589900&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=lw%2FtR%2BlGW%2B74C317YkT%2BXWw68vg%3D",
+    "orig_prompt": "顶级现代都市东方美型3D动画电影质感，晴朗干燥无雨，轻快明朗的电影跟拍推镜：沐浴在春日明媚金色朝阳里的林屿换上清爽浅蓝牛仔夹克，手握冰美式步伐轻盈从容地走在干爽洁净的阳光林荫大道上，微风轻扬他的栗色刘海与衣角，粉白春日花瓣在身旁轻轻飘落；他自然眨眼，嘴角扬起发自内心轻松温暖的笑意，自在明媚。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

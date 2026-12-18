@@ -1,0 +1,22 @@
+{
+  "request_id": "602658bb-1779-9c09-80f0-66993eeed0d3",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "2b9dc7b5-d301-4a58-ac46-bb2a24c2489f",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:21:57.559",
+    "scheduled_time": "2026-12-17 18:22:51.588",
+    "end_time": "2026-12-17 18:25:29.915",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/b9/20261217/cf99eaa7/8586f092e36a4d89827eab6fe4f5d38c-metadata_RDGTDwVQ_8aef3883da7b.mp4?Expires=1797589527&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=uo13KPY8b2JEvvI%2BySf4z9skyEs%3D",
+    "orig_prompt": "顶级现代都市东方美型3D动画电影质感，全片情绪爆发点的电影级缓慢环绕推进镜头：左侧07号路灯金色光柱穿透细雨洒在两人身上，林屿撑着透明伞大方而温柔地笑着，将小小奶油色星星祝福礼盒稳稳递到苏晴手中，眼神澄澈温暖没有一丝纠缠与哀怨；苏晴双手接过礼盒，清澈琥珀双眸微微泛红含着晶莹泪光，唇角扬起感激又动容的笑容，雨滴从透明伞檐滑落闪烁金光。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

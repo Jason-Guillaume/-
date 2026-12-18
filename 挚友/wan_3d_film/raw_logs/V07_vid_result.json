@@ -1,0 +1,22 @@
+{
+  "request_id": "8b4f8a47-486e-991a-9550-fa5911c57e0e",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "c289d099-b937-41bb-a48a-9b83d587118c",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:08:44.378",
+    "scheduled_time": "2026-12-17 18:11:29.576",
+    "end_time": "2026-12-17 18:14:41.437",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/d0/20261217/cf99eaa7/56dc9a13abe949e99717b75ab0f8268c-metadata_CZmW0EuT_060d2b027a26.mp4?Expires=1797588879&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=ryXIsjBCGYAS%2Bw9%2FEACG4xS3nQk%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，轻柔缓慢的电影横向滑轨镜头：温馨暖灯下的咖啡馆窗边，苏晴眉眼弯弯笑着将小蛋糕盘子轻推给林屿，指尖轻点桌面俏皮聊天，长发在暖光中泛着焦糖柔光；林屿嘴角一直挂着温柔纵容的浅笑，自然眨眼轻点下头，目光始终专注停留在她脸上，随后微微垂眸看了一眼桌上的咖啡杯，藏起心底那一丝克制与酸涩。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

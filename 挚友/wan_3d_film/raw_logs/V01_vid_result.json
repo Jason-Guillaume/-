@@ -1,0 +1,22 @@
+{
+  "request_id": "78bf3022-7bcf-9e4b-a484-45c89395ebad",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "e3ec0cfd-5043-4df4-ba85-b8450b919272",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:02:11.908",
+    "scheduled_time": "2026-12-17 18:02:11.991",
+    "end_time": "2026-12-17 18:05:12.219",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/37/20261217/cf99eaa7/b6550faf83b44eb982143bb897961822-metadata_9ZaPPQDa_0755cb58035d.mp4?Expires=1797588310&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=OUtHvs95vgeG7bicIB60zJGKNuo%3D",
+    "orig_prompt": "顶级现代都市东方美型3D动画电影实拍质感，纯粹无人物空镜的极度缓慢沉静推进镜头：深夜细雨不断斜落打在卧室玻璃窗上，几道晶莹水痕顺着玻璃缓缓滑落；窗外孤零零的复古07号路灯散发出温暖琥珀色光晕在细雨中微微呼吸，湿润路面金色倒影轻轻摇曳；镜头缓慢推进至窗边空无一人的木桌，银色星星钥匙扣泛着微光，桌上手机屏幕柔和亮起微弱蓝白光。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

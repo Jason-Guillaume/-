@@ -1,0 +1,22 @@
+{
+  "request_id": "dc48d9ea-1330-920f-b035-2d00b8dd6435",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "627cba0d-4fb7-40be-b8fa-a775bd6536f3",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:11:59.381",
+    "scheduled_time": "2026-12-17 18:14:41.523",
+    "end_time": "2026-12-17 18:17:24.142",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/35/20261217/cf99eaa7/35049e764981477cac594570a1b07d86-metadata_t8UEydOZ_24d06c9af339.mp4?Expires=1797589042&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=mKHCztwBkShw3Ef3nCeI%2BMqqAd0%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，缓慢平移切换焦点的电影长镜头：深秋冷雨淅淅沥沥落下，街对面暖光中，高大温柔的顾川稳稳举着深绿长柄伞护住苏晴，轻柔抬手替她拂去肩头雨丝，苏晴含笑抬头望向顾川、眼神充满信任与喜悦；镜头缓缓移焦回近景透明伞下的林屿，林屿握伞的手微微一紧，透过镜片安静凝视这一幕，神情由微怔缓缓转为沉默克制。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

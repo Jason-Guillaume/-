@@ -1,0 +1,22 @@
+{
+  "request_id": "c38eeb59-c4af-9174-9653-57f51e9f4a63",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "8dad5540-a3a2-4255-8272-334efd899d4c",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:08:22.933",
+    "scheduled_time": "2026-12-17 18:08:32.405",
+    "end_time": "2026-12-17 18:11:53.278",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/5b/20261217/cf99eaa7/b351cc82d62641bda88870461a6d77a3-metadata_i8fOWojE_6f4e1c2c1277.mp4?Expires=1797588711&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=95zK1faP06L1U%2FtRyIdF9KvE%2BoQ%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，电影级缓慢推近环绕镜头：傍晚细雨飘落，晶莹雨滴从透明伞檐滑落闪烁金光；苏晴双手捧着冒着细腻热气的纸杯咖啡，自然眨眼露出明媚甜美的笑意，微卷长发随夜风轻轻拂动；林屿温柔含笑低头凝望她，右手又悄悄把透明雨伞往她肩头轻轻倾过一寸，眼眸满是藏不住的温柔与守护，动作流畅零穿模。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

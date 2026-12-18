@@ -1,0 +1,1142 @@
+{
+  "project": "《挚友 · 路灯熄灭在天亮之前》（路线A：混合真动画流）",
+  "pipeline": "GPT-Image-2.6-Sunburst (60 assets) + 16 I2V Hero Acting Clips + Remotion 60fps UI/2.5D Composite",
+  "model": "gpt-image-2.6-sunburst",
+  "base_url": "https://mengmaai.pro/v1",
+  "budget_cap_calls": 100,
+  "planned_initial_calls": 60,
+  "already_completed_assets": 5,
+  "remaining_planned_calls": 55,
+  "assets": [
+    {
+      "id": "REF_01",
+      "phase": 1,
+      "category": "角色参考表",
+      "name": "主角·林屿(阿屿)三造型与表情基准表",
+      "endpoint": "generations",
+      "ref_images": [],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "ALL"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Character design turnaround and expression sheet on a clean pure white background for a gentle young East Asian man named Lin Yu (20 to 26 years old). Fluffy soft dark-brown short hair with light wispy bangs, thin round silver wire-rimmed glasses, warm restrained eyes. Left to right show THREE full-body standing outfit variants in consistent proportions: (1) College era: soft light-gray pullover hoodie over white tee, dark-gray casual pants, sneakers; (2) Working era (main outfit): cozy warm beige (#F4ECE1) knit open cardigan over crisp white cotton tee, muted slate-blue chinos, soft off-white canvas tote bag slung on shoulder with a tiny slightly yellowed vintage amber streetlamp acrylic charm hanging on the strap; (3) Spring epilogue era: fresh pale misty-blue denim jacket over white tee, beige trousers, same canvas tote bag now carrying a shiny miniature silver paper-airplane metal charm. Along the bottom row show four bust-up expression icons: warm gentle smile, shy watercolor cheek blush, restrained bittersweet glance pushing glasses bridge with one finger, serene relieved smile."
+    },
+    {
+      "id": "REF_02",
+      "phase": 1,
+      "category": "角色参考表",
+      "name": "挚友·苏晴(晴子)双时期造型与表情基准表",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "ALL"
+      ],
+      "prompt": "Match the exact 2.5-to-3-head-tall Q-version healing watercolor and warm dark-brown (#4A3B32) colored-pencil art style, line weight, and paper texture of the reference image, creating a NEW character design sheet on a clean pure white background for a bright, kind young East Asian woman named Su Qing (20 to 26). Warm chestnut-brown collarbone-length layered hair, bright crescent-shaped smiling eyes, wearing a tiny delicate silver four-pointed star stud earring on her left ear. Show TWO full-body standing outfit variants side by side: (1) College era: playful half-up top bun, soft butter-yellow (#FBE08A) knit sweater under a denim pinafore skirt, canvas shoes; (2) Working era (main outfit): soft low ponytail or loose chestnut hair, butter-yellow knit sweater, warm caramel short trench coat, light plaid scarf, small apricot crossbody bag with tiny tassel. Bottom row shows four bust-up expressions: radiant laughing crescent eyes, cute surprised blink, awkward guilty flustered expression biting lip slightly, soft teary-eyed grateful smile. STRICT RULE: NO TEXT, NO LABELS, NO LETTERS anywhere."
+    },
+    {
+      "id": "REF_03",
+      "phase": 1,
+      "category": "角色参考表",
+      "name": "正牌恋人·顾川造型与表情基准表",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_02"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S19",
+        "S20",
+        "S23",
+        "S24",
+        "S25",
+        "S27",
+        "S35",
+        "S37"
+      ],
+      "prompt": "Match ONLY the soft hand-drawn watercolor wash, warm dark-brown (#4A3B32) colored-pencil outline feel, and delicate paper texture of the reference image, creating a NEW character design sheet on a clean pure white background for a mature, warm, gentlemanly 27-year-old East Asian man named Gu Chuan. CRITICAL DISTINCTION: He wears NO GLASSES AT ALL (completely bare eyes, never eyeglasses), has neat straight sleek side-parted jet-black/charcoal short hair (NOT fluffy, NOT wavy, NOT curly), clean defined eyebrows, slightly taller mature build, and calm warm curved eyes. Show TWO full-body views wearing a tailored deep-navy (#2C3E55) mid-length wool trench coat, light-gray cashmere scarf, dark trousers, dark brown leather casual shoes: (1) front standing pose holding a neatly rolled wide dark-pine-green (#2F5249) wooden-handle umbrella; (2) three-quarter polite slight-bow pose holding the wide dark-pine-green umbrella open overhead. Bottom row shows three bust-up expressions (all WITHOUT glasses): calm sincere smile, attentive gentle listening gaze, softly apologetic polite nod. STRICT RULE: NO GLASSES, NO TEXT, NO LABELS, NO LETTERS anywhere."
+    },
+    {
+      "id": "REF_04",
+      "phase": 1,
+      "category": "角色参考表",
+      "name": "全片三时段色板与水彩纸纹母板",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "ALL"
+      ],
+      "prompt": "Using the exact soft hand-drawn watercolor wash, warm dark-brown (#4A3B32) colored-pencil outline feel, and delicate cold-press watercolor paper grain from the reference image, create a clean three-panel horizontal atmospheric environment lighting color-script sheet with NO characters and NO text: Left panel (Warm Memory Era): golden-hour peach and honey ginkgo warmth (#FFF3D6, #FBE08A, #F2A679), soft backlit sunbeams; Center panel (Autumn Rainy Night Reality): melancholic muted slate-blue rain night (#2B3A4E, #6E8299) punctuated by a single cozy amber vintage streetlamp halo (#F6C667); Right panel (Spring Dawn Epilogue): airy translucent rose-gold and pale sky-blue sunrise (#FFFDF5, #B8DCF2, #FFE2B0) with fresh tender green leaves. NO characters, NO letters, NO numbers."
+    },
+    {
+      "id": "BG_01",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L1 临窗卧室·深秋雨夜(关主灯)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S01",
+        "S04",
+        "S07"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Match the center rainy-night watercolor palette and paper texture of the reference. Empty cozy sixth-floor rented bedroom interior at late autumn rainy night, main ceiling light OFF, only a small warm-amber desk lamp glowing softly on the left wooden desk edge. Large window occupies center-right, streaked with soft translucent raindrops; through the rain-speckled glass looking slightly downward at the quiet dark street below, one solitary vintage streetlamp emits a fuzzy warm-yellow (#F6C667) halo beside a tiny quiet bus stop. Upper-left wall shows an empty clean wooden high shelf. Cool dusty slate-blue shadows (#2B3A4E), no characters, no people, no text."
+    },
+    {
+      "id": "BG_02",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L1 临窗卧室·清醒亮灯版(含玄关门)",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_01",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S31",
+        "S32"
+      ],
+      "prompt": "Keep the exact same bedroom architecture, window placement, wooden desk, and high wall shelf from the first reference image, but turn the warm-white ceiling room light FULLY ON so the entire room looks clear, bright, neat, and awake. Dark rainy night still visible outside the window, warm clean indoor illumination, slightly wider framing hinting at a clean wooden apartment exit door on the far right edge. Keep watercolor paper grain and dark-brown lineart. Empty room, no characters, no text."
+    },
+    {
+      "id": "BG_03",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L1 临窗卧室·冬日薄霜窗景(跨季叠化中帧)",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_01",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S39"
+      ],
+      "prompt": "Lock the EXACT same camera angle, window frame, wooden desk, and upper wall shelf as the first reference image (BG_01), transforming the season into a quiet overcast winter morning: delicate pale frost crystals around the window edges, a light dusting of soft white snow resting on the exterior window ledge and bare tree twigs outside, serene pale silver-blue daylight filling the tidy room, desk lamp turned off. Empty room, no characters, no text."
+    },
+    {
+      "id": "BG_04",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L1 临窗卧室·初春晴朗清晨(白纱帘与新芽)",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_01",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S39"
+      ],
+      "prompt": "Lock the EXACT same camera angle, window frame, wooden desk, and upper wall shelf as the first reference image (BG_01), transforming the season into a luminous early spring morning matching the right panel of REF_04: fresh tender green spring leaves visible outside the open-feeling sunlit window, translucent white sheer curtain gently billowing inward in morning breeze, radiant white-gold sunbeams flooding across the wooden desk, a small ceramic pot with a fresh green sprout and an open blank sketchbook on the desk, and a tidy sealed kraft box resting peacefully in morning sun on the high wall shelf. Empty room, no characters, NO text or calendar numbers."
+    },
+    {
+      "id": "BG_05",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L2 梧桐三路07号路灯站·冬夜暖雪(回忆版)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S12",
+        "S15"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Match the warm storybook watercolor aesthetic of the reference. Empty nostalgic old-town neighborhood bus stop on a quiet winter evening with gentle tiny snowflakes drifting in the air. On center-left stands a tall classic curved-neck vintage iron streetlamp glowing with a rich golden-amber halo (#F6C667); beside it a simple wooden bus-stop bench and a clean blank vintage bus-sign post (completely blank sign face, NO text). In the warm soft-focus background, cozy residential apartment buildings show a few glowing warm-orange third-floor windows behind winter plane-tree branches. Empty street, no characters, NO letters or numbers."
+    },
+    {
+      "id": "BG_06",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L2 梧桐三路07号路灯站·深秋冷雨夜(现实版)",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_05",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S01",
+        "S16",
+        "S18",
+        "S35",
+        "S38"
+      ],
+      "prompt": "Lock the EXACT same bus stop layout, vintage streetlamp pole, wooden bench, blank bus sign, and background buildings as BG_05, transforming it into a melancholic late-autumn rainy night matching the center palette of REF_04: no snow, cold steady rain atmosphere, wet dark glistening asphalt mirroring the solitary warm-amber (#F6C667) glow of the vintage streetlamp, muted slate-blue (#2B3A4E) shadows, a couple of wet curled autumn plane-tree leaves resting on the right half of the empty wooden bench. No characters, NO text or numbers."
+    },
+    {
+      "id": "BG_07",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L2 梧桐三路07号路灯站·初春清晨晴空(灯灭+启明星)",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_05",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S41",
+        "S42"
+      ],
+      "prompt": "Keep the same bus stop and vintage iron streetlamp pole design from BG_05, pulled slightly wider and tilted subtly upward to reveal an expansive breathtaking early-spring sunrise sky matching the right panel of REF_04: CRITICAL: the vintage streetlamp glass bulb is COMPLETELY TURNED OFF (unlit clear glass in daylight, NO yellow lamp glow). Fresh tender spring-green plane-tree buds frame the edges; warm rose-gold sunrise light breaks above distant rooftops, and high in the clear pale sky-blue upper-right heavens shines one crisp, delicate gleaming morning star (Venus) with subtle soft sparkle. Empty street, no characters, NO text or numbers."
+    },
+    {
+      "id": "BG_08",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L3 星光便利店·暖橙夏夜窗边吧台(回忆版)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S11"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Match the warm comforting watercolor aesthetic of REF_04. Interior of a cozy 24-hour neighborhood corner convenience store at rainy summer night, viewed diagonally toward a large floor-to-ceiling glass window with a warm wooden window-bar counter and two simple wooden high stools. Soft warm amber-orange interior glow, faint condensation mist on the glass, soft golden bokeh street lights outside in summer rain, clean stylized product shelves softly blurred in side foreground. Empty interior, no characters, NO text or signage."
+    },
+    {
+      "id": "BG_09",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L3 星光便利店·深秋雨夜冷暖玻璃(现实版)",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_08",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S20",
+        "S22",
+        "S23",
+        "S24",
+        "S27",
+        "S28",
+        "S34"
+      ],
+      "prompt": "Lock the EXACT same convenience store window counter, stools, glass door, and layout as BG_08, shifting the mood to a quiet late-autumn rainy evening matching the center palette of REF_04: desaturated cool muted indoor lighting, heavy clear raindrops and vertical rain streaks running down the large glass pane, outside under the storefront eave is a dark cool slate-blue rainy street with soft distant warm streetlamp bokeh. Empty store, no characters, NO text or signage."
+    },
+    {
+      "id": "BG_10",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L3 星光便利店·初春阳光清晨版",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_08",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S40"
+      ],
+      "prompt": "Lock the EXACT same convenience store interior, glass window, wooden counter, and bright beverage shelves as BG_08, transforming it into a radiant crisp early-spring morning matching the right panel of REF_04: clean sparkling dry glass, diagonal shafts of golden-white morning sunlight streaming across the wooden bar and floor, fresh airy creamy-white and pale-blue tones, cheerful tidy shelves with colorful blank pastel drink cartons. Empty store, no characters, NO text."
+    },
+    {
+      "id": "BG_11",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L4 老校区银杏天台与蜜桃夕阳",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S10",
+        "S13",
+        "S38"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Match the left warm-memory palette of REF_04. Nostalgic university campus rooftop overlooking golden autumn ginkgo trees and a dreamy peach-gold and soft azure sunset sky. Simple weathered wire-mesh rooftop railing along the lower-mid foreground, scattered golden fan-shaped ginkgo leaves drifting in a gentle breeze, luminous warm watercolor backlight glow. Empty rooftop, no characters, no text."
+    },
+    {
+      "id": "BG_12",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L5 俯拍木质书桌台·暗夜台灯底图",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S02",
+        "S08",
+        "S09"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Direct 90-degree top-down flat-lay background of a cozy warm-grained light-oak wooden desk surface at rainy night. A soft warm amber pool of light from an off-screen desk lamp illuminates the upper-left corner, fading gently into cool muted slate-blue evening shadows toward the lower-right. Completely clear empty table surface ready for compositing props on top. Subtle watercolor paper texture, NO objects, NO text."
+    },
+    {
+      "id": "BG_13",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L5 俯拍木质书桌台·清醒暖白顶光底图",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_12",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S30",
+        "S31"
+      ],
+      "prompt": "Lock the EXACT same 90-degree top-down wooden desk grain texture as BG_12, but illuminated evenly and clearly by bright clean warm-white overhead room light, eliminating moody dark shadows so the desk feels awake, crisp, and serene for packing keepsakes. Completely clear empty table surface, NO objects, NO text."
+    },
+    {
+      "id": "BG_14",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L7 老城区梧桐十字路口斑马线·雨夜版",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S14",
+        "S19",
+        "S33",
+        "S37"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Match the center rainy-night palette of REF_04. Cinematic wide-angle view of an old-town plane-tree street intersection crosswalk on a wet autumn rainy night. Clean white zebra-crossing stripes stretch across dark rain-slicked asphalt that mirrors soft blurry warm storefront glows and distant traffic lights. Muted slate-blue night sky, rain-heavy plane trees lining the sidewalks, gentle puddles near the curb. Empty intersection, no pedestrians, no cars close up, NO text or signs."
+    },
+    {
+      "id": "BG_15",
+      "phase": 2,
+      "category": "复用纯背景",
+      "name": "L7 梧桐朝阳宽阔大道·初春清晨全景",
+      "endpoint": "edits",
+      "ref_images": [
+        "BG_14",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "high",
+      "shots": [
+        "S42"
+      ],
+      "prompt": "Transform the exact same old-town plane-tree avenue and crosswalk from BG_14 into a wide, luminous early-spring sunrise morning matching the right panel of REF_04: fresh sunlit green plane-tree leaves arching overhead, dry clean pavement bathed in long warm golden morning rays, the upper 45% of the frame opens into a vast serene pale-blue and rose-gold dawn sky leaving clean uncluttered negative space for film title credits. Empty peaceful avenue, no characters, NO text."
+    },
+    {
+      "id": "PRP_01",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "3% 梅子果酒罐(凝露半开·无字留白)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S02"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated single prop on transparent background: a cute hand-drawn slim aluminum low-alcohol plum fruit wine can, opened pull-tab, pale sage-green and soft honey-amber watercolor gradient body with tiny cool condensation water droplets and a tiny minimalist plum fruit icon. Clean blank label band with ABSOLUTELY NO TEXT OR NUMBERS. Slight three-quarter top angle."
+    },
+    {
+      "id": "PRP_02",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "牛皮纸票根手账本(合上微露空白票根)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S02",
+        "S09",
+        "S30"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated single prop on transparent background, direct top-down flat-lay view: a thick lovingly used kraft-paper hardcover scrapbook journal with softly worn rounded edges, bound with a subtle linen spine, one blank cream vintage movie ticket stub peeking halfway out of the right page edge. Keep the kraft cover and peeking ticket COMPLETELY BLANK with NO TEXT, NO DATES, NO NUMBERS."
+    },
+    {
+      "id": "PRP_03",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "摊开的手账内页(空白拍立得与银杏叶拼贴)",
+      "endpoint": "edits",
+      "ref_images": [
+        "PRP_02",
+        "REF_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S09",
+        "S10",
+        "S13",
+        "S15"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated prop on transparent background, direct top-down flat-lay view: the open double-page spread of the kraft-paper journal from PRP_02. Cream textured pages decorated with pastel washi masking tape, a pressed golden ginkgo leaf, two tilted blank-white instant photo frames, and two pastel blank stub shapes; right page mostly clean blank cream paper. STRICT RULE: NO TEXT, NO HANDWRITING, NO NUMBERS anywhere."
+    },
+    {
+      "id": "PRP_04",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "贴星星贴纸的透明长柄伞(撑开态)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S10",
+        "S14",
+        "S18"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated prop on transparent background: an open clear translucent Japanese-style vinyl long-handle umbrella with slender silver ribs, delicate watercolor sky reflections and small clear raindrops on the canopy, white curved plastic handle featuring one tiny charming hand-drawn white star sticker near the grip. Clean alpha cutout, NO text."
+    },
+    {
+      "id": "PRP_05",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "折叠极其工整的透明长柄伞(带星星贴纸)",
+      "endpoint": "edits",
+      "ref_images": [
+        "PRP_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S20",
+        "S21",
+        "S23"
+      ],
+      "prompt": "Match the exact clear translucent vinyl long-handle umbrella and tiny white star sticker on the curved white handle from PRP_04, now CLOSED, rolled impeccably neat and tight with its clear snap strap fastened cleanly, lying horizontally at a slight gentle diagonal on a transparent background. Watercolor colored-pencil style, NO text."
+    },
+    {
+      "id": "PRP_07",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "泛黄旧小路灯亚克力包挂",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S02",
+        "S30"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated cute prop on transparent background: a small nostalgic slightly yellowed clear acrylic keychain charm shaped like a tiny vintage warm-yellow glowing streetlamp, attached to a worn brass lobster clasp ring. Centered clean cutout, NO text."
+    },
+    {
+      "id": "PRP_08",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "崭新银色小纸飞机金属包挂",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S40",
+        "S41"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated cute prop on transparent background: a brand-new sleek bright silver metal keychain charm shaped like a graceful origami paper airplane catching soft golden morning light highlights, with a shiny silver ring clasp. Clean cutout, NO text."
+    },
+    {
+      "id": "PRP_09",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "星光便利双杯热饮(黑咖啡+空白套温牛奶)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S11"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated prop pair on transparent background: two cozy convenience-store paper hot drink cups standing side by side with white snap lids, smooth blank kraft cardboard heat sleeves, and gentle wisps of warm watercolor steam curling upward. CRITICAL: Both cardboard sleeves must be COMPLETELY BLANK with NO drawings, NO smiley faces, NO text."
+    },
+    {
+      "id": "PRP_10",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "星光便利单杯空白瓦楞套热饮",
+      "endpoint": "edits",
+      "ref_images": [
+        "PRP_09"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S20",
+        "S22",
+        "S34",
+        "S40"
+      ],
+      "prompt": "Match the exact cozy hand-drawn watercolor style of PRP_09 on a transparent background: a SINGLE warm takeaway paper coffee cup with white lid and clean unadorned beige corrugated kraft sleeve, delicate faint steam wisp above. COMPLETELY BLANK sleeve, NO logo, NO text."
+    },
+    {
+      "id": "PRP_11",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "敞开的牛皮纸收纳盒(俯拍空盒)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S30"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated prop on transparent background, direct top-down view: a clean tidy open square kraft-paper keepsake storage box with its four top flaps folded open outward, empty warm cardboard interior ready to hold keepsakes. Clean edges, NO text or barcodes."
+    },
+    {
+      "id": "PRP_12",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "封好米白胶带的牛皮纸收纳盒(右上角空白便签)",
+      "endpoint": "edits",
+      "ref_images": [
+        "PRP_11"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S31",
+        "S39"
+      ],
+      "prompt": "Match the exact kraft cardboard keepsake box from PRP_11 on a transparent background, now neatly CLOSED in slight three-quarter perspective, sealed straight across the center seam with one neat strip of cream-white masking tape, and one small square pale-yellow sticky note stuck cleanly at the top-right corner of the lid. CRITICAL: The yellow sticky note must be COMPLETELY BLANK with NO handwriting or text."
+    },
+    {
+      "id": "PRP_13",
+      "phase": 2,
+      "category": "透明底道具",
+      "name": "十颗小星星集点卡(无字)+银杏叶书签",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_04"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S30"
+      ],
+      "prompt": "2D healing hand-drawn Japanese-Chinese indie animated short film illustration, 2.5-to-3-head-tall adorable Q-version chibi proportions, soft translucent watercolor washes with delicate warm dark-brown (#4A3B32) colored-pencil lineart, subtle cold-press watercolor paper grain texture, gentle cinematic lighting, emotionally restrained and refined adult healing aesthetic. STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Isolated pair of small flat-lay keepsakes on transparent background: (1) a cute cream loyalty punch card featuring a neat 2x5 grid of ten tiny hand-stamped golden stars (ZERO text, ZERO letters); (2) a delicate laminated golden autumn ginkgo leaf bookmark with a short beige silk tassel. Clean cutout, NO text."
+    },
+    {
+      "id": "CHR_01",
+      "phase": 3,
+      "category": "透明底人物",
+      "name": "阿屿·窗边微醺侧影(支腮垂眸)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S04",
+        "S07"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Transparent background PNG cutout of Lin Yu (working-era warm beige cardigan over white tee, thin round silver glasses). Waist-up three-quarter side view resting his chin gently on one hand, faint soft watercolor peach blush across cheeks and ear tips from light tipsiness, looking softly down and outward with quiet restrained longing. Soft cool-blue rim light on hair edge."
+    },
+    {
+      "id": "CHR_02",
+      "phase": 3,
+      "category": "透明底人物",
+      "name": "阿屿·路灯下静立目送背影(斜背帆布包)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S15",
+        "S16",
+        "S19"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Transparent background PNG cutout of full-body Lin Yu (warm beige knit cardigan, slate chinos, off-white canvas tote bag with tiny yellow streetlamp acrylic charm hanging on strap). Three-quarter rear view standing still and watching gently into the distance, soft warm amber rim glow kissing his shoulders and hair."
+    },
+    {
+      "id": "CHR_04",
+      "phase": 3,
+      "category": "透明底人物",
+      "name": "阿屿·便利店独坐握热杯(体面温和微笑)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "PRP_10"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S20",
+        "S23",
+        "S24"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Transparent background PNG cutout of waist-up seated Lin Yu in warm beige cardigan and round silver glasses, three-quarter front view wrapping both gentle hands around a single blank kraft-sleeve paper coffee cup (matching PRP_10), showing a polite, composed, quietly bittersweet smile. NO text on cup."
+    },
+    {
+      "id": "CHR_08",
+      "phase": 3,
+      "category": "透明底人物",
+      "name": "阿屿·告别步出光圈背影(挺拔不回头)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S37",
+        "S38"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Transparent background PNG cutout of full-body Lin Yu (warm beige cardigan, slate pants, canvas tote without old lamp charm), pure rear walking pose mid-stride stepping calmly straight ahead with upright, light, unburdened posture, closed clear umbrella at side, looking forward without turning back."
+    },
+    {
+      "id": "CHR_11",
+      "phase": 3,
+      "category": "透明底人物",
+      "name": "苏晴·回头挥手蹦跳小跑背影",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_02"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S15",
+        "S18"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Transparent background PNG cutout of full-body Su Qing (working-era butter-yellow sweater, warm caramel short trench coat, chestnut hair, tiny silver star stud on left ear, small apricot crossbody bag), lively rear three-quarter pose jogging cheerfully forward while turning her head back with a beaming crescent-eye goodbye wave."
+    },
+    {
+      "id": "CHR_13",
+      "phase": 3,
+      "category": "透明底人物",
+      "name": "苏晴与顾川·宽大墨绿伞下并肩(干爽贴心)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_02",
+        "REF_03"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S19",
+        "S24",
+        "S37"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Transparent background PNG cutout of full-body Q-version couple Gu Chuan (deep-navy trench coat, light-gray scarf) and Su Qing (butter-yellow sweater, caramel short trench coat, plaid scarf) standing close together beneath ONE generously wide dark-pine-green umbrella (matching REF_03) that keeps BOTH of their shoulders completely dry; Gu Chuan leans slightly with tender care adjusting Su Qing's scarf while Su Qing looks up smiling warmly."
+    },
+    {
+      "id": "CHR_14",
+      "phase": 3,
+      "category": "透明底人物",
+      "name": "阿屿·初春丹宁外套轻盈远行背影(尾声)",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "PRP_08"
+      ],
+      "size": "1024x1024",
+      "background": "transparent",
+      "quality": "high",
+      "shots": [
+        "S42"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Transparent background PNG cutout of full-body Lin Yu in his spring pale misty-blue denim jacket, beige trousers, white sneakers, and off-white canvas tote bag with shiny silver paper-airplane charm (PRP_08), seen from the rear mid-stride walking joyfully and lightly forward into sunrise light, one hand holding a warm coffee cup, jacket hem lifted gently by spring wind."
+    },
+    {
+      "id": "KEY_01",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S04] 窗边微醺支腮·雨夜孤灯与无星夜空",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "BG_01"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S04"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Cinematic medium close-up inside the dim rainy-night bedroom of BG_01. Lin Yu (warm beige knit cardigan, thin round silver glasses, faint watercolor peach blush from light plum wine) leans gently beside the rain-streaked glass window resting his chin on one hand, gazing up toward dark cloud-covered starless sky while the lone warm-amber vintage streetlamp down outside casts a tiny warm reflection onto his glasses lens. Cool slate-blue shadows, delicate rain streaks on window glass, poised natural pose ready for subtle eye-blink and glasses-push motion."
+    },
+    {
+      "id": "KEY_02",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S10] 2019秋银杏天台·涂改液画小星星",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "BG_11"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S10",
+        "S38"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Full-frame cinematic watercolor scene set on the golden autumn ginkgo campus rooftop from BG_11 at peach-gold sunset. College-era Q-version Lin Yu (light-gray hoodie, thin round glasses, faint shy blush) and college-era Su Qing (half-up bun, cream-yellow sweater, denim pinafore, silver star stud) lean close beside the wire-mesh railing only 1 centimeter apart; Su Qing grins brightly while playfully dotting a tiny hand-drawn white star onto the lower edge of a blank instant photo held by Lin Yu, golden ginkgo leaves swirling softly in warm backlight. NO text anywhere."
+    },
+    {
+      "id": "KEY_03",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S11] 2020夏星光便利·窗边温牛奶与关东煮",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "BG_08"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S11",
+        "S34"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Full-frame warm cozy scene inside the rainy summer-night convenience store window counter from BG_08. College-era Lin Yu (light-gray hoodie) and Su Qing (half-up bun, butter-yellow sweater) sit side by side on wooden bar stools against the rain-misty window; Lin Yu gently slides a steaming blank paper cup toward Su Qing while Su Qing happily uses chopsticks to place a piece of warm oden radish into his paper bowl, their hands nearly grazing. Warm orange glow, completely BLANK cup sleeves, NO text."
+    },
+    {
+      "id": "KEY_04",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S12] 2021冬07路灯飘雪·红耳根绕围巾和好",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "BG_05"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S12"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Full-frame heartwarming snowy winter-night scene beneath the amber vintage streetlamp halo of BG_05. Lin Yu (warm beige coat/cardigan, ears bright watercolor blush red, playfully pouting trying to act stern) wraps his own soft light-gray scarf around Su Qing's neck; Su Qing bursts out laughing with crescent eyes, leaning playfully against his arm and tugging his sleeve. Gentle glowing snowflakes drift through warm golden light. NO text."
+    },
+    {
+      "id": "KEY_05",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[Remotion·S13] 2022-2023青春三格拍立得手账画卷",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "REF_04"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S13"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Full-frame charming hand-drawn scrapbook collage on warm textured kraft paper decorated with pastel masking tape, displaying THREE lively tilted instant-photo panels featuring Lin Yu and Su Qing across the years: (Left photo) bright blue-sky university graduation tossing bachelor caps together grinning; (Center photo) New Year's Eve night sky blooming with watercolor fireworks as both look up cheering side by side; (Right photo) sunlit new rented apartment floor surrounded by cardboard moving boxes, sitting cross-legged clinking soda cans laughing. CRITICAL: Leave all white photo borders and kraft margins COMPLETELY BLANK—NO text, NO dates, NO speech bubbles."
+    },
+    {
+      "id": "KEY_06",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S14] 2024秋暴雨斑马线·偏斜15°伞与擦脸",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "BG_14"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S14"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Full-frame poignant rainy-night scene on the neon-reflected crosswalk from BG_14. Working-era Lin Yu (beige knit cardigan) and Su Qing (butter-yellow sweater, caramel short trench coat) stand close together under ONE shared clear transparent umbrella with a tiny white star sticker on the handle. CRITICAL VISUAL DETAIL: Lin Yu unconsciously tilts the umbrella noticeably 15 degrees over Su Qing to keep her completely dry, leaving his own ENTIRE LEFT SHOULDER visibly soaked darker wet gray; Su Qing reaches up on tiptoe gently dabbing a raindrop near his cheek with a white tissue, hearts inches apart yet separated by an invisible restraint. NO text."
+    },
+    {
+      "id": "KEY_07",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S18] 间奏1·07路灯站台借出星星伞跑远留空位",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "BG_06"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S18"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Poignant medium-wide scene under the glowing amber vintage streetlamp at the rainy autumn bus stop of BG_06. On the left, Lin Yu (beige cardigan, round glasses, canvas tote) sits quietly alone on one end of the wooden bench leaving the right half empty with a wet fallen autumn leaf; a few steps away down the wet rainy sidewalk, Su Qing (caramel trench coat, butter-yellow sweater) opens Lin Yu's clear vinyl umbrella (with tiny white star sticker on handle) and waves briefly over her shoulder before hurrying off into the cool slate-blue autumn rain."
+    },
+    {
+      "id": "KEY_08",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S19] 间奏1·雨夜十字路口隔街看见宽大墨绿伞",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "REF_03",
+        "BG_14"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S19"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Cinematic depth-of-field rainy-night street shot across the crosswalk of BG_14. In soft cool-blue shadowed foreground left stands the rear silhouette of Lin Yu (beige cardigan, canvas tote, holding a small folded umbrella) paused at the curb; across the wet neon-reflected crosswalk in warm streetlamp focus, Gu Chuan (NO GLASSES, neat straight black hair, deep-navy wool coat) holds his wide dark-pine-green umbrella steadily over Su Qing (butter-yellow sweater, caramel coat), gently leaning in to tuck her scarf while BOTH of their shoulders stay completely dry and Su Qing laughs brightly."
+    },
+    {
+      "id": "KEY_09",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S20] 主歌2·星光便利顾川礼貌双手归还工整透明伞",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_03",
+        "BG_09"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S20"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Quiet dignified two-shot inside the rainy-evening convenience store window bar of BG_09. Left side: Lin Yu (round silver glasses, beige cardigan) sits at the wooden window counter looking up softly; Right side: Gu Chuan (NO GLASSES, neat straight black hair, deep-navy wool trench coat, light-gray scarf) bows slightly with warm sincere courtesy, gently placing Lin Yu's impeccably neatly rolled clear umbrella (tiny white star sticker visible on white curved handle) and a blank warm takeaway coffee cup onto the wooden bar. Calm muted indoor light, raindrops streaking down glass behind them, zero hostility."
+    },
+    {
+      "id": "KEY_10",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[Remotion·S22] 主歌2微距·紧握纸杯与顾川晴天锁屏一瞥",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "BG_09"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S22"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Intimate cinematic tabletop close-up on the wooden convenience store counter from BG_09 in muted rainy-evening light. Left foreground: Lin Yu's hands in beige knit sleeves gripping a blank kraft-sleeve takeaway coffee cup tightly enough that fingers tense subtly. Right mid-ground: a sleek smartphone lying flat on the counter with screen lit up—its upper wallpaper shows a candid sunlit autumn photograph of Su Qing laughing radiantly outdoors, while the lower half of the phone screen has a clean translucent frosted-glass rectangle left COMPLETELY BLANK for code overlay. NO text or icons on screen or cup."
+    },
+    {
+      "id": "KEY_11A",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V首帧·S25] 隔雨窗看见苏晴笑着自然伸手挽顾川",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "REF_03",
+        "BG_09"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S25"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Filmed from INSIDE the quiet dim convenience store looking out through the rain-streaked glass window of BG_09 (START FRAME of a subtle gesture). Outside under the storefront eave in rainy evening glow, Gu Chuan (NO GLASSES, deep-navy coat) holds his wide dark-pine-green umbrella; Su Qing (caramel coat, butter-yellow sweater, silver star ear stud) looks up at Gu Chuan with a carefree radiant smile, reaching her hand naturally forward toward Gu Chuan's coat sleeve. A very faint ghostly reflection of Lin Yu's round silver glasses hovers at the misty glass edge."
+    },
+    {
+      "id": "KEY_11B",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V尾帧·S25] 撞见目光·苏晴手在半空僵住收回半寸满脸愧疚",
+      "endpoint": "edits",
+      "ref_images": [
+        "KEY_11A",
+        "REF_02",
+        "REF_03"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S25"
+      ],
+      "prompt": "Lock the EXACT same camera framing, rain-streaked convenience store glass, Gu Chuan's posture, umbrella, and lighting from KEY_11A (END FRAME 2 seconds later): ONLY change Su Qing's head turn, facial expression, and hand position—Su Qing's gaze has abruptly turned toward the glass locking eyes directly with Lin Yu inside; her reaching hand FREEZES and pulls half an inch back away from Gu Chuan's sleeve toward her own coat cuff, and her carefree smile has stiffened into flustered, guilty apology. Keep watercolor paper grain and zero text."
+    },
+    {
+      "id": "KEY_12A",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V首帧·S28] 便利店窗内·阿屿垂眸看懂她的进退不得",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "BG_09"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S28"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Intimate close-up of Lin Yu (warm beige knit cardigan, thin round silver glasses) sitting behind the rain-speckled glass window inside BG_09 (START FRAME). Hands still down near the counter, looking softly outward through the window with quiet, aching tenderness and dawning clarity as soft blurred passing-car warm lights glide across his lenses. Deeply empathetic, restrained emotion, zero melodrama."
+    },
+    {
+      "id": "KEY_12B",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V尾帧·S28] 情绪质变·阿屿隔窗大方抬手挥手露出释然真笑",
+      "endpoint": "edits",
+      "ref_images": [
+        "KEY_12A",
+        "REF_01"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S28"
+      ],
+      "prompt": "Lock the EXACT same framing, lighting, window glass, and beige cardigan from KEY_12A (END FRAME 3 seconds later): Now all heaviness has completely melted from Lin Yu's eyes—he raises his right hand openly near the rain-beaded window in a warm, unburdened, relaxed farewell wave, his eyes curving softly into a genuinely serene, affectionate, liberating smile as soft golden light warms his face. Keep exact watercolor style, zero text."
+    },
+    {
+      "id": "KEY_13",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S32] 间奏2玄关微距·手指温柔撕下伞柄旧星星贴纸",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "PRP_04",
+        "BG_02"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S32"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Crisp emotional macro close-up inside the brightly lit apartment entryway from BG_02. Lin Yu's gentle fingers (beige knit cuff visible) carefully and cleanly peel a slightly curled small white-star sticker off the curved white handle of the clear umbrella (PRP_04). Clear warm-white indoor lighting, calm resolved atmosphere, zero gloom. NO text."
+    },
+    {
+      "id": "KEY_14",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S33] 终极副歌镜像①·雨夜斑马线独自端正撑伞前行",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "BG_14"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S33"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Iconic 1:1 visual mirror callback to S14 on the wet neon-reflected rainy crosswalk of BG_14: Now walking ALONE with serene dignity, Lin Yu (beige cardigan, round silver glasses, canvas tote WITHOUT old lamp charm) walks steadily across the zebra crossing holding his clean sticker-free clear vinyl umbrella PERFECTLY CENTERED straight above his head so BOTH his left and right shoulders remain completely covered and dry. Crisp translucent rain streaks, calm clear eyes looking straight ahead."
+    },
+    {
+      "id": "KEY_15A",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V首帧·S35] 07路灯雨后重逢·阿屿温和抬手停在发顶1cm",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "REF_02",
+        "REF_03",
+        "BG_06"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S35"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Iconic restrained farewell scene under the glowing amber vintage streetlamp at the wet post-rain bus stop from BG_06 (rain has just stopped, glistening wet street). Lin Yu (beige cardigan, glasses, holding clean sticker-free folded umbrella) and Su Qing (caramel coat, plaid scarf, eyes slightly reddened and glistening) stand face to face. Lin Yu's gentle raised hand pauses gracefully 1 centimeter before touching her hair, respectfully gesturing toward her slightly crooked scarf corner with a serene accepting smile. Far across the street in soft distant bokeh, Gu Chuan in his dark-navy coat waits politely without interrupting. NO text."
+    },
+    {
+      "id": "KEY_15B",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V尾帧·S35] 克制成全·阿屿礼貌收回手退后半步温和颔首道别",
+      "endpoint": "edits",
+      "ref_images": [
+        "KEY_15A",
+        "REF_01",
+        "REF_02",
+        "REF_03"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S35"
+      ],
+      "prompt": "Lock the EXACT same wet post-rain bus stop, glowing amber streetlamp, outfits, and distant bokeh Gu Chuan from KEY_15A (END FRAME 3 seconds later): Lin Yu has lowered his hand politely back to his side and taken one graceful respectful half-step backward, giving a gentle peaceful farewell nod and soft smile; Su Qing touches her scarf corner with glistening slightly teary eyes and nods back in quiet grateful understanding."
+    },
+    {
+      "id": "KEY_16",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S38] 终极高潮·月光破云镜片缓缓滑落一滴残雨",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "BG_06"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S38"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Extreme cinematic emotional close-up of Lin Yu's face after stepping out of the amber streetlamp halo into clear cool post-rain night air. Overhead clouds part slightly to let a tender pale-silver moonlight beam illuminate his face; a SINGLE luminous clear raindrop rolls slowly down the outside glass of his thin round silver eyeglasses like an unshed tear cried on his behalf, while his eyes look gently upward, clear, peaceful, and completely dignified. Soft dark-blue night bokeh behind. NO text. CRITICAL WARDROBE CONTINUITY: He MUST wear his working-era warm beige knit open cardigan over a crisp white crew-neck cotton t-shirt (NEVER a gray hoodie!). Keep the exact thin round silver glasses with the single luminous clear raindrop rolling off the lower lens rim."
+    },
+    {
+      "id": "KEY_17",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V·S40] 尾声清晨·星光便利弯腰帮小女孩拿高架酸奶",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "BG_10",
+        "PRP_08"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S40"
+      ],
+      "prompt": "Strictly preserve the exact character face, hair, glasses, outfit design, 2.5-to-3-head-tall Q-version proportions, warm dark-brown (#4A3B32) colored-pencil outlines, and soft cold-press watercolor paper texture from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere in the image. Radiant sun-drenched early-spring morning scene inside the bright convenience store from BG_10. Lin Yu in his fresh pale misty-blue denim jacket, beige pants, and off-white canvas tote sporting the sparkling silver mini paper-airplane charm (PRP_08) bends down kindly with a genuine warm smile, handing a pastel yogurt bottle down from a high shelf to a tiny adorable Q-version little girl standing on tiptoe looking delighted. Golden diagonal morning sunbeams, blank pastel packaging, NO text."
+    },
+    {
+      "id": "KEY_18A",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V首帧·S41] 尾声彩蛋·清晨走过07号仍亮余光的路灯下",
+      "endpoint": "edits",
+      "ref_images": [
+        "REF_01",
+        "BG_07",
+        "PRP_08"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S41"
+      ],
+      "prompt": "Strictly preserve the exact character faces, hair, glasses/no-glasses distinction, outfits, watercolor washes, warm dark-brown (#4A3B32) colored-pencil lineart, and fine cold-press paper grain from the provided reference image(s). STRICT RULE: ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CHINESE CHARACTERS, NO WATERMARKS anywhere. Radiant early-spring sunrise medium shot at the bus stop of BG_07 (START FRAME just before the streetlight clicks off). Lin Yu in his fresh pale misty-blue denim jacket, beige pants, canvas tote with shiny silver paper-airplane charm (PRP_08), holding a warm blank takeaway coffee cup, walks right beneath the tall vintage iron streetlamp whose amber bulb is still faintly glowing its last warm light against the bright rose-gold dawn sky."
+    },
+    {
+      "id": "KEY_18B",
+      "phase": 4,
+      "category": "关键名场面全图",
+      "name": "[I2V尾帧·S41] 路灯熄灭·阿屿停步仰头轻笑迎向晨空启明星",
+      "endpoint": "edits",
+      "ref_images": [
+        "KEY_18A",
+        "REF_01",
+        "BG_07"
+      ],
+      "size": "1536x1024",
+      "background": "opaque",
+      "quality": "medium",
+      "shots": [
+        "S41"
+      ],
+      "prompt": "Lock the EXACT same early-spring sunrise bus stop, denim-jacket Lin Yu, coffee cup, and vintage streetlamp from KEY_18A (END FRAME 3 seconds later): The vintage streetlamp bulb overhead is now COMPLETELY TURNED OFF (unlit clear glass, zero yellow glow); Lin Yu has paused mid-step and tilted his head gracefully upward toward the expansive luminous pale-blue and rose-gold sunrise sky with a genuinely amused, deeply healed open smile as spring breeze lifts his bangs, one crisp gleaming morning star shining high in the clear dawn sky above. CRITICAL CONTINUITY: Lin Yu MUST STILL BE WEARING his thin round silver wire-rimmed eyeglasses identically to KEY_18A while tilting his head upward smiling!"
+    }
+  ]
+}

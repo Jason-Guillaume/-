@@ -1,0 +1,157 @@
+[
+  {
+    "label": "suqing",
+    "model": "wan2.7-image-pro",
+    "size": "2K",
+    "task_id": "9775a6a6-502c-4746-bb61-1e24a184cc46",
+    "request_id": "b2876f57-1df7-94ce-9469-627fb9f10bb0",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 342,
+      "output_tokens": 2,
+      "total_tokens": 344,
+      "size": "2048*2048"
+    },
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_SUQING_PRO.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/f8/20261217/855d139c/5d9f86e2-9fdf-46b4-a439-597bfe00bb99_0.png?Expires=1797585943&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=NSUmnCHDr7f85KXFEcj4ejBDbaA%3D"
+  },
+  {
+    "label": "linyu",
+    "model": "wan2.7-image-pro",
+    "size": "2K",
+    "task_id": "89f1fa50-cbd1-413c-b2d8-1db900a8814e",
+    "request_id": "92ccd0b2-bcff-9ac6-9868-5e3c071f0756",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 9637,
+      "output_tokens": 2,
+      "total_tokens": 9639,
+      "size": "2048*2048"
+    },
+    "elapsed_s": 18.3,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_LINYU_PRO.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/4c/20261217/c866f433/726063e2-5ddd-4e87-b805-4ccad77482fa_0.png?Expires=1797586028&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=zDUz8Wv%2F4iM8%2BZRlZr%2FZ7iCzWPY%3D"
+  },
+  {
+    "label": "guchuan",
+    "model": "wan2.7-image-pro",
+    "size": "2K",
+    "task_id": "ba1d1119-6d9c-42c6-8351-7347d25dc8f0",
+    "request_id": "67b89ad7-0e12-9c7e-b7bf-b9f7438cd5c7",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 9794,
+      "output_tokens": 2,
+      "total_tokens": 9796,
+      "size": "2048*2048"
+    },
+    "elapsed_s": 17.8,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_GUCHUAN_PRO.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/77/20261217/c866f433/c978dcc8-3901-4c44-847f-08b615c43a87_0.png?Expires=1797586047&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=vYl4MgaCphO6qYcSJ2TN553cy8c%3D"
+  },
+  {
+    "label": "key_07_rain",
+    "model": "wan2.7-image-pro",
+    "size": "1920*1080",
+    "task_id": "373faee1-c49c-4114-bb04-c0337547f5ef",
+    "request_id": "979fd86a-054d-9a72-8ec1-489b437437b4",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 19236,
+      "output_tokens": 2,
+      "total_tokens": 19238,
+      "size": "1920*1080"
+    },
+    "elapsed_s": 24.8,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_KEY_07_RAIN.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/03/20261217/c866f433/ede9aaed-360c-4c42-98e4-92567e8dab0a_0.png?Expires=1797586128&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=BVJN8NFSOwQ5g7SmMgEQc23ugZQ%3D"
+  },
+  {
+    "label": "pilot_07_rain_5s",
+    "model": "wan3.0-video",
+    "resolution": "720P",
+    "duration": 5,
+    "task_id": "b13ebbdb-d849-4e84-afdb-7311ac65fe10",
+    "request_id": "ea22742f-ff9a-9d63-b3d2-7fbae16362e8",
+    "usage": {
+      "duration": 5.0,
+      "SR": 720,
+      "video_count": 1,
+      "output_video_duration": 5.0,
+      "input_video_duration": 0.0,
+      "fps": 30,
+      "ratio": "16:9"
+    },
+    "elapsed_s": 164.2,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/PILOT_07_RAIN_3D_5S.mp4",
+    "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/27/20261217/cf99eaa7/ec2bb053bb614d80bb9a436ac7f61bcd-metadata_cpLCALe0_851466f9a753.mp4?Expires=1797586281&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=GJqLDx2bt1fNXN%2F%2Bxx9OzZe%2BcY8%3D"
+  },
+  {
+    "label": "suqing_v2",
+    "model": "wan2.7-image-pro",
+    "size": "2K",
+    "task_id": "2711a37d-b911-48b9-a579-7cf6b7956ce5",
+    "request_id": "f4a085ad-dd40-9fd9-9f3e-df5162cbd637",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 482,
+      "output_tokens": 2,
+      "total_tokens": 484,
+      "size": "2048*2048"
+    },
+    "elapsed_s": 52.1,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_SUQING_V2.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/fc/20261217/855d139c/45c1f633-5419-4623-8f26-2a5dab1224b9_0.png?Expires=1797586645&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=gODJ5xi79oTLr9l%2BW17HFGTuqXo%3D"
+  },
+  {
+    "label": "guchuan_v2",
+    "model": "wan2.7-image-pro",
+    "size": "2K",
+    "task_id": "3d62b721-7a02-4690-b76a-8718b91d5056",
+    "request_id": "e7cf1ed7-33ae-9ca6-93ed-df4eb3b87305",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 9810,
+      "output_tokens": 2,
+      "total_tokens": 9812,
+      "size": "2048*2048"
+    },
+    "elapsed_s": 21.3,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_GUCHUAN_V2.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/ae/20261217/c866f433/7360e1f4-2630-460d-97d3-3bbfd1922c76_0.png?Expires=1797586664&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=JyOUy9oxp4g9DrZ5wnrJkwTZjz4%3D"
+  },
+  {
+    "label": "linyu_v2",
+    "model": "wan2.7-image-pro",
+    "size": "2K",
+    "task_id": "39516776-e5b0-4eb6-9566-b93b9f8cfc93",
+    "request_id": "730f03ae-b88a-96c4-944a-639d6ae4e7d2",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 19039,
+      "output_tokens": 2,
+      "total_tokens": 19041,
+      "size": "2048*2048"
+    },
+    "elapsed_s": 21.1,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_LINYU_V2.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/8e/20261217/c866f433/58fcb28f-0f4b-48de-aa27-06d494ea2a47_0.png?Expires=1797586686&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=bWeig91XV2GjuqbCiJ1zHd8fvTU%3D"
+  },
+  {
+    "label": "linyu_v3_pants_fix",
+    "model": "wan2.7-image-pro",
+    "size": "2K",
+    "task_id": "0db599d5-bda9-4728-84a3-a7a39d5e747d",
+    "request_id": "27206196-308d-996b-86cf-9c374bbd6bd9",
+    "usage": {
+      "image_count": 1,
+      "input_tokens": 9549,
+      "output_tokens": 2,
+      "total_tokens": 9551,
+      "size": "2048*2048"
+    },
+    "elapsed_s": 14.6,
+    "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_pilot/3D_LINYU_V3.png",
+    "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/3e/20261217/c866f433/56e1e058-f12b-48ff-814a-cf12963b6f87_0.png?Expires=1797587371&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=qDdledq34b%2BmeBbbLCZu47wXTrM%3D"
+  }
+]

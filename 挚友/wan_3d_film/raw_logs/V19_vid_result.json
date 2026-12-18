@@ -1,0 +1,22 @@
+{
+  "request_id": "26b35fa4-f67f-9a70-a236-8f1b4efc6536",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "185e5c45-a97b-4e56-8fb0-0a2154ffc46a",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:25:35.642",
+    "scheduled_time": "2026-12-17 18:27:49.104",
+    "end_time": "2026-12-17 18:30:37.718",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/88/20261217/cf99eaa7/3bea04d88dd04d7a8bdf3df160e6e891-metadata_gFgHb0LT_6a964945024e.mp4?Expires=1797589835&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=Xblf%2F1GAai4h6JDASxjV45twBE4%3D",
+    "orig_prompt": "顶级现代都市东方美型3D动画电影质感，纯粹无人物空镜，晴朗干燥无雨，诗意唯美的晨曦渐变长镜头：湛蓝透亮的春日破晓晴空被温暖玫瑰金色朝阳逐渐点亮，璀璨金色阳光缓缓漫过现代街角屋檐与干爽洁净的街道；07号复古路灯微弱的最后一点暖黄余光悄然彻底熄灭，温暖晨风吹起几片粉白樱花花瓣迎着金色阳光轻盈飘飞，宣告漫长等待彻底翻篇。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

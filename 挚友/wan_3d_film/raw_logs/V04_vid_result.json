@@ -1,0 +1,22 @@
+{
+  "request_id": "9e2bfba6-9e0b-97de-8473-df9db3d0a1d3",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "39493330-dce0-4625-8582-0de5e7e78e3b",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:05:16.089",
+    "scheduled_time": "2026-12-17 18:05:30.357",
+    "end_time": "2026-12-17 18:08:32.328",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/5c/20261217/cf99eaa7/14d745e7d5134372b213a0092f57ef78-metadata_8iAivLZo_0fe3ffc05f47.mp4?Expires=1797588510&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=kgNz22hXaLdbF%2B3ro%2Fp%2Bj4n5Jx8%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，富有魔幻浪漫转场感的缓慢推镜：林屿修长的手指轻柔揭开牛皮纸时光盒的盒盖，小心翼翼拿起最上面一张旧电影票根与银色小星星挂坠，眼底闪过深切的怀念；随着镜头缓缓推进盒中旧物，空气中浮起细腻璀璨的暖金色浮尘光斑，整个画面温暖光晕逐渐明亮柔和，宛如推开时光回忆的大门。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "request_id": "63f8d96a-3597-9849-929f-c491668943e1",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "1ba4bd4d-75b9-48c5-b8e6-4c7cc620a579",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:20:07.925",
+    "scheduled_time": "2026-12-17 18:20:22.373",
+    "end_time": "2026-12-17 18:21:50.477",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/a6/20261217/cf99eaa7/f2be3bf90f4a4cc1bad26dd91416a2c0-metadata_MXeUljvf_6b7f408161ee.mp4?Expires=1797589308&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=IJyX9248%2BgpfCV8lrGvIobCVaJ8%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，卡点重音缓慢拉远镜头：雨丝在暖黄与冷蓝城市光斑中倾泻而下，林屿在路口微微闭目深吸一口气，随后睁开清澈坚定的双眸，微微调整透明雨伞，迈开平稳从容的步伐转身走入夜色雨幕。"
+  },
+  "usage": {
+    "duration": 5.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 5.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

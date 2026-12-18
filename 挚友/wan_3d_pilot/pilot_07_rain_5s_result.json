@@ -1,0 +1,22 @@
+{
+  "request_id": "ea22742f-ff9a-9d63-b3d2-7fbae16362e8",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "b13ebbdb-d849-4e84-afdb-7311ac65fe10",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 17:28:52.495",
+    "scheduled_time": "2026-12-17 17:28:52.586",
+    "end_time": "2026-12-17 17:31:23.663",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/27/20261217/cf99eaa7/ec2bb053bb614d80bb9a436ac7f61bcd-metadata_cpLCALe0_851466f9a753.mp4?Expires=1797586281&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=GJqLDx2bt1fNXN%2F%2Bxx9OzZe%2BcY8%3D",
+    "orig_prompt": "院线级高预算3D动画电影实拍质感（追光动画 × 皮克斯电影级3D渲染），严格锁定首帧的人物面容、服饰与雨夜07号路灯光影。缓慢丝滑的电影推进环绕运镜：绵绵秋雨持续斜落，雨滴轻轻击打在晶莹透明的长柄伞面上溅起细微水雾，湿滑路面水洼泛起细腻涟漪，路灯07温暖的琥珀色光晕在细雨中轻轻呼吸。画面中女孩苏晴捧着热咖啡轻轻眨眼，嘴角漾开更温柔明亮的笑意，微卷焦糖栗色长发随夜风轻柔拂动，微微侧头含笑看向身旁的林屿；林屿微微低头回以克制温柔的浅笑，自然眨眼，右手将透明雨伞又轻柔地往她肩头倾过一寸，眼神里满是隐忍的深情与守护，动作流畅自然、神态细腻真实、完全无画面变形或穿模。"
+  },
+  "usage": {
+    "duration": 5.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 5.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

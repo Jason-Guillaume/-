@@ -1,0 +1,22 @@
+{
+  "request_id": "1c637a3c-888a-9fef-93eb-80f5bc9f240a",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "a83466d9-1951-4395-8a64-926c8b6ebb8a",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:22:55.642",
+    "scheduled_time": "2026-12-17 18:24:39.633",
+    "end_time": "2026-12-17 18:27:49.046",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/78/20261217/cf99eaa7/8cc6ba077b854632ac737934762144c2-metadata_XKPh1IRV_e66238ac6662.mp4?Expires=1797589667&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=mkPHmiVbhSMUkSj97SrXQ498XOk%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，荡气回肠的电影缓移长镜头：细雨中，苏晴手捧小星星礼盒，最后回头朝林屿绽放出真挚感激的温柔笑容并轻轻挥手，随即转身稳稳步入顾川宽大的深绿雨伞下；高大绅士的顾川温柔轻护苏晴肩头，同时朝林屿礼貌郑重地微微颔首致意，随后两人并肩向暖光街角缓缓走去；左侧07号路灯下的林屿始终微笑挥手送别，极其克制体面。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

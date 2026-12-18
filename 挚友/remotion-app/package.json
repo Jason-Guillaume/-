@@ -1,0 +1,26 @@
+{
+  "name": "zhiyou-remotion-film",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《挚友 · 路灯熄灭在天亮之前》5:13 2.5D + I2V 混合真动画 Remotion 合成工程",
+  "scripts": {
+    "sync-media": "node scripts/sync-media.mjs",
+    "studio": "npm run sync-media && npx remotion studio",
+    "dev": "npm run studio",
+    "typecheck": "npm run sync-media && npx tsc --noEmit",
+    "render:v2-demo": "npm run sync-media && npx remotion render src/index.ts BestFriendActingDemo ../out/zhiyou_v2_acting_demo_45s.mp4 --codec=h264 --crf=18",
+    "render:preview": "npm run sync-media && npx remotion render src/index.ts BestFriendPreview30s ../out/zhiyou_preview_30s.mp4 --codec=h264 --crf=18",
+    "render:full": "npm run sync-media && npx remotion render src/index.ts BestFriendFull ../out/zhiyou_full_5m13s.mp4 --codec=h264 --crf=18",
+    "render:vertical": "npm run sync-media && npx remotion render src/index.ts BestFriendVertical ../out/zhiyou_vertical_9x16.mp4 --codec=h264 --crf=18"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.290",
+    "@remotion/cli": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "request_id": "8c72f51f-adb4-9532-8b23-ca3198ff832e",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "793e5300-7fa9-4e09-b87c-20ff3317b5ff",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:02:11.907",
+    "scheduled_time": "2026-12-17 18:02:12.008",
+    "end_time": "2026-12-17 18:05:30.282",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/8a/20261217/cf99eaa7/01c39d89c25343cb99ea3205d143b60a-metadata_g9Q87YHS_cb26404c7255.mp4?Expires=1797588328&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=ojGPnH9rxbubL0cdIuD5nUDXSGI%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，细腻情绪特写微推镜头：林屿低头盯着亮起的手机屏幕，瞳孔微微一缩流露出慌乱与懊恼，右手拇指飞快轻点屏幕完成撤回，随后紧绷的肩膀微微垮下，缓缓闭上眼睛抬手轻轻揉了揉眉心，再睁眼时眼底浮起一抹无奈克制的苦笑，窗外细雨光影在背景微微流动，面部微表情自然丝滑。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

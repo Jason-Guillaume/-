@@ -1,0 +1,22 @@
+{
+  "request_id": "ed98ebc5-5a47-9d96-8e4a-32cf7aa02f5a",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "3c02c002-ff1e-43c2-9e18-f1fd8dc1984e",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:28:58.326",
+    "scheduled_time": "2026-12-17 18:30:37.780",
+    "end_time": "2026-12-17 18:33:19.136",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/e5/20261217/cf99eaa7/39de9fbca50843e68739407b9a4c8711-metadata_mz8PR8oM_bc46cfc433e3.mp4?Expires=1797589997&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=suGpN5k4Xf7StcLrvAHqoXSfxHQ%3D",
+    "orig_prompt": "顶级现代都市东方美型3D动画电影质感，晴朗干燥无雨，大气治愈的电影摇臂升镜：林屿在已熄灭的07号路灯旁平静浅笑，微微颔首作别过去，随后从容仰起头望向清澈辽阔的金蓝色破晓晴空，清秀眼眸倒映着璀璨晨光；摄影机顺着他的视线丝滑向上缓缓摇起，掠过微风里轻舞的春日花瓣与金色云霞，最终定格在辽阔清澈天际那一颗温柔闪耀的启明星上，余韵悠长。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

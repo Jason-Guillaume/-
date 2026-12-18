@@ -1,0 +1,22 @@
+{
+  "request_id": "9c3802bb-58e2-9e83-95f9-51926ad8df20",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "8881701e-627f-499c-91c4-8f1978a01b1c",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:17:34.393",
+    "scheduled_time": "2026-12-17 18:17:37.629",
+    "end_time": "2026-12-17 18:20:22.264",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/aa/20261217/cf99eaa7/da7eceaa14ca4c698a4201a53f4d7db2-metadata_Qx4fgf0o_04e3ad9db06a.mp4?Expires=1797589220&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=nFoFM2YYeIevkNfsvY0llex%2Fw7c%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，隔窗缓慢侧移的电影镜头：玻璃窗外雨滴缓缓滑下，窗内暖灯下的苏晴轻咬下唇，看着手机里与林屿的聊天框满眼心疼与为难，指尖轻轻抬起想要打字又无奈放下，微微叹气望向雨雾迷蒙的窗外，眼神柔软愧疚、情绪层次极其动人。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

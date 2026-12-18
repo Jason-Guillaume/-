@@ -1,0 +1,393 @@
+{
+  "project": "《挚友 · 路灯熄灭在天亮之前》",
+  "render_engine": "Remotion React/SVG/Canvas Overlays",
+  "total_overlays": 30,
+  "overlays": [
+    {
+      "ui_id": "UI_01",
+      "shot_id": "S01",
+      "time_range": "0:00–0:05",
+      "component": "PropStencilOverlay",
+      "target_surface": "L2 路灯柱身与站牌",
+      "text_lines": [
+        "07",
+        "梧桐三路"
+      ],
+      "style_spec": "斑驳手绘喷漆体，低透明度融合灯柱透视；站牌文字微虚景深",
+      "animation": "静态贴合灯柱 2.5D 慢推同步缩放"
+    },
+    {
+      "ui_id": "UI_02",
+      "shot_id": "S02",
+      "time_range": "0:05–0:10",
+      "component": "PropLabelOverlay",
+      "target_surface": "PRP_01 果酒罐身 / PRP_02 手账封皮",
+      "text_lines": [
+        "梅子微醺 3% vol",
+        "2019 – 2025"
+      ],
+      "style_spec": "果酒：极细无衬线体贴合罐身弧度；手账：细黑水笔手写体 #3B302A",
+      "animation": "随桌面慢摇平滑绑定坐标"
+    },
+    {
+      "ui_id": "UI_03",
+      "shot_id": "S03",
+      "time_range": "0:10–0:15",
+      "component": "WeChatListUI",
+      "target_surface": "L6 全屏手绘微纸纹微信置顶列表",
+      "text_lines": [
+        "状态栏：23:47",
+        "置顶第一栏：晴子☀️（无免打扰图标）"
+      ],
+      "style_spec": "柔和圆角 UI + 8% 纸纹正片叠底 + 屏幕玻璃轻反光层",
+      "animation": "屏幕亮起淡入（0.4s），置顶栏微高光呼吸"
+    },
+    {
+      "ui_id": "UI_04",
+      "shot_id": "S05",
+      "time_range": "0:23–0:31",
+      "component": "WeChatChatUI",
+      "target_surface": "L6 微信聊天框（顶栏：晴子☀️）",
+      "text_lines": [
+        "时间戳：23:47",
+        "林屿发出（绿气泡）：其实这六年，我从来没只想当你最好的朋友。"
+      ],
+      "style_spec": "思源黑体轻字重，微信气泡柔化绿 #95EC69，单行不超16字自动折行",
+      "animation": "逐字打字机输入（0:23–0:28.5）→ 悬停发送键 0.5s → 气泡弹出（0:29.5）→ 静止 1.5s"
+    },
+    {
+      "ui_id": "UI_05",
+      "shot_id": "S06",
+      "time_range": "0:31–0:39",
+      "component": "WeChatRecallUI",
+      "target_surface": "L6 微信聊天框微距",
+      "text_lines": [
+        "长按浮窗高亮：【撤回】",
+        "系统灰字：你撤回了一条消息",
+        "林屿补发（绿气泡）：刚发错项目群了哈哈，晚安！"
+      ],
+      "style_spec": "系统灰字 #8C8C8C 居中 24px；撤回瞬间画面饱和度微降 -15%",
+      "animation": "0:31.2 微震镜 + 弹出撤回菜单 → 0:32.0 气泡化灰字 → 0:34–0:38 极速补发"
+    },
+    {
+      "ui_id": "UI_06",
+      "shot_id": "S07",
+      "time_range": "0:39–0:47",
+      "component": "WeChatChatUI",
+      "target_surface": "L6 对方秒回气泡",
+      "text_lines": [
+        "晴子☀️（白气泡）：哈哈少喝点！早点睡呀阿屿，明早降温记得穿外套",
+        "[贴纸] 软萌盖被晚安小猫 SVG 动效"
+      ],
+      "style_spec": "柔和白气泡 #FFFFFF，轻柔弹跳入场",
+      "animation": "0:40.0 弹出回复 + 晚安贴纸，0:43.5 叠化切回阿屿失落近景"
+    },
+    {
+      "ui_id": "UI_07",
+      "shot_id": "S08",
+      "time_range": "0:47–0:55",
+      "component": "WeChatScrollUI",
+      "target_surface": "L6 历史记录慢滑与顶栏特写",
+      "text_lines": [
+        "历史掠过：到家记得说一声 / 下班顺路给你带了热牛奶 / 胃药放门把上了",
+        "顶栏特写聚焦：晴子☀️"
+      ],
+      "style_spec": "浅景深聚焦顶部昵称栏，下方历史气泡轻模糊上滚",
+      "animation": "平滑惯性上滚 4.5s → 屏幕亮度骤暗息屏（0:53.5）倒映阿屿面容"
+    },
+    {
+      "ui_id": "UI_08",
+      "shot_id": "S09",
+      "time_range": "0:55–1:04",
+      "component": "ScrapbookTextOverlay",
+      "target_surface": "PRP_02 旧票根 & PRP_03 扉页",
+      "text_lines": [
+        "票根日期：2019.10.12  20:30",
+        "扉页手写：最好的战友手册 ★"
+      ],
+      "style_spec": "复古打字机票根字体 + 温暖棕褐手写体 #5A4638",
+      "animation": "随 2.5D 书页翻起透视变形，1:03.5 触发金色银杏叶遮罩转场"
+    },
+    {
+      "ui_id": "UI_09",
+      "shot_id": "S10",
+      "time_range": "1:04–1:13",
+      "component": "MemoryStampOverlay",
+      "target_surface": "KEY_01 右下角日期章 & 拍立得白边",
+      "text_lines": [
+        "日期章：2019.10",
+        "手写涂改液笔迹：★ 不会丢！"
+      ],
+      "style_spec": "印章复古暖红 #C85A48（轻做旧）；白边描边手写感",
+      "animation": "1:05 印章轻敲盖入；1:09 涂改液文字路径描边逐笔写出"
+    },
+    {
+      "ui_id": "UI_10",
+      "shot_id": "S11",
+      "time_range": "1:13–1:21",
+      "component": "CupSleeveHandwriting",
+      "target_surface": "KEY_02 温牛奶纸杯套 & 右下角浮标",
+      "text_lines": [
+        "杯套马克笔：☺ 趁热喝",
+        "浮标：2020.07"
+      ],
+      "style_spec": "深棕粗马克笔手写 SVG 路径，贴合杯套轻微弧度",
+      "animation": "SVG stroke-dashoffset 1.2s 手绘写出动效"
+    },
+    {
+      "ui_id": "UI_11",
+      "shot_id": "S12",
+      "time_range": "1:21–1:29",
+      "component": "DoodleBadgeOverlay",
+      "target_surface": "KEY_03 阿屿头顶气泡 & 日期",
+      "text_lines": [
+        "[纯手绘符号动效] 小乌云 → 3 秒破功变小太阳",
+        "浮标：2021.12"
+      ],
+      "style_spec": "无文字纯手绘彩铅线框小符号，可爱克制不抢戏",
+      "animation": "1:23.5 乌云轻抖 → 1:25.5 弹跳切换成暖黄小太阳"
+    },
+    {
+      "ui_id": "UI_12",
+      "shot_id": "S13",
+      "time_range": "1:29–1:37",
+      "component": "ScrapbookBubbleOverlay",
+      "target_surface": "KEY_04 三格拍立得白边与画外起哄气泡",
+      "text_lines": [
+        "朋友起哄小气泡：你俩干脆在一起得了！",
+        "苏晴手写注脚：一辈子的革命战友！",
+        "日期标注：2022 – 2023"
+      ],
+      "style_spec": "手账贴纸风气泡 + 俏皮圆体手写字",
+      "animation": "三张拍立得按 1:30 / 1:32.5 / 1:35 依次轻微缩放落定并弹出注脚"
+    },
+    {
+      "ui_id": "UI_13",
+      "shot_id": "S15",
+      "time_range": "1:45–1:52",
+      "component": "ScrapbookDateOverlay",
+      "target_surface": "PRP_03 空白手账最后一页右上角",
+      "text_lines": [
+        "2025.09"
+      ],
+      "style_spec": "清瘦细钢笔字，右侧大面积空白突出停滞感",
+      "animation": "随快速翻页哗啦定格在空白页"
+    },
+    {
+      "ui_id": "UI_14",
+      "shot_id": "S16",
+      "time_range": "1:52–1:59",
+      "component": "WeChatPiPOverlay",
+      "target_surface": "L6 半透明画中画叠化于 BG_06 路灯",
+      "text_lines": [
+        "晴子☀️：阿屿，加班好累，顺路帮我带杯热饮好不好~",
+        "林屿（1分钟内秒回）：好，老地方等你"
+      ],
+      "style_spec": "半透明磨砂聊天气泡，底部时间轴数字快速向上滚动过渡",
+      "animation": "1:53 弹出请求 → 1:54.2 秒回弹出 → 1:57 整体褪色入冷蓝"
+    },
+    {
+      "ui_id": "UI_15",
+      "shot_id": "S17",
+      "time_range": "1:59–2:04",
+      "component": "WeChatIntervalMontage",
+      "target_surface": "L6 微信对话时间分隔条快进",
+      "text_lines": [
+        "昨天 18:20｜林屿：降温了，下班要接你吗？",
+        "今天 00:15｜晴子☀️：刚忙完不好意思呀！这周有事改天聚~"
+      ],
+      "style_spec": "强化灰色时间分隔条间距，视觉留白扩大呈现疏离感",
+      "animation": "时间数字加速跳动（4小时→8小时→次日凌晨），最后一句静默停留 2s"
+    },
+    {
+      "ui_id": "UI_16",
+      "shot_id": "S19",
+      "time_range": "2:09–2:15",
+      "component": "TrafficCountdownHUD",
+      "target_surface": "BG_14 马路对面红绿灯牌位置",
+      "text_lines": [
+        "05",
+        "04",
+        "03"
+      ],
+      "style_spec": "LED 点阵红光 #FF4D4F 带柔和雨雾光晕（Glow）",
+      "animation": "严格按 1 秒 1 跳倒计时，停在 03 时水滴涟漪切镜"
+    },
+    {
+      "ui_id": "UI_17",
+      "shot_id": "S21",
+      "time_range": "2:22–2:29",
+      "component": "WeChatOverlayTransparent",
+      "target_surface": "L6 顾川私信半透明浮现于便利店桌面之上",
+      "text_lines": [
+        "顾川：你好林屿，我是顾川。晴晴说这把伞是你的，怕弄丢让我亲手还你。",
+        "顾川：她常说你这些年照顾她很多，真的很谢谢你。以后下雨天我会记得备伞，你不用总替她操心了，别太累。"
+      ],
+      "style_spec": "温和淡冷白磨砂卡片，字距宽松，确保 7 秒内观众从容读完",
+      "animation": "2:22.2 第一条淡入 → 2:24.8 第二条轻缓上推浮现 → 2:28.5 轻溶淡出"
+    },
+    {
+      "ui_id": "UI_18",
+      "shot_id": "S22",
+      "time_range": "2:29–2:34",
+      "component": "LockScreenWidgetUI",
+      "target_surface": "KEY_06 顾川手机下半屏空白磨砂区（透视四点对齐）",
+      "text_lines": [
+        "☑ 给晴晴买胃药",
+        "☐ 温牛奶（无糖、不加冰）"
+      ],
+      "style_spec": "极简 iOS 风格毛玻璃待办小组件，CSS matrix3d 精确贴合桌面手机透视",
+      "animation": "随镜头缓慢推进至微距，清晰可读 3.5 秒"
+    },
+    {
+      "ui_id": "UI_19",
+      "shot_id": "S23",
+      "time_range": "2:34–2:40",
+      "component": "WeChatChatUI",
+      "target_surface": "L6 局部浮层气泡",
+      "text_lines": [
+        "林屿回复 顾川：好，辛苦你照顾她。"
+      ],
+      "style_spec": "干净克制的单行绿气泡，发送后整块 UI 向下翻转消失（对应手机反扣）",
+      "animation": "2:36.5 弹出发送 → 2:39.2 随「嗒」声 3D 翻扣收起"
+    },
+    {
+      "ui_id": "UI_20",
+      "shot_id": "S26",
+      "time_range": "2:56–3:03",
+      "component": "WeChatTypingStruggleUI",
+      "target_surface": "L6 微信顶栏状态与最终回复",
+      "text_lines": [
+        "顶栏反复闪烁：对方正在输入... → 晴子☀️ → 对方正在输入...",
+        "晴子☀️：阿屿你也在呀？刚才刚好顺路…你别多想，下周你生日我还是空出来了"
+      ],
+      "style_spec": "顶部状态栏精确还原反复输入又删空的焦虑停顿",
+      "animation": "2:56–2:58.2 正在输入 → 2:58.2–2:59.0 消失 → 2:59.0–3:00.5 再次输入 → 3:00.8 弹出长句"
+    },
+    {
+      "ui_id": "UI_21",
+      "shot_id": "S27",
+      "time_range": "3:03–3:10",
+      "component": "CornerScreenGlimpse",
+      "target_surface": "KEY_08 左下角苏晴手机微光一瞥（极克制弱显）",
+      "text_lines": [
+        "阿屿（最靠谱）"
+      ],
+      "style_spec": "低对比微光透视叠加，仅停留 2 秒点睛，不喧宾夺主",
+      "animation": "3:06.0 随镜头微推轻现 2 秒后淡去"
+    },
+    {
+      "ui_id": "UI_22",
+      "shot_id": "S29",
+      "time_range": "3:16–3:20",
+      "component": "WeChatSettingsActionUI",
+      "target_surface": "L6 微信聊天详情页 + 备注编辑页",
+      "text_lines": [
+        "置顶聊天：[开关由绿 #07C160 滑为灰 #E5E5E5]",
+        "备注修改：晴子☀️ → 逐字回删 → 苏晴 → 点击【完成】"
+      ],
+      "style_spec": "明亮清醒的日间白底 UI（呼应卧室主灯大亮）",
+      "animation": "3:16.4 滑块干脆关闭 → 3:17.2 切备注栏 3 格退格删除 → 3:18.5 键入「苏晴」并点击完成"
+    },
+    {
+      "ui_id": "UI_23",
+      "shot_id": "S30",
+      "time_range": "3:20–3:24",
+      "component": "PropCardTextOverlay",
+      "target_surface": "PRP_13 星星集点卡底部空白栏",
+      "text_lines": [
+        "满赠温牛奶一杯"
+      ],
+      "style_spec": "暖棕色手账印章字体，贴合卡片落入收纳盒的位移轨迹",
+      "animation": "随卡片在鼓点第 3 拍落入盒中一闪而过"
+    },
+    {
+      "ui_id": "UI_24",
+      "shot_id": "S31",
+      "time_range": "3:24–3:28",
+      "component": "StickyNoteHandwriting",
+      "target_surface": "PRP_12 收纳盒右上角空白淡黄便签",
+      "text_lines": [
+        "2019–2025",
+        "谢谢你陪我走过这一程。"
+      ],
+      "style_spec": "洒脱清爽的黑色细钢笔手写体 #2B2B2B",
+      "animation": "胶带「嘶啦」封箱后（3:25.2），手写字 1.8 秒逐笔浮现"
+    },
+    {
+      "ui_id": "UI_25",
+      "shot_id": "S36",
+      "time_range": "3:57–4:06",
+      "component": "WeChatFinalFarewellUI",
+      "target_surface": "L6 微信聊天框（顶栏已变为：苏晴）",
+      "text_lines": [
+        "顶栏：苏晴",
+        "苏晴（白气泡）：阿屿，谢谢你这六年一直都在。我们永远是最好的朋友，对不对？",
+        "林屿（绿气泡）：当然啦。以后要一直开心，苏晴。"
+      ],
+      "style_spec": "顶栏静默改为「苏晴」形成无声催泪细节；柔和柔白屏光，不撤回、不犹豫",
+      "animation": "3:57.5 展示对方消息 → 4:00.5 沉稳逐字敲出回复 → 4:03.8 发送停留 1.8s → 4:05.6 干脆黑屏锁屏切镜"
+    },
+    {
+      "ui_id": "UI_26",
+      "shot_id": "S38",
+      "time_range": "4:19–4:19.5",
+      "component": "StarFlashSymbol",
+      "target_surface": "KEY_01 0.5 秒极速闪回中心视觉锚点",
+      "text_lines": [
+        "★"
+      ],
+      "style_spec": "手绘白色涂改液歪扭小星 SVG，轻微发光",
+      "animation": "仅闪现 15 帧（0.5 秒），精准卡在「却放任我等」前高音"
+    },
+    {
+      "ui_id": "UI_27",
+      "shot_id": "S39",
+      "time_range": "4:26–4:38",
+      "component": "DeskCalendarFlipUI",
+      "target_surface": "BG_04 书桌右侧极简小台历贴片",
+      "text_lines": [
+        "2025 · 11 → 2026 · 01 → 2026 · 03"
+      ],
+      "style_spec": "手账木座纸质台历质感，轻柔 3D 翻页动效",
+      "animation": "同步 BG_01 → BG_03 → BG_04 跨季溶叠依次翻定在 2026 · 03"
+    },
+    {
+      "ui_id": "UI_28",
+      "shot_id": "S40",
+      "time_range": "4:38–4:50",
+      "component": "ReceiptFlashBadge",
+      "target_surface": "屏幕左下角极简手账风格热饮小票一闪",
+      "text_lines": [
+        "热燕麦拿铁  × 1"
+      ],
+      "style_spec": "米白锯齿热敏小票轻贴片，0.85 透明度，2 秒轻划出画",
+      "animation": "4:40.0 轻轻滑入展示 2.2s 后向上轻淡退出"
+    },
+    {
+      "ui_id": "UI_29",
+      "shot_id": "S41",
+      "time_range": "4:50–5:03",
+      "component": "PropStencilOverlay",
+      "target_surface": "BG_07 熄灭路灯柱身（呼应 UI_01 首尾闭环）",
+      "text_lines": [
+        "07"
+      ],
+      "style_spec": "晨光下清晰的旧漆编号 07，紧贴灯柱随镜头上摇移出底部",
+      "animation": "4:54.0 路灯暖黄光晕层瞬间熄灭（opacity 1→0 in 2 frames）同步「咔嗒」声"
+    },
+    {
+      "ui_id": "UI_30",
+      "shot_id": "S42",
+      "time_range": "5:03–5:13",
+      "component": "EndingTitleCard",
+      "target_surface": "BG_15 上半屏澄澈晨空留白区",
+      "text_lines": [
+        "《挚友》",
+        "不再做守着街角的路灯，我要去往自己的清晨与星光。"
+      ],
+      "style_spec": "主标题：清雅手写毛笔/钢笔体 #3A322C（微暖金描光）；副标题：极细宋体 26px 字距 0.18em",
+      "animation": "5:06.5 主片名 1.5s 柔和淡入 → 5:08.5 副标题 1.5s 淡入 → 5:11.5 全屏缓黑落幕"
+    }
+  ]
+}

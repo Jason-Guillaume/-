@@ -1,0 +1,22 @@
+{
+  "request_id": "076bdaed-95dd-942c-86e1-95732b001ba0",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "08a68507-936a-43e5-9811-b7850354ee7c",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:14:45.002",
+    "scheduled_time": "2026-12-17 18:14:57.606",
+    "end_time": "2026-12-17 18:17:37.556",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/13/20261217/cf99eaa7/b8839345b1f74c92a8621bad072a7e6a-metadata_8kD3lP6q_491330aec7bc.mp4?Expires=1797589056&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=3zlHlcQbuAqCLfa%2FEAcJ1fg5Whg%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，沉静克制的双人中近景缓慢推进镜头：窗外细雨划过玻璃，顾川神态从容真诚，轻轻将热茶推向林屿面前，微微颔首语气温和诚恳地开口交谈，眼神流露出对苏晴的真心珍视与对林屿的礼貌歉意；对面的林屿静静聆听，手指轻轻摩挲微热的杯壁，缓慢眨眼，神情体面平静却难掩眼底深处的一丝酸楚。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

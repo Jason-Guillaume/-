@@ -1,0 +1,741 @@
+{
+  "keyframes": {
+    "V02": {
+      "id": "V02",
+      "act": "第二幕·主歌1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V02.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/28/20261217/c866f433/3a7a8384-984b-4514-9b77-ddd9407a41cc_0.png?Expires=1797587607&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=b8TKszNThhtXPz3uiRjiG3Yg2cc%3D",
+      "task_id": "0d38f809-bf8e-465b-993b-76bce603bd46",
+      "request_id": "28269489-ede7-97a1-9ea1-cbf634939d64",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9770,
+        "output_tokens": 2,
+        "total_tokens": 9772,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.9
+    },
+    "V03": {
+      "id": "V03",
+      "act": "第二幕·主歌1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V03.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/83/20261217/c866f433/f88917a7-fbbd-43e6-8ea3-deb242e388e5_0.png?Expires=1797587607&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=EbOsT69GFPrehlVUePDpo5irKeM%3D",
+      "task_id": "d6fdafe4-8fe3-4262-8004-494a13d7eeea",
+      "request_id": "3b3f090c-6d5f-9fdb-882c-34f289669660",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9765,
+        "output_tokens": 2,
+        "total_tokens": 9767,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.9
+    },
+    "V04": {
+      "id": "V04",
+      "act": "第二幕·主歌1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V04.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/32/20261217/c866f433/b5c4eb39-975c-495a-be40-c7d741878c7d_0.png?Expires=1797587622&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=ugtpbng48oSLqR9UKZKlwgoqwus%3D",
+      "task_id": "efe95323-cb20-4a4a-af33-b9929c883413",
+      "request_id": "2746acba-809a-9443-adb6-d2c484f49a13",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9837,
+        "output_tokens": 2,
+        "total_tokens": 9839,
+        "size": "1280*720"
+      },
+      "elapsed_s": 13.7
+    },
+    "V01": {
+      "id": "V01",
+      "act": "第一幕·前奏",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V01.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/9f/20261217/855d139c/b1cd1c8c-f170-435e-a8a4-d41da7134dcc_0.png?Expires=1797588006&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=AA47AY5JLjqQMIKolqb1E2vFRsg%3D",
+      "task_id": "6d1976f4-976e-4c10-b242-7e09ac2bab2e",
+      "request_id": "18c8d7bb-353b-9a02-ae23-bf79cdc5cc60",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 2351,
+        "output_tokens": 2,
+        "total_tokens": 2353,
+        "size": "1280*720"
+      },
+      "elapsed_s": 33.1
+    },
+    "V05": {
+      "id": "V05",
+      "act": "第三幕·副歌1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V05.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/26/20261217/c866f433/1be50a8e-5be1-4c1c-992b-a47d90a75b8f_0.png?Expires=1797587990&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=%2BfEOCCePFBl7XFHbUbkn%2Bw4JTFs%3D",
+      "task_id": "ea42f48f-ded6-4fe6-9dbc-17a82f89b404",
+      "request_id": "3807b798-da85-99c4-a93b-f327a40cb4f6",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 19342,
+        "output_tokens": 2,
+        "total_tokens": 19344,
+        "size": "1280*720"
+      },
+      "elapsed_s": 21.1
+    },
+    "V07": {
+      "id": "V07",
+      "act": "第三幕·副歌1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V07.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/14/20261217/c866f433/62ad152a-a7fe-4fb0-8635-a8cd8c8efef7_0.png?Expires=1797587641&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=HMREXkcau0U6MT4I9yTtjLw8xsU%3D",
+      "task_id": "3d3a361a-cef8-4d3d-8e22-882119d8a52a",
+      "request_id": "c86d80c5-f037-9338-8ae6-ff6884b3e4a7",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 19270,
+        "output_tokens": 2,
+        "total_tokens": 19272,
+        "size": "1280*720"
+      },
+      "elapsed_s": 17.7
+    },
+    "V06": {
+      "id": "V06",
+      "act": "第三幕·副歌1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V06.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/26/20261217/c866f433/e4697509-f839-428d-87e3-5fe4ef813a94_0.png?Expires=1797587639&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=C36RiMLEBeqNrRz7ZeSi5V1WnsE%3D",
+      "task_id": "5b103028-7ccd-4515-8e0e-8ddbc6362933",
+      "request_id": "494952e2-d509-9c5f-9a97-58bf138edf44",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 19283,
+        "output_tokens": 2,
+        "total_tokens": 19285,
+        "size": "1280*720"
+      },
+      "elapsed_s": 20.2
+    },
+    "V08": {
+      "id": "V08",
+      "act": "第三幕·副歌1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V08.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/e3/20261217/c866f433/7f9b197d-06fc-4035-977a-68c988429d6b_0.png?Expires=1797587990&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=q5YpOt0G4g98V%2BLSKl2tihM3Ssc%3D",
+      "task_id": "e9957fca-62fd-4702-ba8b-4d5dfa8efb77",
+      "request_id": "089f6506-861d-9f07-b16c-3a869c0b91cd",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 19301,
+        "output_tokens": 2,
+        "total_tokens": 19303,
+        "size": "1280*720"
+      },
+      "elapsed_s": 20.0
+    },
+    "V11": {
+      "id": "V11",
+      "act": "第五幕·主歌2",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V11.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/ac/20261217/c866f433/9c4a5b38-a5e4-4130-b06a-0fbde2c4e0e3_0.png?Expires=1797587656&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=u5%2F1oxK5NhQNQembzXWYIFX9%2BPQ%3D",
+      "task_id": "f8fbe3f5-f2c4-4c26-943b-80d711f3f1eb",
+      "request_id": "94fff49e-272f-9224-90f4-caedc1a59995",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9787,
+        "output_tokens": 2,
+        "total_tokens": 9789,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.1
+    },
+    "V10": {
+      "id": "V10",
+      "act": "第五幕·主歌2",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V10.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/fe/20261217/c866f433/fa2b4419-9e36-456d-af33-45334eb5749c_0.png?Expires=1797587659&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=NOgC5Nkrht4IlZ73jSgeetAd4RQ%3D",
+      "task_id": "b65100f5-0daa-4a81-a8c0-0195bf6f3f2f",
+      "request_id": "a8806756-b903-9b6d-a8e7-0db4854e7953",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 19201,
+        "output_tokens": 2,
+        "total_tokens": 19203,
+        "size": "1280*720"
+      },
+      "elapsed_s": 17.2
+    },
+    "V09": {
+      "id": "V09",
+      "act": "第四幕·间奏1",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V09.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/00/20261217/c866f433/baa87805-ed74-4ccb-80f3-e24a978b8d99_0.png?Expires=1797587661&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=rdNRPI3o3nNOzgSNXAfFRN0DH6I%3D",
+      "task_id": "efd2bff7-b16b-4250-ae57-76a5287bf6db",
+      "request_id": "1bbcd9cc-dbca-9b53-a989-b06de0b8dbab",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 20577,
+        "output_tokens": 2,
+        "total_tokens": 20579,
+        "size": "1280*720"
+      },
+      "elapsed_s": 20.4
+    },
+    "V12": {
+      "id": "V12",
+      "act": "第六幕·副歌2",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V12.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/c5/20261217/c866f433/dba7cf83-4555-436a-b7c7-a51160475ce9_0.png?Expires=1797587669&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=wui5CryAlDICUS71s5%2FVqxjB49g%3D",
+      "task_id": "f4b23d15-704e-448b-abc8-df0878d0eb7b",
+      "request_id": "c25636e8-279b-9d93-937e-0522dbccb665",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9763,
+        "output_tokens": 2,
+        "total_tokens": 9765,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.0
+    },
+    "V13": {
+      "id": "V13",
+      "act": "第六幕·桥段",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V13.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/e7/20261217/c866f433/f4b58591-9fbb-4b2a-8c46-75e47e8995f5_0.png?Expires=1797587673&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=xxIlOgPJ6DZzFhl1nRHbihmuHRg%3D",
+      "task_id": "a02ec7f4-9a08-46bb-9e86-31e4e3c18a48",
+      "request_id": "9db3bc61-d3d6-90b3-8095-39e206068ab0",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9823,
+        "output_tokens": 2,
+        "total_tokens": 9825,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.1
+    },
+    "V14": {
+      "id": "V14",
+      "act": "第六幕·桥段高潮",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V14.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/db/20261217/c866f433/46186bcd-e920-46c4-a5d6-da14cc56f481_0.png?Expires=1797587675&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=JVpUb0ZtgpPv1CKN7LdI4Pqh7KY%3D",
+      "task_id": "eee67a8a-652d-436f-96bf-a7fc60eee623",
+      "request_id": "d6810c46-8195-9aec-960f-d42a597e7373",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9782,
+        "output_tokens": 2,
+        "total_tokens": 9784,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.5
+    },
+    "V15": {
+      "id": "V15",
+      "act": "第七幕·间奏2",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V15.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/6c/20261217/c866f433/2f66db0e-99f5-401d-9eb7-9a6d02a97e30_0.png?Expires=1797587684&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=MdU3rvgPVwUBawaRe1NJ6nhu824%3D",
+      "task_id": "dd0cc6bf-2974-40ac-a8c7-405da55fb61f",
+      "request_id": "cbfdb3de-92f6-97f7-abc9-fae0a8ddef44",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9744,
+        "output_tokens": 2,
+        "total_tokens": 9746,
+        "size": "1280*720"
+      },
+      "elapsed_s": 13.8
+    },
+    "V16": {
+      "id": "V16",
+      "act": "第八幕·终极高潮",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V16.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/54/20261217/c866f433/b354285b-9290-4b47-aa7d-25d2881650b9_0.png?Expires=1797587990&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=%2Blghe6k7E%2BhxtwCF8WK0%2BQzIZXY%3D",
+      "task_id": "b4a5cbac-648f-4793-988a-b644ed473e16",
+      "request_id": "3e637a1c-8d31-9e77-81ba-b03b8e4e1bfc",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 19265,
+        "output_tokens": 2,
+        "total_tokens": 19267,
+        "size": "1280*720"
+      },
+      "elapsed_s": 21.5
+    },
+    "V17": {
+      "id": "V17",
+      "act": "第八幕·终极高潮",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V17.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/79/20261217/c866f433/4d79a842-1524-44bd-81ca-c631eaf7dbf1_0.png?Expires=1797587696&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=iIGlGHyE%2BilXb3WvtvE1xbY0AXM%3D",
+      "task_id": "2118d8e4-ab4f-4997-af59-0dae3e169601",
+      "request_id": "b8899873-a179-9a10-9d88-a870d2fc69e3",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 20497,
+        "output_tokens": 2,
+        "total_tokens": 20499,
+        "size": "1280*720"
+      },
+      "elapsed_s": 21.2
+    },
+    "V18": {
+      "id": "V18",
+      "act": "第八幕·泪点巅峰",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V18.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/f0/20261217/c866f433/0b493d71-3f44-4ac4-b4be-550d87122479_0.png?Expires=1797587698&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=0kYsYSu8MSENOuDVaYAB9lYOFdc%3D",
+      "task_id": "ec1ef600-945b-41dc-8b0a-d1dc891825bc",
+      "request_id": "34e6c065-99a9-904a-bf52-32bef7a40c11",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9761,
+        "output_tokens": 2,
+        "total_tokens": 9763,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.1
+    },
+    "V20": {
+      "id": "V20",
+      "act": "尾声·新生清晨",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V20.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/1e/20261217/c866f433/291e5174-4d56-4298-81b8-c6e9cb4f98f6_0.png?Expires=1797588008&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=w39RzEm5k5v4W41BspEOoOes4tA%3D",
+      "task_id": "d7c3e427-7bab-4e17-9453-f7125cb20dff",
+      "request_id": "5ac1c1f6-a700-9279-901a-341c8c7d449b",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9779,
+        "output_tokens": 2,
+        "total_tokens": 9781,
+        "size": "1280*720"
+      },
+      "elapsed_s": 14.1
+    },
+    "V21": {
+      "id": "V21",
+      "act": "尾声·星辰与路灯终极彩蛋",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V21.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/fb/20261217/c866f433/87317eb6-134f-4f99-88ca-01a7835d7327_0.png?Expires=1797588009&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=pDdDnAToLKDzoJvCwbU410esyiQ%3D",
+      "task_id": "7ac0d42e-7ae1-41ce-a3d2-3aed7fef0363",
+      "request_id": "00f636ae-f5d5-98af-80d7-8e90ac9d237a",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 9782,
+        "output_tokens": 2,
+        "total_tokens": 9784,
+        "size": "1280*720"
+      },
+      "elapsed_s": 16.9
+    },
+    "V19": {
+      "id": "V19",
+      "act": "尾声·雨过天晴",
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/keyframes/V19.png",
+      "oss_url": "https://dashscope-f4de.oss-accelerate.aliyuncs.com/1d/8c/20261217/855d139c/4f925949-9e02-4132-8449-588e8563bced_0.png?Expires=1797588022&OSSAccessKeyId=LTAI5tRcsWJEymQaTsKbKqGf&Signature=6NG%2BhaWOkVDZAzB8nwWLdsMNz9E%3D",
+      "task_id": "625f308b-3601-4127-8e13-553c918c1474",
+      "request_id": "4e8d1183-1e13-9e7b-b67b-00a44071c9a8",
+      "usage": {
+        "image_count": 1,
+        "input_tokens": 1827,
+        "output_tokens": 2,
+        "total_tokens": 1829,
+        "size": "1280*720"
+      },
+      "elapsed_s": 30.4
+    }
+  },
+  "videos": {
+    "V01": {
+      "id": "V01",
+      "act": "第一幕·前奏",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V01.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/37/20261217/cf99eaa7/b6550faf83b44eb982143bb897961822-metadata_9ZaPPQDa_0755cb58035d.mp4?Expires=1797588310&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=OUtHvs95vgeG7bicIB60zJGKNuo%3D",
+      "task_id": "e3ec0cfd-5043-4df4-ba85-b8450b919272",
+      "request_id": "78bf3022-7bcf-9e4b-a484-45c89395ebad",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 184.2
+    },
+    "V03": {
+      "id": "V03",
+      "act": "第二幕·主歌1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V03.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/8a/20261217/cf99eaa7/01c39d89c25343cb99ea3205d143b60a-metadata_g9Q87YHS_cb26404c7255.mp4?Expires=1797588328&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=ojGPnH9rxbubL0cdIuD5nUDXSGI%3D",
+      "task_id": "793e5300-7fa9-4e09-b87c-20ff3317b5ff",
+      "request_id": "8c72f51f-adb4-9532-8b23-ca3198ff832e",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 206.2
+    },
+    "V02": {
+      "id": "V02",
+      "act": "第二幕·主歌1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V02.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/02/20261217/cf99eaa7/568400d3e19342a192e34ac7e6845188-metadata_YYBHkizy_0f9f5817bc05.mp4?Expires=1797588493&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=t1f5%2B%2BIg9R%2F7hbMHGa6Dk1mMXLE%3D",
+      "task_id": "bbab9a67-133d-41ab-8308-011c3219c312",
+      "request_id": "9ca44b13-320e-9a5a-95f7-bd19637448b4",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 371.2
+    },
+    "V04": {
+      "id": "V04",
+      "act": "第二幕·主歌1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V04.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/5c/20261217/cf99eaa7/14d745e7d5134372b213a0092f57ef78-metadata_8iAivLZo_0fe3ffc05f47.mp4?Expires=1797588510&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=kgNz22hXaLdbF%2B3ro%2Fp%2Bj4n5Jx8%3D",
+      "task_id": "39493330-dce0-4625-8582-0de5e7e78e3b",
+      "request_id": "9e2bfba6-9e0b-97de-8473-df9db3d0a1d3",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 208.4
+    },
+    "V05": {
+      "id": "V05",
+      "act": "第三幕·副歌1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V05.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/84/20261217/cf99eaa7/d3887b378bff493b87d6ee3886592e5d-metadata_r5HXvAYJ_47c7bbba02e5.mp4?Expires=1797588687&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=U3RJOp0lpH7RLcLeKtTCZjRLRGE%3D",
+      "task_id": "05ba07f1-b031-4145-a8a6-51cfa5a7c722",
+      "request_id": "946570ac-5a51-9a2a-81c0-a98a259bfcf5",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 357.1
+    },
+    "V06": {
+      "id": "V06",
+      "act": "第三幕·副歌1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V06.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/5b/20261217/cf99eaa7/b351cc82d62641bda88870461a6d77a3-metadata_i8fOWojE_6f4e1c2c1277.mp4?Expires=1797588711&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=95zK1faP06L1U%2FtRyIdF9KvE%2BoQ%3D",
+      "task_id": "8dad5540-a3a2-4255-8272-334efd899d4c",
+      "request_id": "c38eeb59-c4af-9174-9653-57f51e9f4a63",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 216.4
+    },
+    "V07": {
+      "id": "V07",
+      "act": "第三幕·副歌1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V07.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/d0/20261217/cf99eaa7/56dc9a13abe949e99717b75ab0f8268c-metadata_CZmW0EuT_060d2b027a26.mp4?Expires=1797588879&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=ryXIsjBCGYAS%2Bw9%2FEACG4xS3nQk%3D",
+      "task_id": "c289d099-b937-41bb-a48a-9b83d587118c",
+      "request_id": "8b4f8a47-486e-991a-9550-fa5911c57e0e",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 360.6
+    },
+    "V08": {
+      "id": "V08",
+      "act": "第三幕·副歌1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V08.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/5c/20261217/cf99eaa7/074762f62e01499582b4bbb0d547715f-metadata_pNnsLxoq_d9ad090005fc.mp4?Expires=1797588896&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=PQ01YnavHEUdiqgpRfDmCie4Lj4%3D",
+      "task_id": "0fb14c01-9f57-4368-ad5d-666e1a6cd72d",
+      "request_id": "207d7f94-dddf-95ac-ae50-3b55779387f4",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 211.2
+    },
+    "V09": {
+      "id": "V09",
+      "act": "第四幕·间奏1",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V09.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/35/20261217/cf99eaa7/35049e764981477cac594570a1b07d86-metadata_t8UEydOZ_24d06c9af339.mp4?Expires=1797589042&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=mKHCztwBkShw3Ef3nCeI%2BMqqAd0%3D",
+      "task_id": "627cba0d-4fb7-40be-b8fa-a775bd6536f3",
+      "request_id": "dc48d9ea-1330-920f-b035-2d00b8dd6435",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 335.0
+    },
+    "V10": {
+      "id": "V10",
+      "act": "第五幕·主歌2",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V10.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/13/20261217/cf99eaa7/b8839345b1f74c92a8621bad072a7e6a-metadata_8kD3lP6q_491330aec7bc.mp4?Expires=1797589056&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=3zlHlcQbuAqCLfa%2FEAcJ1fg5Whg%3D",
+      "task_id": "08a68507-936a-43e5-9811-b7850354ee7c",
+      "request_id": "076bdaed-95dd-942c-86e1-95732b001ba0",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 176.2
+    },
+    "V11": {
+      "id": "V11",
+      "act": "第五幕·主歌2",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V11.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/86/20261217/cf99eaa7/28f793bae8604c35805dc3ae1311629f-metadata_awYcMM64_d772c45f0851.mp4?Expires=1797589202&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=H2YTim6VzIe%2BxXGPdO5IGqo7VfI%3D",
+      "task_id": "f220773b-a55d-4d07-a531-0d6fa8774620",
+      "request_id": "9420119f-b00d-976d-9dd0-e5fd807c41d6",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 301.5
+    },
+    "V12": {
+      "id": "V12",
+      "act": "第六幕·副歌2",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V12.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/aa/20261217/cf99eaa7/da7eceaa14ca4c698a4201a53f4d7db2-metadata_Qx4fgf0o_04e3ad9db06a.mp4?Expires=1797589220&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=nFoFM2YYeIevkNfsvY0llex%2Fw7c%3D",
+      "task_id": "8881701e-627f-499c-91c4-8f1978a01b1c",
+      "request_id": "9c3802bb-58e2-9e83-95f9-51926ad8df20",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 170.5
+    },
+    "V14": {
+      "id": "V14",
+      "act": "第六幕·桥段高潮",
+      "duration": 5,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V14.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/a6/20261217/cf99eaa7/f2be3bf90f4a4cc1bad26dd91416a2c0-metadata_MXeUljvf_6b7f408161ee.mp4?Expires=1797589308&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=IJyX9248%2BgpfCV8lrGvIobCVaJ8%3D",
+      "task_id": "1ba4bd4d-75b9-48c5-b8e6-4c7cc620a579",
+      "request_id": "63f8d96a-3597-9849-929f-c491668943e1",
+      "usage": {
+        "duration": 5.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 5.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 109.9
+    },
+    "V13": {
+      "id": "V13",
+      "act": "第六幕·桥段",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V13.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/3b/20261217/cf99eaa7/790b1450346a4db8829cc0db8eb60954-metadata_UvtFg0kq_652e311df1da.mp4?Expires=1797589369&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=5Ju8vt5gBNOaNoHKrBf933BrfyY%3D",
+      "task_id": "63030296-5830-46c1-b2bb-d119b9604e14",
+      "request_id": "52bb792f-735d-9a9b-ae5a-2103969a2440",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 314.3
+    },
+    "V15": {
+      "id": "V15",
+      "act": "第七幕·间奏2",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V15.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/b3/20261217/cf99eaa7/c99446e9834148088e04d98b079928d2-metadata_iLA9zyYz_b947a26ceea9.mp4?Expires=1797589472&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=KJNA3Piuoal9%2BqtnkBIZAUC%2BHEk%3D",
+      "task_id": "82716001-889e-4184-b0aa-09fd688f73c4",
+      "request_id": "846cae86-eb36-9e2d-ab5b-ad46bf69c72f",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 256.1
+    },
+    "V16": {
+      "id": "V16",
+      "act": "第八幕·终极高潮",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V16.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/b9/20261217/cf99eaa7/8586f092e36a4d89827eab6fe4f5d38c-metadata_RDGTDwVQ_8aef3883da7b.mp4?Expires=1797589527&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=uo13KPY8b2JEvvI%2BySf4z9skyEs%3D",
+      "task_id": "2b9dc7b5-d301-4a58-ac46-bb2a24c2489f",
+      "request_id": "602658bb-1779-9c09-80f0-66993eeed0d3",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 218.0
+    },
+    "V17": {
+      "id": "V17",
+      "act": "第八幕·终极高潮",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V17.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/78/20261217/cf99eaa7/8cc6ba077b854632ac737934762144c2-metadata_XKPh1IRV_e66238ac6662.mp4?Expires=1797589667&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=mkPHmiVbhSMUkSj97SrXQ498XOk%3D",
+      "task_id": "a83466d9-1951-4395-8a64-926c8b6ebb8a",
+      "request_id": "1c637a3c-888a-9fef-93eb-80f5bc9f240a",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 297.2
+    },
+    "V18": {
+      "id": "V18",
+      "act": "第八幕·泪点巅峰",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V18.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/97/20261217/cf99eaa7/fbef7bc7a9ac4cdb96ba364b6487c460-metadata_p94hSFf8_8e7033993730.mp4?Expires=1797589729&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=xqyrB1PohobRqO15A%2Bcz5KSbHGc%3D",
+      "task_id": "8ba98319-4923-4c7b-9c26-44da21611aa2",
+      "request_id": "c5b9193b-e517-94cd-9311-bbf0195635c8",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 257.3
+    },
+    "V19": {
+      "id": "V19",
+      "act": "尾声·雨过天晴",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V19.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/88/20261217/cf99eaa7/3bea04d88dd04d7a8bdf3df160e6e891-metadata_gFgHb0LT_6a964945024e.mp4?Expires=1797589835&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=Xblf%2F1GAai4h6JDASxjV45twBE4%3D",
+      "task_id": "185e5c45-a97b-4e56-8fb0-0a2154ffc46a",
+      "request_id": "26b35fa4-f67f-9a70-a236-8f1b4efc6536",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 306.6
+    },
+    "V20": {
+      "id": "V20",
+      "act": "尾声·新生清晨",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V20.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/28/20261217/cf99eaa7/4365e34d85be4f62ae72d8dbd65d5e00-metadata_Kmy3LEPg_f366e00e25c1.mp4?Expires=1797589900&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=lw%2FtR%2BlGW%2B74C317YkT%2BXWw68vg%3D",
+      "task_id": "46426790-800c-4cca-b97c-c1dca6f5d3c7",
+      "request_id": "f0a1ef07-1d6c-97a0-a973-d7bcc2f8c1e7",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 234.5
+    },
+    "V21": {
+      "id": "V21",
+      "act": "尾声·星辰与路灯终极彩蛋",
+      "duration": 10,
+      "file": "/Users/a1/Desktop/视频制作/挚友/wan_3d_film/videos/V21.mp4",
+      "oss_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/e5/20261217/cf99eaa7/39de9fbca50843e68739407b9a4c8711-metadata_mz8PR8oM_bc46cfc433e3.mp4?Expires=1797589997&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=suGpN5k4Xf7StcLrvAHqoXSfxHQ%3D",
+      "task_id": "3c02c002-ff1e-43c2-9e18-f1fd8dc1984e",
+      "request_id": "ed98ebc5-5a47-9d96-8e4a-32cf7aa02f5a",
+      "usage": {
+        "duration": 10.0,
+        "SR": 720,
+        "video_count": 1,
+        "output_video_duration": 10.0,
+        "input_video_duration": 0.0,
+        "fps": 30,
+        "ratio": "16:9"
+      },
+      "elapsed_s": 267.1
+    }
+  }
+}

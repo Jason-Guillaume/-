@@ -1,0 +1,22 @@
+{
+  "request_id": "207d7f94-dddf-95ac-ae50-3b55779387f4",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "0fb14c01-9f57-4368-ad5d-666e1a6cd72d",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:11:35.218",
+    "scheduled_time": "2026-12-17 18:11:53.358",
+    "end_time": "2026-12-17 18:14:57.531",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/5c/20261217/cf99eaa7/074762f62e01499582b4bbb0d547715f-metadata_pNnsLxoq_d9ad090005fc.mp4?Expires=1797588896&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=PQ01YnavHEUdiqgpRfDmCie4Lj4%3D",
+    "orig_prompt": "顶级现代都市东方美型3D动画电影质感，富有情感余韵的缓慢拉远镜头：暖灯通明的城市公交车缓缓加速驶离公交站，车尾明亮玻璃窗内苏晴回头挥手的温暖身影随着车尾红色光斑渐渐远去；独自留在07号路灯人行道上的林屿目送公交车消失在街角，举起挥别的手缓缓垂落身侧，一阵秋风吹动他的栗色刘海与衣角，他安静站在暖黄光柱里轻轻眨眼，孤单却温柔。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

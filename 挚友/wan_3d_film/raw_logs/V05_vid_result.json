@@ -1,0 +1,22 @@
+{
+  "request_id": "946570ac-5a51-9a2a-81c0-a98a259bfcf5",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "05ba07f1-b031-4145-a8a6-51cfa5a7c722",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:05:38.079",
+    "scheduled_time": "2026-12-17 18:08:19.876",
+    "end_time": "2026-12-17 18:11:29.505",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/84/20261217/cf99eaa7/d3887b378bff493b87d6ee3886592e5d-metadata_r5HXvAYJ_47c7bbba02e5.mp4?Expires=1797588687&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=U3RJOp0lpH7RLcLeKtTCZjRLRGE%3D",
+    "orig_prompt": "顶级现代都市东方美型3D动画电影质感，天气晴朗干燥无雨，温暖如诗的黄昏逆光缓慢横移镜头：金色晚霞与温暖晴朗晚风轻柔拂过天台，苏晴焦糖栗色长发随风轻扬，她戴着一只耳机听着歌开怀浅笑，微微偏头朝身旁的林屿眨眼说话；林屿温柔含笑注视着她，右手在栏杆上微微朝她指尖挪近半寸又克制停住，橘金色逆光光晕在两人发梢与肩头流淌。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

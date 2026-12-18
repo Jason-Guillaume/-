@@ -1,0 +1,22 @@
+{
+  "request_id": "c5b9193b-e517-94cd-9311-bbf0195635c8",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "8ba98319-4923-4c7b-9c26-44da21611aa2",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:24:40.914",
+    "scheduled_time": "2026-12-17 18:25:35.745",
+    "end_time": "2026-12-17 18:28:51.426",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/97/20261217/cf99eaa7/fbef7bc7a9ac4cdb96ba364b6487c460-metadata_p94hSFf8_8e7033993730.mp4?Expires=1797589729&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=xqyrB1PohobRqO15A%2Bcz5KSbHGc%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，极致戳心的高潮慢镜特写：背景深绿雨伞的成双身影温柔消失在雨夜暖黄光斑尽头；前景中林屿一直强撑的挥手缓缓垂落，他轻轻转过身，紧绷的微笑终于松开，长睫轻轻颤动，一滴晶莹清澈的泪珠滑过微红的眼眶与银框眼镜下方，他静静停顿半秒，随即抬手用指背温柔拭去泪痕，嘴角重新泛起一抹如释重负的平静浅笑。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

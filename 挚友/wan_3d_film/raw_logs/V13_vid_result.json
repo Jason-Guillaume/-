@@ -1,0 +1,22 @@
+{
+  "request_id": "52bb792f-735d-9a9b-ae5a-2103969a2440",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "63030296-5830-46c1-b2bb-d119b9604e14",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:17:41.210",
+    "scheduled_time": "2026-12-17 18:20:04.640",
+    "end_time": "2026-12-17 18:22:51.515",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/3b/20261217/cf99eaa7/790b1450346a4db8829cc0db8eb60954-metadata_UvtFg0kq_652e311df1da.mp4?Expires=1797589369&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=5Ju8vt5gBNOaNoHKrBf933BrfyY%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，情绪递进的缓慢推近特写：细雨飘落在林屿透明伞面上，暖光映亮他清秀的脸庞；他静静注视着窗内，微紧的眉宇一点点温柔舒展开来，眼底的委屈逐渐褪去，取而代之的是一种深沉清醒的心疼与温柔决意，轻轻眨眼后嘴角露出一抹极轻的释然浅笑，转身准备离开。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

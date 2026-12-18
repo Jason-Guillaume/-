@@ -1,0 +1,22 @@
+{
+  "request_id": "846cae86-eb36-9e2d-ab5b-ad46bf69c72f",
+  "model": "wan3.0-video",
+  "output": {
+    "task_id": "82716001-889e-4184-b0aa-09fd688f73c4",
+    "task_status": "SUCCEEDED",
+    "submit_time": "2026-12-17 18:20:24.902",
+    "scheduled_time": "2026-12-17 18:21:50.559",
+    "end_time": "2026-12-17 18:24:34.330",
+    "video_url": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/b3/20261217/cf99eaa7/c99446e9834148088e04d98b079928d2-metadata_iLA9zyYz_b947a26ceea9.mp4?Expires=1797589472&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=KJNA3Piuoal9%2BqtnkBIZAUC%2BHEk%3D",
+    "orig_prompt": "顶级东方美型3D国漫电影质感，行云流水的一镜到底连续动作镜头：暖黄台灯下，林屿修长干净的双手轻柔把银色星星挂坠和电影票根妥帖放进牛皮纸盒，合上盒盖，顺滑地贴上一道牛皮封箱胶带将回忆封存，随后拿起桌旁包装精致的小小奶油礼盒与透明雨伞，平静转身推开房门步入夜色走廊。"
+  },
+  "usage": {
+    "duration": 10.0,
+    "SR": 720,
+    "video_count": 1,
+    "output_video_duration": 10.0,
+    "input_video_duration": 0.0,
+    "fps": 30,
+    "ratio": "16:9"
+  }
+}

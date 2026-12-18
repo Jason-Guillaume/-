@@ -1,0 +1,21 @@
+# macOS & OS files
+.DS_Store
+._*
+
+# Secrets & Environment
+.env
+.env.*
+*.env
+
+# Dependencies & Caches
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+
+# Blender backups
+*.blend1
+
+# Files exceeding GitHub 100MB single-file limit (keep locally)
+挚友/out/挚友_3D电影版_5m13s_1080p.mp4
+挚友/out/挚友_3D电影版_5m13s_1080p.zip
