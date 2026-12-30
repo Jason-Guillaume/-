@@ -1,0 +1,900 @@
+{
+  "song": "第一次",
+  "prefix": "s9_first_time_manju",
+  "title": "第一次",
+  "artist": "光良",
+  "target_dur": 263.39,
+  "audio_path": "/root/.gemini/antigravity/scratch/ai-mv-studio/第一次/audio/song_master.mp3",
+  "output_mp4": "/root/.gemini/antigravity/scratch/ai-mv-studio/第一次/manju_3d/out/第一次_3D动态AI漫剧完整版_1080p.mp4",
+  "lyrics_json": "/root/.gemini/antigravity/scratch/ai-mv-studio/第一次/manju_3d/verified_full_lyrics.json",
+  "scene_tags": [],
+  "characters": [
+    {
+      "id": "CHAR_SONGCHE_3D_SHEET",
+      "size": "1536x1024",
+      "crop_portrait": "CHAR_SONGCHE_PORTRAIT.png",
+      "refs": [],
+      "prompt": "Clean theatrical 3D CG donghua male college-youth model sheet (STRICTLY ZERO text labels, ZERO letters) on a sunny bright summer sky-cream backdrop showing ONE distinct 21-year-old East Asian 3D stylized donghua male college junior (Song Che). Layout: Left half large 3/4 chest-up portrait with bright clean bashful earnest smile and faint rosy blush at his ear tips; Right half three expression renders (top-right flustered shy blush avoiding gaze, middle-right brave nervous heart-pounding look, bottom-right adoring sunlit tender smile). Distinctive fresh young collegiate appearance (YOUNGER & softer than mature pilots/designers): bright clear fair youthful skin, soft neat airy short natural jet-black collegiate hair with light brow-skimming bangs, sparkling shy dark eyes, faint rosy ear-tip blush. Wearing an unbuttoned relaxed pale sky-blue cotton button-up shirt with neatly rolled sleeves over a crisp plain white crewneck T-shirt."
+    },
+    {
+      "id": "CHAR_SONGCHE_FULLBODY",
+      "size": "1024x1536",
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png"
+      ],
+      "prompt": "Full-body head-to-toe standing 3D CG stylized donghua render of the exact 21-year-old male college student from reference 1 (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy blush at ear tips) against a crisp sunny cream-blue studio backdrop. Wearing his unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over a crisp plain white crewneck T-shirt, loose off-white straight cotton chino trousers, clean white low-top canvas sneakers, holding an unbranded embossed clear glass bottle of sparkling orange soda (zero paper label or text). Youthful 7.5-head 3D donghua proportions, ZERO 2D black outlines."
+    },
+    {
+      "id": "CHAR_LITONG_3D_SHEET",
+      "size": "1536x1024",
+      "crop_portrait": "CHAR_LITONG_PORTRAIT.png",
+      "refs": [],
+      "prompt": "Clean theatrical 3D CG donghua female college-youth model sheet (STRICTLY ZERO text labels, ZERO letters) on a luminous bright sunny summer pastel-peach backdrop showing ONE distinct 20-year-old East Asian 3D stylized donghua female college sophomore (Li Tong). Layout: Left half large 3/4 chest-up portrait showing a radiant sweet gentle smile that CLEARLY reveals her distinctive DEEP CHARMING DIMPLES on BOTH cheeks; Right half three expression renders (top-right teasing playful dimpled smirk peeking sideways, middle-right glowing blushing surprise with deep dimples, bottom-right sleepy sweet sunrise smile showing dimples). Distinctive unmistakable sunny college girl silhouette (100% DIFFERENT from every other female lead): lively luminous petite oval face, sparkling crescent smiling eyes, bouncy high chestnut-brown ponytail tied with a bright plain BUTTER-YELLOW fabric ribbon, unmistakable DEEP CHARMING DIMPLES on both cheeks. Wearing a breezy cream-white cotton sundress with delicate pale-yellow floral sprigs layered under a lightweight short white knit cardigan."
+    },
+    {
+      "id": "CHAR_LITONG_FULLBODY",
+      "size": "1024x1536",
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "prompt": "Full-body head-to-toe standing 3D CG stylized donghua render of the exact 20-year-old female college student from reference 1 (bouncy high chestnut-brown ponytail tied with a bright butter-yellow fabric ribbon, sparkling smiling eyes, unmistakable deep charming dimples on both cheeks) against a crisp bright sunny cream studio backdrop. Wearing her breezy cream-white cotton midi dress with subtle pale-yellow floral pattern under a lightweight short white knit cardigan, small woven straw crossbody bag, clean white canvas sneakers. Lively 7.3-head youthful 3D donghua proportions, ZERO 2D black outlines."
+    }
+  ],
+  "shots": [
+    {
+      "id": "F01",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen vivid sunny 17:30 golden-orange summer sunset macro shot beside a clean retro coastal street vending machine (zero text or logos, zero rain). Sunlight blazes warmly through two chilled unbranded embossed clear glass bottles of bright sparkling orange soda beaded with crisp cold droplets as lively golden bubbles fizz steadily upward inside!",
+      "vid_prompt": "3D cinema sparkling-orange-soda establishing shot from <Picture 1>.\n[0s-1.8s] Hundreds of sparkling golden soda bubbles fizz briskly upward inside the two chilled embossed clear glass orange soda bottles while bright sunset rays glitter through cool water droplets.\n[1.8s-3.7s] Camera glides gently back as Song Che's hand lifts one chilled glowing bottle neatly into warm sunlit air."
+    },
+    {
+      "id": "F02",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant 17:30 golden summer sunset 3D CG donghua medium two-shot at the breezy tree-shaded coastal hillside corner. Ears flushed faintly pink with shyness, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) awkwardly holds out a chilled sparkling glass bottle of orange soda; exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) beams joyfully showing her deep charming cheek dimples as she reaches out gladly to accept it.",
+      "vid_prompt": "3D stylized donghua handing-soda shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.6s] Golden summer sunbeams dance through swaying green tree leaves as Song Che nervously extends the chilled glass orange soda bottle with faintly blushing ears.\n[1.6s-3.7s] Li Tong catches the bottle happily, her sparkling eyes curving into crescents with unmistakable deep dimples blooming on both cheeks."
+    },
+    {
+      "id": "F03",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen sunny 17:30 dappled-shade 3D CG donghua side-tracking medium shot walking down a sunlit Japanese-style seaside downhill road overlooking glittering orange ocean (zero rain). Walking slightly stiffly holding his orange soda straight ahead, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) tries hard not to stare while playful exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) leans her head mischievously sideways peeking straight at his pink ears with teasing cheek dimples.",
+      "vid_prompt": "3D stylized donghua slope-stroll shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Dappled golden leaf shadows skip cheerfully across their summer clothes and white sneakers as they stroll down the sunlit seaside slope.\n[1.8s-3.7s] Li Tong tilts her ponytail playfully sideways sneaking a teasing dimpled grin at Song Che's flushing ears while warm breeze flutters her butter-yellow ribbon."
+    },
+    {
+      "id": "F04",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen warm golden sunset 3D CG donghua close-up of exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) walking down the dappled sunlit slope: his bright eyes dart shyly sideways for half a second before snapping quickly straight ahead, faint rosy blush blooming unmistakably across his ear tips!",
+      "vid_prompt": "3D stylized donghua shy-blush close-up of 3D Song Che from <Picture 1>.\n[0s-1.7s] Dappled sunlight shifts across Song Che's clean youthful face and pale sky-blue shirt collar as he sneaks a quick bashful side glance.\n[1.7s-3.7s] Caught immediately, his eyes snap shyly forward while a warm rosy blush deepens along his ear tips."
+    },
+    {
+      "id": "F05",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen warm golden sunset 3D CG donghua close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) hugging her sparkling orange soda bottle as breezy seaside sunlight catches her high ponytail and bright butter-yellow ribbon—giggling silently behind her bottle with unmistakable deep charming dimples on both cheeks!",
+      "vid_prompt": "3D stylized donghua playful-dimples close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm sunset breeze lifts Li Tong's bouncy chestnut ponytail and butter-yellow ribbon while dappled tree light dances across her sunny face.\n[1.8s-3.7s] Seeing right through his shyness, she suppresses a bright teasing closed-lips smile showing deep adorable dimples on both cheeks."
+    },
+    {
+      "id": "F06",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen sunny 17:30 golden coastal hillside wide shot overlooking sparkling orange ocean waves below swaying emerald summer trees as warm evening sunbeams shimmer across the asphalt downhill road (zero humans).",
+      "vid_prompt": "3D cinema summer-hillside-sea shot from <Picture 1>.\n[0s-1.8s] Golden coastal wind rustles bright green tree branches framing the glittering sunlit ocean far below the downhill slope.\n[1.8s-3.7s] Warm golden lens flares dance softly across the breezy afternoon road."
+    },
+    {
+      "id": "F07",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [
+        "CHAR_SONGCHE_FULLBODY.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant golden sunset tracking close-up between Song Che's pale sky-blue cuff and Li Tong's fluttering floral dress hem as they walk closely down the sunlit slope: their two freely swinging hands drift closer and closer until the back of his left hand accidentally brushes lightly against her warm right pinky—instantly BOTH hands jolt swiftly apart as if shocked by sweet static electricity! SINGLE continuous full-bleed 16:9 cinematic frame (STRICTLY ZERO split panels, ZERO comic grid, ZERO horizontal white borders, ZERO collage). Modern contemporary clothing from references: Song Che's pale sky-blue cotton button-up shirt sleeve and bare hand; Li Tong's short white knit cardigan and pale cream-yellow tiny floral summer dress hem.",
+      "vid_prompt": "3D cinema electric-finger-brush shot from <Picture 1>.\n[0s-1.5s] Swinging gently through golden backlit summer air beside fluttering floral cotton, Song Che's and Li Tong's fingertips graze unexpectedly for one electrifying split second.\n[1.5s-3.7s] Instantly both hands snap shyly apart and tuck hurriedly back against their own sides in flustered teenage heartbeat panic!",
+      "kf_allow_human": true,
+      "extra_neg": "split panel, comic strip, collage, multiple frames, white border, hanfu, ancient sleeve, pink floral dress, embroidery"
+    },
+    {
+      "id": "F08",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing golden sunset 3D CG donghua medium two-shot right after their hands brushed: cheeks both flushed rosy in golden light, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) stares urgently straight out left at empty trees while exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) whips her face eagerly right pretending intensely to admire the sunset clouds—both hearts visibly racing!",
+      "vid_prompt": "3D stylized donghua simultaneous-shy-aversion of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Flustered right after their hands bumped, Song Che looks hastily left while Li Tong glances briskly right in adorable mirrored teenage awkwardness.\n[1.7s-3.7s] Warm summer breeze ripples her cream floral skirt and his open pale sky-blue shirt as golden sunbeams gleam between them."
+    },
+    {
+      "id": "F09",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing pastel peach dusk 3D CG donghua close-up of exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) glancing shyly down at his own tingling hand as the sky softens from gold to warm rose-lavender, silently wishing for the courage to hold hers properly.",
+      "vid_prompt": "3D stylized donghua tingling-hand close-up of 3D Song Che from <Picture 1>.\n[0s-1.8s] Warm peach dusk breeze stirs Song Che's neat black hair as he flexes his fingers softly thinking about that fleeting touch.\n[1.8s-3.7s] Quiet brave determination begins glowing in his shy dark eyes."
+    },
+    {
+      "id": "F10",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen peach-violet 19:00 twilight 3D CG donghua medium close-up at the scenic overlook at the bottom of the slope. exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) pauses delightedly pointing down toward the valley below where a dreamy retro seaside amusement park suddenly twinkles alive with warm gold lights!",
+      "vid_prompt": "3D stylized donghua carnival-reveal reaction of 3D Li Tong from <Picture 1>.\n[0s-1.6s] Pastel peach-and-lavender dusk breeze lifts Li Tong's butter-yellow ribbon as she points excitedly downhill.\n[1.6s-3.7s] Turning brightly back toward Song Che with sparkling starry eyes and deep dimples, she silently invites him onward."
+    },
+    {
+      "id": "F11",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dreamy twilight-to-dusk wide vista looking down from the seaside hill over a glowing retro seaside amusement park (strictly zero readable neon text signs): warm golden string lights, a dazzling ornate lit carousel, and a towering luminous Ferris wheel suddenly spark brilliantly alive against pastel pink-and-violet evening sky!",
+      "vid_prompt": "3D cinema carnival-lights-ignition wide shot from <Picture 1>.\n[0s-1.6s] Against glowing lavender-pink summer twilight sky, waves of warm golden lights blink magically alive across the ornate vintage carousel and soaring seaside Ferris wheel.\n[1.6s-3.7s] Shimmering carnival reflections dance softly across the dark evening bay beyond."
+    },
+    {
+      "id": "F12",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen dreamy pastel dusk 3D CG donghua medium wide shot on the hillside overlook. Turning from the glowing amusement park below, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) meets exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines)'s sparkling eager glance—their flickering gazes catching warmly as dusk deepens.",
+      "vid_prompt": "3D stylized donghua locked-eyes-at-dusk shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm twilight wind flutters Song Che's pale sky-blue shirt and Li Tong's cream dress as both look steadily at each other above the sparkling park lights.\n[1.8s-3.7s] Both smile shyly and hurry happily downhill toward the glowing carnival entrance."
+    },
+    {
+      "id": "F13",
+      "out_dur": 3.52,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen magical 20:00 warm carnival-night establishing shot right in front of a glowing ornate vintage carousel spinning smoothly in dreamy warm golden and soft pastel lavender bokeh (zero readable carnival signs, dry warm summer night).",
+      "vid_prompt": "3D cinema magical-carousel-night establishing shot from <Picture 1>.\n[0s-1.8s] The luminous vintage carousel revolves gracefully, filling the entire summer evening air with spinning warm gold and soft lavender circular light bokeh.\n[1.8s-3.7s] Festive summer breeze carries tiny glowing light sparkles across the cobblestone plaza."
+    },
+    {
+      "id": "F14",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen luminous 20:00 carousel-bokeh 3D CG donghua close-up stopping two steps before Li Tong. Bathed in glowing warm gold and soft lavender carousel light, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) draws a deep visibly nervous breath, ears blushing bright pink as his fingers tighten briefly on the hem of his sky-blue shirt gathering every ounce of courage!",
+      "vid_prompt": "3D stylized donghua gathering-courage close-up of 3D Song Che from <Picture 1>.\n[0s-1.6s] Dreamy warm gold carousel lights revolve continuously in glowing bokeh behind Song Che as his chest rises in a deep trembling breath.\n[1.6s-3.7s] Unclenching his sky-blue shirt hem, his shy dark eyes lock earnestly forward and he takes one brave decisive step closer."
+    },
+    {
+      "id": "F15",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dreamy 20:00 carousel-bokeh 3D CG donghua close-up facing him. Sensing his earnest nervous resolve beneath the spinning warm golden lights, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) blinks softly in sweet fluttering anticipation, rosy color rising gently across her cheeks.",
+      "vid_prompt": "3D stylized donghua fluttering-anticipation close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm golden carousel lights revolve smoothly across dreamy bokeh behind Li Tong as summer night breeze sways her high ponytail and butter-yellow ribbon.\n[1.8s-3.7s] Holding her sparkling eyes softly on Song Che, she waits with gentle shy expectation."
+    },
+    {
+      "id": "F16",
+      "out_dur": 3.7,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [
+        "CHAR_SONGCHE_FULLBODY.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dreamy 20:00 warm-gold carousel-bokeh macro close-up (THE ONE & ONLY FIRST HAND-HOLDING!): against spinning warm golden lights, Song Che's slightly trembling right pinky reaches tentatively across and gently hooks Li Tong's warm hanging pinky finger—she pauses half a heartbeat without pulling back, opens her palm warmly to welcome his, and he firmly wraps his whole warm hand around hers lacing all ten fingers tightly together! STRICT MODERN WARDROBE matching references: Song Che wears his pale sky-blue cotton button-up shirt sleeve rolled slightly above his wrist (NOT black coat, NOT ancient sleeve); Li Tong wears her lightweight short cream-white knit cardigan sleeve over cream-yellow floral dress (NO lace ancient wide sleeve).",
+      "vid_prompt": "3D cinema first-holding-hands macro miracle from <Picture 1>.\n[0s-1.3s] Song Che's trembling pinky finger cautiously hooks Li Tong's finger amidst spinning golden carousel bokeh.\n[1.3s-2.5s] Instead of retreating, Li Tong's warm palm unfolds smoothly to meet his.\n[2.5s-3.7s] Song Che's hand closes warmly and firmly around hers, lacing their fingers tightly together for the very first time!",
+      "kf_allow_human": true,
+      "extra_neg": "hanfu, ancient sleeve, lace wide sleeve, black coat, dark robe, embroidery"
+    },
+    {
+      "id": "F17",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant 20:00 carousel-bokeh 3D CG donghua medium close-up tilting smoothly up from their newly tightly laced hands to both beaming faces! exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines)'s ears glow bright pink with ecstatic disbelief while exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) breaks into an incandescent shy smile displaying her deep charming dimples on both cheeks!",
+      "vid_prompt": "3D stylized donghua first-handhold-joy shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Warm golden carousel bokeh spins joyfully behind them as Song Che and Li Tong glance down at their tightly laced hands, then straight back up into each other's glowing eyes.\n[1.7s-3.7s] Bursting simultaneously into pure ecstatic closed-lips smiles, Song Che tugs her hand playfully into a run!"
+    },
+    {
+      "id": "F18",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen exhilarating 20:00 carnival string-light arcade 3D CG donghua front-tracking medium shot! Hands tightly interlaced swinging freely between them, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) run joyfully laughing like carefree kids beneath glowing crisscross canopies of warm gold carnival fairy bulbs, her cream floral skirt and butter-yellow ponytail ribbon flying dynamically in the warm summer breeze!",
+      "vid_prompt": "3D stylized donghua joyous carnival-run of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm golden string lights and pastel balloon bokeh streak swiftly overhead as Song Che pulls Li Tong happily forward hand-in-hand through the lively summer carnival walkway.\n[1.8s-3.7s] Li Tong's bouncy ponytail, butter-yellow ribbon, and floral midi dress flutter dynamically while both share pure breathless joy."
+    },
+    {
+      "id": "F19",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dynamic 20:00 carnival-bokeh 3D CG donghua close-up tracking backwards in front of running exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines): warm golden lights streaking past her flying ponytail and butter-yellow ribbon, eyes sparkling with wild young happiness and unmistakable deep dimples glowing on both rosy cheeks!",
+      "vid_prompt": "3D stylized donghua carefree-joy close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm golden carnival bulbs streak joyfully past behind Li Tong as her ponytail bounces vividly and summer breeze lifts her hair.\n[1.8s-3.7s] Radiant deep dimples shine warmly across both flushed cheeks as she runs hand-in-hand without a care in the world."
+    },
+    {
+      "id": "F20",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dynamic 20:00 carnival-bokeh 3D CG donghua close-up of running exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) glancing back over his pale sky-blue shoulder at Li Tong: pure bright unguarded happiness lights his youthful eyes as golden lights dance across his neat black hair.",
+      "vid_prompt": "3D stylized donghua carefree-joy close-up of 3D Song Che from <Picture 1>.\n[0s-1.8s] Golden fairground lights flash joyfully past Song Che's breezy open sky-blue shirt as he runs ahead glancing tenderly back at Li Tong.\n[1.8s-3.7s] Every trace of shy nervousness has transformed into radiant beaming youthfulness."
+    },
+    {
+      "id": "F21",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen magical 20:00 carnival string-light canopy upward POV shot moving swiftly beneath dazzling crisscrossed warm golden festival bulb garlands and pastel drifting helium balloons floating smoothly across the starry violet-blue night sky (zero text).",
+      "vid_prompt": "3D cinema carnival-lights-canopy shot from <Picture 1>.\n[0s-1.8s] Hundreds of warm golden glowing light strands sweep joyfully overhead as camera glides swiftly forward beneath festive summer balloons.\n[1.8s-3.7s] Warm golden bokeh sparkles vibrantly like pure young happiness."
+    },
+    {
+      "id": "F22",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 20:00 carnival lakeside railing 3D CG donghua medium shot slowing to a happy breathless stop beneath warm lantern strings with the giant lit Ferris wheel revolving slowly across the dark sky behind them. Catching their breath happily, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) raise their half-full unbranded glass bottles of sparkling orange soda and clink them cheerfully together!",
+      "vid_prompt": "3D stylized donghua orange-soda-toast shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Beneath glowing summer carnival bulbs with the giant illuminated Ferris wheel turning smoothly in the starry sky behind, Song Che and Li Tong clink their glowing glass orange soda bottles crisply together.\n[1.7s-3.7s] Sparkling orange bubbles fizz brightly inside both clear bottles as both smile warmly."
+    },
+    {
+      "id": "F23",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen glowing 20:00 carnival night macro close-up of the two clear embossed glass orange soda bottles clinking lightly together in warm golden carnival bokeh—vibrant golden orange soda fizzing cheerfully upward inside both bottles (zero paper labels or text).",
+      "vid_prompt": "3D cinema soda-bottles-clink macro from <Picture 1>.\n[0s-1.8s] Clear embossed glass bottles tap gently together in warm golden carnival bokeh, sending lively sparkling orange bubbles swirling upward.\n[1.8s-3.7s] Warm fairground reflections glint vividly across chilled glass."
+    },
+    {
+      "id": "F24",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 20:00 carnival night 3D CG donghua medium close-up by the railing. Laughing softly with sparkling dimpled cheeks, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) raises one slender hand pointing excitedly up at the towering lit Ferris wheel slowly turning against starry indigo skies.",
+      "vid_prompt": "3D stylized donghua pointing-at-Ferris-wheel shot of 3D Li Tong from <Picture 1>.\n[0s-1.7s] Li Tong points cheerfully upward toward the giant illuminated Ferris wheel as warm breeze sways her yellow ribbon.\n[1.7s-3.7s] Tugging Song Che's hand eagerly, she leads him toward the luminous boarding gate."
+    },
+    {
+      "id": "F25",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 20:30 carnival plaza 3D CG donghua rear-tracking medium shot walking closely hand-in-hand toward the glowing loading platform of the soaring Ferris wheel bathed in warm amber and pastel blue lighting.",
+      "vid_prompt": "3D stylized donghua boarding-walk shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Hand-in-hand beneath glowing wheel spokes, Song Che and Li Tong walk eagerly toward the open crystal-clear glass cabin.\n[1.8s-3.7s] Warm carnival breeze ripples Li Tong's floral dress and Song Che's open sky-blue shirt."
+    },
+    {
+      "id": "F26",
+      "out_dur": 3.52,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking 22:00 crystal-clear starry summer night wide shot looking up at the giant illuminated Ferris wheel lifting serene 360-degree transparent glass cabins high above a glittering deep-blue seaside city skyline sparkling like a Milky Way below (zero rain, zero text).",
+      "vid_prompt": "3D cinema ascending-Ferris-wheel wide shot from <Picture 1>.\n[0s-1.8s] The luminous giant Ferris wheel rotates serenely upward into the clear starry summer sky while thousands of twinkling gold-and-blue coastal city lights stretch below.\n[1.8s-3.7s] Camera glides smoothly upward toward one glowing transparent glass cabin cradling two close silhouettes."
+    },
+    {
+      "id": "F27",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen intimate 22:15 high-altitude transparent glass Ferris wheel cabin 3D CG donghua medium two-shot. Sitting snugly side-by-side on the cabin bench with their hands comfortably interlaced on their knees, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) float quietly high above a breathtaking 360-degree sea of glittering warm-gold and cool-blue city lights.",
+      "vid_prompt": "3D stylized donghua Ferris-cabin serenity of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Vast sparkling city skyline lights glide steadily downward past the crystal-clear 360-degree cabin glass as the cabin ascends silently higher.\n[1.8s-3.7s] Seated intimately shoulder-to-shoulder with laced fingers, the quiet high-altitude air grows softly electric between them."
+    },
+    {
+      "id": "F28",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 22:15 transparent glass Ferris cabin 3D CG donghua close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) leaning playfully toward the clear glass gazing out in starry-eyed delight at the glittering seaside skyline stretching far below.",
+      "vid_prompt": "3D stylized donghua skyline-wonder close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Thousands of distant warm-gold and blue city lights shimmer vividly across Li Tong's sparkling happy eyes behind the clear cabin glass.\n[1.8s-3.7s] Soft golden skylight warms her rosy dimpled profile as she turns gently back toward Song Che."
+    },
+    {
+      "id": "F29",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen intimate 22:20 glass Ferris cabin 3D CG donghua close-up of exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) not even looking at the city outside—instead gazing quietly with soft glowing tenderness right at Li Tong beside him.",
+      "vid_prompt": "3D stylized donghua gazing-at-her close-up of 3D Song Che from <Picture 1>.\n[0s-1.8s] Soft golden and deep-blue city bokeh drifts smoothly past the clear cabin glass behind Song Che as he watches Li Tong with gentle adoration.\n[1.8s-3.7s] When she turns back to catch him staring, he doesn't look away this time."
+    },
+    {
+      "id": "F30",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen serene 22:25 crystal-clear starry night view looking through the transparent Ferris cabin floor-to-ceiling glass out over a sweeping glittering ocean bay and twinkling golden harbor lights rising steadily below.",
+      "vid_prompt": "3D cinema high-altitude skyline view from <Picture 1>.\n[0s-1.8s] Glittering city avenues and calm starlit ocean reflections sink gracefully lower as the silent glass cabin climbs smoothly toward the starry peak.\n[1.8s-3.7s] Soft golden lens flare glints across the polished cabin glass."
+    },
+    {
+      "id": "F31",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen intimate 22:28 transparent glass Ferris cabin 3D CG donghua close two-shot as the cabin climbs near the very top: their laced fingers tighten subtly on the bench as exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) lean gently two inches closer, caught in sparkling quiet breathless tension.",
+      "vid_prompt": "3D stylized donghua leaning-closer tension of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Spinning golden skyline bokeh glows softly outside the transparent glass as Song Che and Li Tong hold each other's glowing gazes closely.\n[1.8s-3.7s] Both lean subtly inward as the cabin glides toward the crowning summit."
+    },
+    {
+      "id": "F32",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking 22:30 clear starry night exterior wide shot as the illuminated transparent glass Ferris wheel cabin arrives gracefully at the VERY APEX TOP of the giant wheel overlooking the entire glowing seaside metropolis and shimmering midnight bay.",
+      "vid_prompt": "3D cinema Ferris-wheel-apex shot from <Picture 1>.\n[0s-1.8s] The luminous glass cabin glides smoothly into the crowning apex of the giant wheel under crisp glittering summer stars.\n[1.8s-3.7s] It pauses momentarily at the very top of the world above dazzling golden city lights."
+    },
+    {
+      "id": "F33",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen breathtaking 22:30 apex Ferris-cabin 3D CG donghua tight close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) bathed in starry city bokeh: as the cabin pauses gently at the summit, she tilts her face shyly up toward Song Che with sparkling starry eyes and a warm sweet smile spotlighting the unmistakable DEEP CHARMING DIMPLE on her glowing right cheek!",
+      "vid_prompt": "3D stylized donghua dimple-spotlight close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Thousands of tiny golden and sapphire city lights twinkle softly behind the clear cabin glass as Li Tong looks warmly up at Song Che.\n[1.8s-3.7s] Her sweet bashful smile deepens softly, illuminating the charming deep dimple on her warm cheek."
+    },
+    {
+      "id": "F34",
+      "out_dur": 3.7,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen magical Peak-1 22:30 high-altitude Ferris-cabin apex 3D CG donghua intimate close-up! Completely swept away by dizzying sweet love amidst sparkling 360-degree city starlight bokeh, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) gently cups exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines)'s rosy cheek in his warm right hand, leans tenderly in, and presses a feather-light, deeply affectionate kiss directly onto her smiling right-cheek DIMPLE as her long lashes flutter blissfully closed!",
+      "vid_prompt": "3D stylized donghua Peak-1 kissing-dimple shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.4s] Glittering city starlight bokeh drifts gently behind the transparent cabin glass as Song Che tenderly cradles Li Tong's blushing cheek in his warm hand.\n[1.4s-2.7s] Leaning smoothly forward, he presses a soft, feather-light, deeply reverent kiss right onto her deep cheek dimple while her eyelashes flutter sweetly closed.\n[2.7s-3.7s] Holding that breathless dizzying beat, warm rosy glow washes tenderly over both faces."
+    },
+    {
+      "id": "F35",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen adorable 22:31 Ferris-cabin 3D CG donghua medium close-up right after the gentle cheek kiss as the cabin begins gliding smoothly downward: pulling back two inches, both exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) freeze wide-eyed for one heartbeat before blushing bright pink and bursting into shy happy silent giggles!",
+      "vid_prompt": "3D stylized donghua post-kiss-blush reaction of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.6s] Pulling gently back an inch as city lights rise smoothly past the descending cabin glass, Song Che and Li Tong stare at each other in stunned rosy disbelief.\n[1.6s-3.7s] Simultaneously both cover their glowing warm cheeks and laugh shyly—pure sweet innocent joy!"
+    },
+    {
+      "id": "F36",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen sweet 22:35 descending Ferris-cabin 3D CG donghua medium close-up: hiding her rosy dimpled smile playfully, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) bumps her forehead softly into exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines)'s pale sky-blue shoulder while blushing exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) wraps his arm warmly around her shoulders grinning happily out at the sparkling stars.",
+      "vid_prompt": "3D stylized donghua shoulder-nuzzle shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Glowing midnight skyline lights rise slowly past the descending transparent cabin as Li Tong nestles her forehead happily against Song Che's pale sky-blue shoulder.\n[1.8s-3.7s] Song Che holds her close with bright glowing adoring eyes."
+    },
+    {
+      "id": "F37",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen warm 23:00 carnival exit 3D CG donghua medium wide shot stepping out of the quiet closing amusement park together hand-in-hand as golden carnival bulbs gently twinkle behind them into quiet midnight.",
+      "vid_prompt": "3D stylized donghua leaving-carnival shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Holding hands effortlessly without letting go, Song Che and Li Tong stroll out from beneath the dimming warm fairground lights toward the tranquil coastal avenue.\n[1.8s-3.7s] Neither wants this magical evening to ever end."
+    },
+    {
+      "id": "F38",
+      "out_dur": 3.62,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen tranquil 02:00 deep-blue midnight wide shot of an empty breezy seaside starlight promenade (dry clear midnight, zero rain): calm dark indigo sea glimmers gently on the right while a long symmetrical row of warm amber vintage globe streetlamps casts glowing pools along the clean empty coastal walkway.",
+      "vid_prompt": "3D cinema 2AM seaside-promenade establishing shot from <Picture 1>.\n[0s-1.8s] Gentle midnight ocean ripples glint softly under starlight beside the silent seaside promenade lit by glowing warm amber streetlamps.\n[1.8s-3.7s] Warm sea breeze drifts lazily across the peaceful empty boardwalk."
+    },
+    {
+      "id": "F39",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen serene 02:00 midnight coastal promenade 3D CG donghua medium wide shot. Refusing to say goodnight, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) stroll leisurely hand-in-hand through warm amber streetlamp pools beside the glittering dark midnight sea, swinging their joined hands happily.",
+      "vid_prompt": "3D stylized donghua midnight-stroll of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Gentle midnight sea wind sways Li Tong's cream floral dress and Song Che's pale sky-blue shirt as they walk effortlessly hand-in-hand along the calm glowing seaside promenade.\n[1.8s-3.7s] Long warm shadows stretch playfully out across the clean stone pavement ahead of them."
+    },
+    {
+      "id": "F40",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen charming 02:00 warm-streetlamp low-angle ground shot on the clean seaside boardwalk pavement: two long sharp warm shadows stretch out side-by-side from their white canvas sneakers—Li Tong's white sneakers hop playfully forward stepping right onto the head of Song Che's stretched shadow!",
+      "vid_prompt": "3D cinema stepping-on-shadow playful shot from <Picture 1>.\n[0s-1.8s] Under golden midnight streetlamp glow, Li Tong's white canvas sneakers hop briskly and playfully across the pavement stepping neatly onto Song Che's long dark shadow.\n[1.8s-3.7s] Song Che's sneakers pause amused and pivot smoothly back toward her."
+    },
+    {
+      "id": "F41",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen joyful 02:00 midnight streetlamp 3D CG donghua medium shot right beneath a warm amber seaside streetlamp pool. Catching his shadow with a triumphant dimpled giggle, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) spins playfully right as exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) gently tugs her hand reeling her smoothly straight back in front of him under the golden light!",
+      "vid_prompt": "3D stylized donghua streetlamp-spin shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Li Tong spins lightly on her white sneakers with flying floral skirt and fluttering yellow ponytail ribbon under the glowing midnight lamp.\n[1.7s-3.7s] Song Che gently catches both her hands and brings her smoothly to rest face-to-face beneath the warm amber light."
+    },
+    {
+      "id": "F42",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 02:15 midnight streetlamp 3D CG donghua close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) laughing softly after her playful spin under warm amber light, wind lifting her bright yellow ribbon and deep dimples beaming warmly.",
+      "vid_prompt": "3D stylized donghua midnight-laughter close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm amber midnight lamp glow highlights Li Tong's glowing rosy cheeks and deep charming dimples while gentle sea breeze sways her high ponytail.\n[1.8s-3.7s] She catches her breath happily gazing right into Song Che's bright eyes."
+    },
+    {
+      "id": "F43",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 02:15 midnight streetlamp 3D CG donghua close-up of exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) laughing softly back at her beneath the golden globe lamp, holding her hands loosely with effortless radiant fondness.",
+      "vid_prompt": "3D stylized donghua midnight-fondness close-up of 3D Song Che from <Picture 1>.\n[0s-1.8s] Soft amber midnight glow illuminates Song Che's warm smiling eyes and gently tousled black hair.\n[1.8s-3.7s] Pure lighthearted happiness shines effortlessly between them."
+    },
+    {
+      "id": "F44",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen serene 02:20 midnight seaside railing 3D CG donghua medium two-shot leaning casually elbow-to-elbow against the coastal stone railing facing the vast calm starlit indigo ocean.",
+      "vid_prompt": "3D stylized donghua starlit-ocean-railing shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Starlit midnight waves shimmer peacefully across the dark coastal bay while warm breeze lifts Li Tong's cream dress and yellow ribbon.\n[1.8s-3.7s] Song Che gently shifts closer until his shoulder rests softly against hers."
+    },
+    {
+      "id": "F45",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen poetic 02:25 midnight ocean close-up: gentle shimmering silver moonlight and warm distant shore reflections dance calmly across dark rhythmic summer sea waves beneath clear twinkling stars.",
+      "vid_prompt": "3D cinema midnight-sea-shimmer shot from <Picture 1>.\n[0s-1.8s] Calm summer ocean swells shimmer continuously under silver starlight and soft warm coastal reflections.\n[1.8s-3.7s] Peaceful late-night stillness wraps the seaside boardwalk."
+    },
+    {
+      "id": "F46",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen romantic 02:30 warm-streetlamp 3D CG donghua medium wide shot continuing hand-in-hand down the empty starlit boardwalk—two glowing shadows gliding peacefully forward past warm amber streetlamps.",
+      "vid_prompt": "3D stylized donghua midnight-walk-onward of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Holding hands warmly, Song Che and Li Tong glide effortlessly through alternating pools of golden streetlamp light and deep starlit shadow.\n[1.8s-3.7s] Neither lets go for even a second."
+    },
+    {
+      "id": "F47",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [
+        "CHAR_SONGCHE_FULLBODY.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen warm 02:35 midnight close-up of their swinging interlaced hands walking smoothly through golden amber streetlamp pools beside fluttering pale sky-blue and cream floral fabric. STRICT MODERN WARDROBE matching references: Song Che wears his pale sky-blue cotton button-up shirt sleeve (NOT black wool coat, NOT double-breasted jacket); Li Tong wears her cream-white knit cardigan and cream-yellow tiny floral cotton dress hem (NOT white hanfu wide sleeve).",
+      "vid_prompt": "3D cinema swinging-hands-at-midnight shot from <Picture 1>.\n[0s-1.8s] Their tightly laced hands swing rhythmically in warm golden midnight streetlamp glow as calm ocean reflections twinkle softly behind.\n[1.8s-3.7s] Completely natural and unhurried—a world away from their shy afternoon start.",
+      "kf_allow_human": true,
+      "extra_neg": "hanfu, ancient wide sleeve, black wool coat, double-breasted coat, embroidery"
+    },
+    {
+      "id": "F48",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen quiet glowing 02:40 midnight streetlamp 3D CG donghua medium shot stopping beneath a lone warm amber globe lamp overlooking the quiet dark sea just before the long stone seawall.",
+      "vid_prompt": "3D stylized donghua bridge-pause shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Stopping quietly beneath the soft golden circle of light facing each other, warm night sea breeze brushes softly across their hair.\n[1.8s-3.7s] The playful energy hushes into deep sincere heartfelt stillness."
+    },
+    {
+      "id": "F49",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen intimate 02:45 warm-streetlamp 3D CG donghua medium close-up. Standing close beneath the solitary warm amber globe lamp, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) lifts one gentle hand to brush a windblown strand of chestnut hair tenderly behind exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines)'s ear.",
+      "vid_prompt": "3D stylized donghua midnight-hair-tuck shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Gentle midnight ocean breeze blows stray locks across Li Tong's cheek as Song Che raises his warm hand to tuck them tenderly behind her ear.\n[1.7s-3.7s] Holding closely beneath the warm amber light, both lock eyes in silent heartfelt promise."
+    },
+    {
+      "id": "F50",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen serene 02:50 warm-streetlamp 3D CG donghua close-up of exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines): gone is every trace of dusk hesitation—his bright earnest eyes shine with crystal-clear unshakeable certainty gazing right into hers.",
+      "vid_prompt": "3D stylized donghua unwavering-certainty close-up of 3D Song Che from <Picture 1>.\n[0s-1.8s] Warm amber lamp light illuminates Song Che's clear steady eyes while midnight sea waves shimmer faintly behind.\n[1.8s-3.7s] He smiles softly with quiet unbreakable devotion—knowing his very first choice will never be wrong."
+    },
+    {
+      "id": "F51",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_SONGCHE_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen serene 02:50 warm-streetlamp 3D CG donghua close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) gazing deeply back into Song Che's steady eyes: luminous devotion shines brightly beside her soft sweet cheek dimples. IMPORTANT: Song Che's shoulder visible in the bottom-right foreground wears his EXACT pale sky-blue cotton button-up shirt over plain white T-shirt (STRICTLY NOT a black or dark coat).",
+      "vid_prompt": "3D stylized donghua unwavering-trust close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Midnight sea breeze stirs Li Tong's butter-yellow ribbon lightly under the warm golden streetlamp.\n[1.8s-3.7s] She nods softly with heartfelt happy certainty and squeezes his hand gently.",
+      "extra_neg": "black coat, dark jacket, dark shirt on man"
+    },
+    {
+      "id": "F52",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen romantic 03:30 deep-indigo pre-dawn 3D CG donghua medium wide shot walking hand-in-hand out along the long peaceful coastal stone seawall facing east as the darkest midnight sky hints at coming dawn.",
+      "vid_prompt": "3D stylized donghua walking-onto-seawall shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Hand-in-hand along the broad coastal stone seawall, Song Che and Li Tong stroll smoothly out toward the calm open sea beneath fading stars.\n[1.8s-3.7s] Gentle waves wash rhythmically against the stone steps beside them."
+    },
+    {
+      "id": "F53",
+      "out_dur": 3.52,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen serene 04:45 pre-dawn coastal horizon wide shot overlooking calm dark indigo ocean: along the very lowest far edge of the sea, the first luminous delicate ribbon of pale lavender and soft rose-pink pre-dawn light begins waking brightly across the sky!",
+      "vid_prompt": "3D cinema pre-dawn-awakening wide shot from <Picture 1>.\n[0s-1.8s] Calm deep-blue ocean swells roll softly toward shore while a glowing streak of pale rose-pink and lavender dawn widens steadily across the far eastern horizon.\n[1.8s-3.7s] Early morning stars soften gently into waking peach sky."
+    },
+    {
+      "id": "F54",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen peaceful 05:00 rose-lavender dawn 3D CG donghua medium shot sitting side-by-side on the broad coastal stone seawall steps facing the waking ocean. After staying up together all night, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail tied with a plain bright butter-yellow fabric ribbon, sparkling eyes, distinctive deep charming dimples on both cheeks when smiling, breezy cream-white floral cotton midi dress under lightweight short white knit cardigan, small straw crossbody bag, ZERO 2D outlines) gives a tiny cute sleepy yawn and shivers lightly in the cool pre-dawn sea breeze while exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful boyish face, airy neat short black collegiate hair, bright shy earnest eyes, faint rosy ear-tip blush, unbuttoned relaxed pale sky-blue cotton button-up shirt with rolled sleeves over crisp plain white T-shirt, loose off-white chino trousers, ZERO 2D outlines) immediately notices with tender care.",
+      "vid_prompt": "3D stylized donghua pre-dawn-chill shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Cool pre-dawn breeze ripples Li Tong's cream dress and yellow ponytail ribbon as she gives a sweet tiny yawn and hugs her shoulders gently.\n[1.7s-3.7s] Instantly attentive, Song Che smiles fondly and begins slipping off his unbuttoned pale sky-blue cotton shirt."
+    },
+    {
+      "id": "F55",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen tender 05:10 pink-peach dawn 3D CG donghua medium shot on the stone coastal seawall (WARDROBE HANDOFF LOCK!). Now wearing ONLY his crisp plain white crewneck T-shirt, exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines) lovingly drapes his oversized pale sky-blue cotton button-up shirt warmly around exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines)'s shoulders, gently folding the collar snug around her!",
+      "vid_prompt": "3D stylized donghua draping-shirt-handoff shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Song Che wraps his oversized pale sky-blue cotton button-up shirt tenderly around Li Tong's shoulders and tucks the crisp blue collar neatly against the cool morning breeze.\n[1.7s-3.7s] Glowing warmly inside his oversized sky-blue shirt, Li Tong looks up at him with sleepy sweet dimpled gratitude."
+    },
+    {
+      "id": "F56",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen soft 05:15 peach-rose dawn 3D CG donghua close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) pulling Song Che's oversized pale sky-blue shirt sleeves snugly around her hands with a dreamy blissful closed-lips smile showing her sweet cheek dimples.",
+      "vid_prompt": "3D stylized donghua cozy-blue-shirt close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm rosy dawn light brightens across Li Tong's sleepy smiling face as she snuggles comfortably inside Song Che's oversized pale sky-blue shirt.\n[1.8s-3.7s] Leaning fondly sideways, she rests her weight warmly toward him."
+    },
+    {
+      "id": "F57",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking 05:25 pink-orange pre-sunrise coastal sky wide shot: vast cottony sunrise clouds ignite in vivid flamingo pink, soft coral, and radiant apricot gold stretching endlessly over shimmering ocean swells.",
+      "vid_prompt": "3D cinema flaming-coral-dawn sky from <Picture 1>.\n[0s-1.8s] Radiant coral-pink and apricot sunrise clouds drift smoothly over calm shimmering ocean swells as golden fire builds right below the sea rim.\n[1.8s-3.7s] Warm early sunbeams begin piercing out across the sparkling waves."
+    },
+    {
+      "id": "F58",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen soft 05:28 pink-gold sunrise 3D CG donghua medium close-up on the seaside stone seawall steps. Wrapped snugly inside Song Che's oversized pale sky-blue shirt, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) leans peacefully close against exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines) (in crisp plain white T-shirt), tucking her rosy dimpled cheek lovingly straight onto his warm chest listening to his steady heartbeat as his arm wraps safely around her!",
+      "vid_prompt": "3D stylized donghua resting-on-chest shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Soft pink-gold morning clouds glow brightly across the sea horizon as Li Tong snuggles warmly inside Song Che's pale sky-blue shirt and lays her cheek peacefully against his white T-shirt chest.\n[1.7s-3.7s] Song Che wraps his protective arm gently around her shoulders as her lashes flutter serenely closed."
+    },
+    {
+      "id": "F59",
+      "out_dur": 3.62,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking 05:30 summer sunrise wide horizon shot: a dazzling blazing TANGERINE-GOLD SUN breaks triumphantly straight over the calm turquoise ocean horizon, flooding the entire vast sea and sky in shimmering liquid gold and glowing pink-orange morning clouds!",
+      "vid_prompt": "3D cinema summer-sunrise-eruption wide shot from <Picture 1>.\n[0s-1.8s] The luminous bright tangerine summer sun crests cleanly above the vast calm sea horizon, painting endless sparkling golden light ribbons across rolling morning waves.\n[1.8s-3.7s] Radiant pink-and-gold sunrise clouds glow brilliantly across the clear sky."
+    },
+    {
+      "id": "F60",
+      "out_dur": 3.7,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen iconic Peak-2 05:30 blazing tangerine sunrise backlit 3D CG donghua close-up on the coastal seawall! Radiant pink-gold morning sunlight halos their hair and shoulders as exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) (wrapped warmly in his pale sky-blue shirt) rests peacefully against exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines)'s white T-shirt chest with a faint sweet resting dimple; exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines) gazes down at her with boundless quiet devotion, gently brushing a windblown chestnut strand off her rosy cheek!",
+      "vid_prompt": "3D stylized donghua Peak-2 sunrise-chest-devotion of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.7s] Blazing tangerine sunrise light glitters across ocean waves behind them as morning breeze stirs Li Tong's yellow ribbon and Song Che's crisp white T-shirt collar.\n[1.7s-3.7s] Song Che gently brushes a stray glossy hair strand off her peacefully sleeping rosy cheek, gazing down at her with timeless quiet love."
+    },
+    {
+      "id": "F61",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant 05:30 golden sunrise 3D CG donghua close-up of exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines) looking peacefully out over the glittering orange morning sea then softly back down at Li Tong resting on his chest—his bright youthful eyes glowing with serene eternal happiness.",
+      "vid_prompt": "3D stylized donghua sunrise-devotion close-up of 3D Song Che from <Picture 1>.\n[0s-1.8s] Blazing warm golden sunrise light rims Song Che's neat black hair and bright serene eyes as sea breeze ripples his white T-shirt.\n[1.8s-3.7s] A calm tender closed-lips smile settles warmly across his face knowing what forever feels like."
+    },
+    {
+      "id": "F62",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [
+        "CHAR_SONGCHE_FULLBODY.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen warm 05:31 golden sunrise close-up on the sunlit seaside stone ledge right beside them (24-HOUR CLOSURE CALLBACK!): resting side-by-side on the warm sunlit stone are their tightly interlaced fingers AND right next to them stand the TWO EMPTY CLEAR EMBOSSED GLASS ORANGE SODA BOTTLES catching blazing pink-orange sunrise prisms (zero paper labels or text)! STRICT MODERN WARDROBE & CONTINUITY (sunrise after F55): Song Che's arm wears a plain white short-sleeve cotton crew-neck T-shirt (NO dark sweater, NO blue shirt); Li Tong's arm wears his oversized pale sky-blue cotton button-up shirt cuff draped over her cream-white knit cardigan.",
+      "vid_prompt": "3D cinema 24-hour-closure macro from <Picture 1>.\n[0s-1.8s] Blazing tangerine sunrise sunbeams stream cleanly through the two empty clear embossed glass orange soda bottles beside their warmly interlaced hands on the sunlit stone ledge.\n[1.8s-3.7s] Golden water reflections shimmer softly across glass and clasped fingers alike—a complete 24-hour summer love circle.",
+      "kf_allow_human": true,
+      "extra_neg": "dark sweater, brown sleeve, black sleeve, hanfu, thick winter wool sleeve"
+    },
+    {
+      "id": "F63",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_LITONG_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant 05:32 golden sunrise 3D CG donghua tight close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) nestled inside Song Che's pale sky-blue shirt: warm tangerine sunbeams touch her delicate eyelids until her long lashes flutter lightly open, sparkling golden eyes blinking awake into pure drowsy joy!",
+      "vid_prompt": "3D stylized donghua waking-to-sunrise close-up of 3D Li Tong from <Picture 1>.\n[0s-1.7s] Warm golden morning rays dance across Li Tong's rosy cheeks as her long eyelashes flutter gently open against his white T-shirt.\n[1.7s-3.7s] Looking straight up into Song Che's smiling eyes bathed in golden morning light, her deep charming cheek dimples bloom wide and dazzling!"
+    },
+    {
+      "id": "F64",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 05:33 golden sunrise 3D CG donghua medium close-up on the seaside seawall: waking up smiling with deep dimples wrapped inside his pale sky-blue shirt, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) lifts her cheek lightly to meet exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines)'s warm smile before resting her head happily onto his shoulder facing the blazing golden ocean.",
+      "vid_prompt": "3D stylized donghua sunrise-reunion close-up of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Morning coastal breeze flutters Li Tong's yellow ribbon and Song Che's white T-shirt as she shares a radiant sleepy dimpled smile then settles lovingly onto his shoulder.\n[1.8s-3.7s] Both gaze side-by-side toward the glittering endless summer morning sea."
+    },
+    {
+      "id": "F65",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen luminous 05:35 golden morning ocean close-up: gentle turquoise waves roll rhythmically against the sunlit stone seawall sparkling with thousands of dancing golden sun-diamonds as white seagulls glide smoothly past pastel orange clouds.",
+      "vid_prompt": "3D cinema sparkling-morning-sea shot from <Picture 1>.\n[0s-1.8s] Radiant turquoise morning swells shimmer with dancing liquid gold sunlight as clean white seafoam curls gently along the sunny stone seawall.\n[1.8s-3.7s] Bright white seagulls wheel gracefully across glowing apricot sunrise clouds."
+    },
+    {
+      "id": "F66",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant 05:36 golden sunrise 3D CG donghua rear medium two-shot sitting closely shoulder-to-shoulder on the sunlit coastal stone seawall facing the blazing tangerine sunrise over sparkling endless ocean—exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines) in crisp white T-shirt and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) wrapped lovingly in his pale sky-blue shirt gently swinging their interlaced hands between them.",
+      "vid_prompt": "3D stylized donghua sunrise-backs shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Golden morning ocean breeze flutters Song Che's white T-shirt and Li Tong's butter-yellow ribbon as they sit closely leaned together admiring the shimmering tangerine sunrise sea.\n[1.8s-3.7s] Their clasped hands sway playfully in the warm sunlit breeze."
+    },
+    {
+      "id": "F67",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_LITONG_PORTRAIT.png",
+        "CHAR_SONGCHE_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 05:38 sunlit morning 3D CG donghua close-up of exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) resting her head happily on Song Che's shoulder, wind lifting her glossy chestnut hair and butter-yellow ribbon as golden ocean shimmer dances across her joyful dimpled smile. STRICT CONTINUITY (after F55): Song Che on the right wears his PLAIN WHITE crew-neck cotton T-shirt ONLY (NO blue shirt on Song Che, his blue shirt is already draped warmly on Li Tong's shoulders!).",
+      "vid_prompt": "3D stylized donghua sunlit-bliss close-up of 3D Li Tong from <Picture 1>.\n[0s-1.8s] Warm morning sunlight glows like liquid honey across Li Tong's happy face, highlighting her bright joyful eyes and unmistakable deep cheek dimples.\n[1.8s-3.7s] Pure sunlit serenity radiates from every frame.",
+      "extra_neg": "man wearing blue shirt, double blue shirt"
+    },
+    {
+      "id": "F68",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_SONGCHE_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 05:38 sunlit morning 3D CG donghua close-up of exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines) tilting his head fondly to rest lightly against Li Tong's hair, sparkling golden sea light shining brightly across his joyful peaceful eyes.",
+      "vid_prompt": "3D stylized donghua sunlit-bliss close-up of 3D Song Che from <Picture 1>.\n[0s-1.8s] Radiant golden morning sea breeze sweeps softly through Song Che's neat black hair as he leans his cheek affectionately against her head.\n[1.8s-3.7s] Calm timeless devotion glows warmly across his smiling face."
+    },
+    {
+      "id": "F69",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen golden sunlit 05:40 close-up on the seawall stone ledge: the two empty embossed clear glass orange soda bottles stand neatly touching side-by-side gleaming like radiant amber crystal prisms against the sparkling golden summer ocean.",
+      "vid_prompt": "3D cinema sparkling-empty-bottles close-up from <Picture 1>.\n[0s-1.8s] Warm golden morning rays dance brightly through the two empty embossed glass soda bottles casting shimmering sunlit prisms across warm coastal stone.\n[1.8s-3.7s] Glittering morning ocean waves roll rhythmically behind them."
+    },
+    {
+      "id": "F70",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen golden 05:42 sunlit 3D CG donghua medium shot rising gently to their feet along the broad sunny seawall: wearing Song Che's oversized pale sky-blue shirt billowing playfully in fresh morning wind, exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) takes exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines)'s hand warmly as both prepare to walk into their brand-new day.",
+      "vid_prompt": "3D stylized donghua sunrise-rise shot of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Rising gracefully together in blazing golden morning wind that billows Li Tong's sky-blue draped shirt and floral hem, Song Che and Li Tong lace fingers effortlessly.\n[1.8s-3.7s] Both exchange one dazzling fond smile looking forward along the endless sunlit seawall."
+    },
+    {
+      "id": "F71",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant 05:45 golden morning 3D CG donghua side-tracking medium shot strolling cheerfully hand-in-hand along the long gleaming seaside stone seawall bathed in warm liquid gold sunlight, gentle ocean waves sparkling endlessly beside them. STRICT CONTINUITY (after F55): Song Che wears ONLY his PLAIN WHITE short-sleeve crew-neck cotton T-shirt and beige trousers (NO blue shirt on Song Che); Li Tong wears Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan.",
+      "vid_prompt": "3D stylized donghua golden-morning-walk of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Walking briskly and happily hand-in-hand along the long sunny stone seawall, crisp morning wind billows Song Che's crisp white T-shirt and Li Tong's oversized sky-blue shirt.\n[1.8s-3.7s] Endless golden sunlight sparkles across the turquoise summer sea beside them.",
+      "extra_neg": "man wearing blue shirt, double blue shirt"
+    },
+    {
+      "id": "F72",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_SONGCHE_PORTRAIT.png",
+        "CHAR_LITONG_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing 05:46 golden sunrise 3D CG donghua rear medium wide shot watching exact 21-year-old 3D CG donghua male college student Song Che from references (fresh youthful face, airy neat short black hair, warm adoring eyes, sky-blue shirt removed wearing ONLY crisp plain white crewneck T-shirt and loose off-white chino trousers, ZERO 2D outlines) and exact 20-year-old 3D CG donghua female college student Li Tong from references (bouncy high chestnut-brown ponytail with butter-yellow ribbon, sweet dimpled cheeks, wearing Song Che's oversized pale sky-blue cotton button-up shirt draped warmly over her cream floral dress and white cardigan, ZERO 2D outlines) walk playfully hand-in-hand down the long sun-drenched coastal seawall while Li Tong skips lightly ahead glancing back with radiant dimples.",
+      "vid_prompt": "3D stylized donghua playful-morning-skip of 3D Song Che and 3D Li Tong from <Picture 1>.\n[0s-1.8s] Li Tong skips playfully two light steps forward along the sunlit seawall turning back with a bright dimpled smile while holding Song Che's hand.\n[1.8s-3.7s] Golden sunrise rays shimmer magically across their white canvas sneakers and bright summer shadows."
+    },
+    {
+      "id": "F73",
+      "out_dur": 3.52,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen sweeping golden 05:48 summer morning wide aerial shot rising slowly above the endless sunlit coastal seawall stretching between shimmering turquoise ocean and bright green seaside hills, two tiny happy figures strolling closely hand-in-hand down the glowing golden stone path.",
+      "vid_prompt": "3D cinema ascending-seawall-aerial shot from <Picture 1>.\n[0s-1.8s] Camera rises smoothly above the gleaming sun-drenched coastal seawall as golden turquoise waves roll continuously along the shore.\n[1.8s-3.7s] Far below, the two tiny joyful figures continue strolling hand-in-hand into the bright morning."
+    },
+    {
+      "id": "F74",
+      "out_dur": 3.52,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking 05:50 golden summer sunrise sky panorama over boundless sparkling turquoise ocean: radiant pink-gold morning clouds drift lazily above endless dancing sunlit waves as white coastal seabirds soar gracefully into clear morning skies.",
+      "vid_prompt": "3D cinema boundless-summer-morning sky from <Picture 1>.\n[0s-1.8s] White seabirds glide smoothly across luminous apricot and soft azure sunrise skies while endless sunlit ocean waves twinkle like scattered gold.\n[1.8s-3.7s] Pure radiant summer warmth fills the entire horizon."
+    },
+    {
+      "id": "F75",
+      "out_dur": 3.72,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking final grand summer sunrise panorama: the long sun-drenched coastal seawall glowing in honey-gold dawn beside an infinite sparkling turquoise ocean, two tiny hand-in-hand silhouettes bathed in timeless bright morning light.",
+      "vid_prompt": "3D cinema final first-love sunrise fade from <Picture 1>.\n[0s-1.8s] Camera floats peacefully back over the endless shimmering golden-turquoise summer sea and sunlit coastal seawall as warm morning waves glint softly.\n[1.8s-3.7s] Timeless first-love radiance lingers cleanly as the final gentle piano chord resolves."
+    }
+  ],
+  "slug": "s9_first_time_manju",
+  "lyrics_file": "verified_full_lyrics.json",
+  "style_extra": "",
+  "negative_extra": ""
+}

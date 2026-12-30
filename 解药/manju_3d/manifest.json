@@ -1,0 +1,1133 @@
+{
+  "song": "解药",
+  "prefix": "s3_antidote_manju",
+  "title": "解药",
+  "artist": "H.M.G 乐队",
+  "target_dur": 363.65,
+  "audio_path": "/root/.gemini/antigravity/scratch/ai-mv-studio/解药/audio/song_master.mp3",
+  "output_mp4": "/root/.gemini/antigravity/scratch/ai-mv-studio/解药/manju_3d/out/解药_3D动态AI漫剧完整版_1080p.mp4",
+  "lyrics_json": "/root/.gemini/antigravity/scratch/ai-mv-studio/解药/manju_3d/verified_full_lyrics.json",
+  "scene_tags": [],
+  "characters": [
+    {
+      "id": "CHAR_ZHOUYE_3D_SHEET",
+      "size": "1536x1024",
+      "crop_portrait": "CHAR_ZHOUYE_PORTRAIT.png",
+      "refs": [],
+      "prompt": "Clean theatrical 3D CG donghua male lead model sheet (STRICTLY ZERO text labels, ZERO letters) on a warm vintage sepia-amber charcoal studio backdrop showing ONE distinct poetic East Asian 3D stylized donghua male vintage mechanical watchmaker (Zhou Ye, refined 28-30yo retro elegance). Layout: Left half large 3/4 chest-up portrait with quiet deep-set soulful gaze; Right half three expression renders (top-right intensely focused artisan gaze wearing single-eye brass watchmaker loupe, middle-right silent red-eyed restraint holding back grief, bottom-right tearful deeply relieved serene smile in warm firelight). Distinctive retro cinema appearance (DIFFERENT from military pilots or bright college boys): lean sculpted slender poet face, quiet deep-set espresso eyes, slightly longer textured retro 1990s Hong Kong styled natural jet-black hair brushing softly above his collar. Wearing a structured dark charcoal vintage double-breasted wool overcoat over a charcoal ribbed turtleneck sweater."
+    },
+    {
+      "id": "CHAR_ZHOUYE_COAT_FULLBODY",
+      "size": "1024x1536",
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png"
+      ],
+      "prompt": "Full-body head-to-toe standing 3D CG stylized donghua render of the exact retro male watchmaker from reference 1 (slightly longer textured retro Hong Kong jet-black hair, lean sculpted face, quiet soulful deep-set eyes) against a warm neutral studio backdrop. Wearing his structured dark charcoal mid-length vintage double-breasted wool overcoat over a charcoal ribbed turtleneck sweater, loose dark wool straight trousers, vintage dark-brown lace-up leather boots, holding a closed antique gold pocket watch cleanly in his right palm. Tall poetic 7.7-head 3D donghua proportions, ZERO 2D black outlines."
+    },
+    {
+      "id": "CHAR_ZHOUYE_WORKSHOP_FULLBODY",
+      "size": "1024x1536",
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png"
+      ],
+      "prompt": "Full-body head-to-toe standing 3D CG stylized donghua render of the exact retro male watchmaker from reference 1 (same lean sculpted face, textured retro jet-black hair, quiet deep-set eyes) against a warm vintage studio backdrop in his watchmaker workshop outfit: washed dark-brown vintage corduroy long-sleeve shirt with sleeves neatly rolled to forearms, worn dark-espresso heavy canvas-and-leather watchmaker tool apron, loose charcoal wool trousers, brown lace-up leather boots, holding fine pointed brass watchmaker tweezers cleanly. Refined 7.7-head 3D donghua proportions, ZERO 2D black outlines."
+    },
+    {
+      "id": "CHAR_TANGWEI_22_SHEET",
+      "size": "1536x1024",
+      "crop_portrait": "CHAR_TANGWEI_22_PORTRAIT.png",
+      "refs": [],
+      "prompt": "Clean theatrical 3D CG donghua female lead model sheet (STRICTLY ZERO text labels, ZERO letters) on a muted misty autumn pearl-ivory backdrop showing ONE distinct 22-year-old East Asian 3D stylized donghua young woman (Tang Wei at 22, autumn farewell stage). Layout: Left half large 3/4 chest-up portrait with gentle bittersweet farewell eyes; Right half three expression renders (top-right soft tearful nod of promise, middle-right wistful backward glance in mist, bottom-right delicate bittersweet smile). Distinctive poetic vintage appearance: gentle classic oval porcelain face, clear warm dark-hazel soulful eyes, center-parted flowing long silky jet-black hair falling gracefully past her shoulders. Wearing a classic muted pale-beige wool trench coat wrapped warmly with a rich deep burgundy chunky knitted scarf."
+    },
+    {
+      "id": "CHAR_TANGWEI_32_SHEET",
+      "size": "1536x1024",
+      "crop_portrait": "CHAR_TANGWEI_32_PORTRAIT.png",
+      "refs": [
+        "CHAR_TANGWEI_22_PORTRAIT.png"
+      ],
+      "prompt": "Clean theatrical 3D CG donghua female lead model sheet (STRICTLY ZERO text labels, ZERO letters) on a warm festive lantern-cream backdrop showing the EXACT SAME East Asian female face from reference 1 (Tang Wei) ten years later at age 32, now serene, radiant, and deeply at peace. Layout: Left half large 3/4 chest-up portrait smiling serenely with warm peaceful eyes; Right half three expression renders (top-right tender motherly smile looking slightly down, middle-right affectionate loving glance sideways, bottom-right radiant smiling face lit by golden fireworks). Same classic oval face and warm hazel eyes, now with her long dark hair gathered elegantly into a soft loose low bun with gentle framing wisps. Wearing a refined warm creamy-camel cashmere overcoat wrapped with a soft ivory cashmere scarf."
+    }
+  ],
+  "shots": [
+    {
+      "id": "E01",
+      "out_dur": 3.7,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dark moody vintage watchmaker desk extreme macro shot (dry indoor darkroom, ZERO rain). One focused beam of warm amber light from a classic green-shaded banker's lamp illuminates an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere) lying completely jammed and motionless on worn dark walnut leather as a tiny speck of sunlit dust drifts lazily into the frozen brass gear teeth.",
+      "vid_prompt": "3D cinema vintage-watchmaker macro shot from <Picture 1>.\n[0s-1.8s] Warm golden amber lamp rays slice through dark quiet workshop air as fine floating dust specks drift slowly down onto the completely dead, frozen interlocking brass gears of the open antique gold pocket watch.\n[1.8s-3.7s] Camera pushes smoothly closer toward the jammed hairspring, locking onto motionless frozen time."
+    },
+    {
+      "id": "E02",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dark atmospheric vintage watchmaker workshop wide shot (dry interior, zero text): dozens of antique wooden pendulum wall clocks line the deep walnut walls with brass pendulums swinging smoothly in rhythmic unison under warm green-shaded banker's lamp glow.",
+      "vid_prompt": "3D cinema ticking-clocks-wall establishing shot from <Picture 1>.\n[0s-1.8s] Rows of vintage wooden wall clocks swing their gleaming brass pendulums steadily left and right across warm dark amber shadows.\n[1.8s-3.7s] Every single clock in the room marches smoothly onward while the desk lamp gleams quietly in the foreground."
+    },
+    {
+      "id": "E03",
+      "out_dur": 3.68,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen retro 35mm Hong Kong cinema wide shot of an old weathered timber river ferry pier in 2016 at dry cool autumn dusk (STRICTLY DRY COOL AUTUMN MIST OVER RIVER, ZERO rain). Thick pale-cyan autumn river mist drifts steadily across dark slate water beneath vintage iron pier lamps glowing soft amber-gold beside a rustic moored iron river ferry.",
+      "vid_prompt": "3D cinema misty-autumn-ferry-pier establishing shot from <Picture 1>.\n[0s-1.8s] Cool dry autumn river mist rolls and swirls steadily across the dark tranquil river surface beneath glowing vintage iron pier streetlamps.\n[1.8s-3.7s] The old rustic iron ferry rocks gently beside the wooden pier pilings emitting soft pale exhaust steam."
+    },
+    {
+      "id": "E04",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_TANGWEI_22_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen dry cool autumn misty dusk 3D CG donghua medium two-shot on the weathered timber river ferry pier under warm vintage pier lamp glow (swirling autumn river mist, ZERO rain). Facing each other quietly before boarding, exact 22-year-old 3D CG donghua Tang Wei from reference (gentle classic oval face, soft wistful warm-brown eyes, flowing center-parted long jet-black hair, muted pale-beige wool trench coat wrapped with a deep burgundy knitted scarf, ZERO 2D outlines) gazes tenderly at young exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) holding out the antique gold pocket watch between them.",
+      "vid_prompt": "3D stylized donghua ten-year-promise two-shot of 3D Tang Wei and 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Cool dry autumn river mist drifts steadily past the glowing amber pier lamps while breeze lightly lifts Tang Wei's long jet-black hair and deep burgundy scarf.\n[1.8s-3.7s] Holding the stopped antique gold pocket watch carefully in both hands, she extends it solemnly toward Zhou Ye."
+    },
+    {
+      "id": "E05",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen misty autumn dusk macro close-up at the vintage river ferry pier (dry mist, zero rain): Tang Wei's slender pale hands place an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere) solemnly into Zhou Ye's chilled open palm, then gently fold all five of his fingers snugly closed around the cool gold casing.",
+      "vid_prompt": "3D cinema handing-pocket-watch macro from <Picture 1>.\n[0s-1.6s] Swirling pale autumn mist drifts softly behind their hands as Tang Wei sets the stopped gold pocket watch gently into Zhou Ye's palm.\n[1.6s-3.7s] Her delicate warm hands wrap carefully around his fingers, closing his hand securely over their ten-year promise."
+    },
+    {
+      "id": "E06",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_22_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen misty autumn dusk 3D CG donghua close-up on the timber river pier under soft amber pier light (zero rain). Looking up into Zhou Ye's quiet eyes after closing his hand around the watch, exact 22-year-old 3D CG donghua Tang Wei from reference (gentle classic oval face, soft wistful warm-brown eyes, flowing center-parted long jet-black hair, muted pale-beige wool trench coat wrapped with a deep burgundy knitted scarf, ZERO 2D outlines)'s warm eyes glisten with unshed tears as she gives one gentle, solemn, bittersweet nod of promise.",
+      "vid_prompt": "3D stylized donghua tearful-promise close-up of 3D Tang Wei from <Picture 1>.\n[0s-1.7s] Cool autumn river mist curls steadily behind Tang Wei as gentle breeze sways her silky black hair and deep burgundy knitted scarf.\n[1.7s-3.7s] Eyes shimmering softly with restrained tears, she offers one tender bittersweet nod—strictly closed lips."
+    },
+    {
+      "id": "E07",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen misty autumn dusk 3D CG donghua close-up on the timber river pier (dry river mist, zero rain). Clasping the cold gold pocket watch tightly against his charcoal overcoat, young exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) watches her silently with deep restrained devotion and quiet ache.",
+      "vid_prompt": "3D stylized donghua quiet-vow close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Pale autumn river mist flows past the warm vintage pier lamp behind Zhou Ye as crisp breeze stirs his retro black hair.\n[1.8s-3.7s] He lowers his steady soulful eyes briefly to his clenched hand, then back up in silent unwavering resolve."
+    },
+    {
+      "id": "E08",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_22_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen misty autumn dusk 3D CG donghua medium shot along the weathered timber gangplank onto the old iron river ferry (swirling dry autumn mist, zero rain). Stepping calmly onto the boarding ramp, exact 22-year-old 3D CG donghua Tang Wei from reference (gentle classic oval face, soft wistful warm-brown eyes, flowing center-parted long jet-black hair, muted pale-beige wool trench coat wrapped with a deep burgundy knitted scarf, ZERO 2D outlines) pauses halfway up and casts one tender wistful look back over her deep burgundy scarf.",
+      "vid_prompt": "3D stylized donghua boarding-ferry shot of 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Thick cool autumn river mist swirls across the weathered gangplank as Tang Wei walks onto the old iron ferry deck.\n[1.8s-3.7s] Pausing by the rust-flecked iron rail, she turns back softly with her burgundy scarf fluttering in river wind."
+    },
+    {
+      "id": "E09",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen retro Hong Kong film misty autumn dusk close-up along the old timber ferry pier: heavy weathered hemp mooring ropes lift off the iron bollard as the rustic river ferry churns foamy dark river water and glides slowly away into thick drifting white autumn mist.",
+      "vid_prompt": "3D cinema ferry-departing-into-mist shot from <Picture 1>.\n[0s-1.8s] Churning dark river water bubbles whitely behind the departing old iron ferry as thick dry autumn river mist sweeps steadily across the hull.\n[1.8s-3.7s] Warm dim cabin lights glow softly as the vessel pulls gradually away from the timber dock."
+    },
+    {
+      "id": "E10",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_TANGWEI_22_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen iconic misty autumn dusk 3D CG donghua fixed medium-wide shot on the empty timber river pier (dry swirling mist, zero rain). Far out on the departing ferry stern railing, exact 22-year-old 3D CG donghua Tang Wei from reference (gentle classic oval face, soft wistful warm-brown eyes, flowing center-parted long jet-black hair, muted pale-beige wool trench coat wrapped with a deep burgundy knitted scarf, ZERO 2D outlines)'s pale-beige coat and vivid deep burgundy scarf slowly dissolve deeper into thick swirling white river mist; standing completely straight and still on the wooden pier edge without chasing, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) lowers his eyes and clenches the hidden gold watch tightly in his right fist.",
+      "vid_prompt": "3D stylized donghua pier-farewell wide shot of 3D Zhou Ye and 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Thick swirling pale autumn river mist steadily swallows the departing iron ferry and Tang Wei's vivid burgundy scarf as the boat drifts farther into the river.\n[1.8s-3.7s] On the pier foreground, Zhou Ye stands rigid and dignified without chasing, his lowered right fist tightening whitely around the cold pocket watch."
+    },
+    {
+      "id": "E11",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen misty autumn dusk macro close-up beside Zhou Ye's dark charcoal wool overcoat hem on the silent pier: his right hand clenches so hard around the closed antique gold pocket watch that his slender knuckles turn pale white as cool swirling river mist drifts behind.",
+      "vid_prompt": "3D cinema clenched-watch-fist close-up from <Picture 1>.\n[0s-1.8s] Swirling pale autumn river mist glides past behind Zhou Ye's dark charcoal wool sleeve as his fingers tighten fiercely around the solid gold pocket watch.\n[1.8s-3.7s] Not a single millimeter does his grip loosen—sealing a ten-year obsession."
+    },
+    {
+      "id": "E12",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen desolate misty autumn dusk 3D CG donghua rear medium wide shot on the deserted timber river pier. The old ferry now vanished completely inside thick silent white river mist, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) stands utterly alone beneath the lone amber pier streetlamp watching empty gray water.",
+      "vid_prompt": "3D stylized donghua lone-pier-aftermath shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Thick dry autumn river mist drapes smoothly across the empty slate river where the ferry vanished completely.\n[1.8s-3.7s] Zhou Ye draws a quiet deep breath, turns steadily away from the water, and walks back into night."
+    },
+    {
+      "id": "E13",
+      "out_dur": 3.58,
+      "trans": "dissolve",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dark amber vintage watchmaker workshop 3D CG donghua medium shot late at night (dry interior, zero rain). Wearing his dark-brown corduroy shirt with rolled sleeves, dark-espresso canvas-and-leather watchmaker apron, and single-eye brass jeweler's loupe, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) hunches intensely under the focused warm green-shaded banker's lamp while dozens of wall-clock pendulums swing steadily in shadow behind him.",
+      "vid_prompt": "3D stylized donghua midnight-workshop-repair of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Behind Zhou Ye in dark amber shadow, rows of antique wall clock pendulums swing steadily left and right in relentless rhythm.\n[1.8s-3.7s] Leaning motionless under the warm green-shaded lamp, he guides fine pointed brass tweezers delicately down into the open gold watch."
+    },
+    {
+      "id": "E14",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen warm amber banker's-lamp extreme macro close-up inside an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere): fine pointed brass tweezers gently nudge the tiny coiled golden hairspring—the intricate golden gears shiver half a microscopic tooth, hesitate, and snap dead rigid stuck once more!",
+      "vid_prompt": "3D cinema failed-gear-nudge macro from <Picture 1>.\n[0s-1.6s] Slender brass tweezers reach cleanly into the amber-lit gold watch movement and gently nudge the delicate coiled hairspring.\n[1.6s-3.7s] The tiny brass gears tremble eagerly half a beat, then jam cold and motionless once again as the tweezers freeze midair."
+    },
+    {
+      "id": "E15",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dark warm-amber watchmaker desk 3D CG donghua side close-up. Lifting the brass jeweler's loupe gently off his eye and setting it quietly onto the dark walnut bench, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) rubs the reddened corner of his weary eyes softly with his thumb.",
+      "vid_prompt": "3D stylized donghua midnight-exhaustion close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.7s] Zhou Ye removes the antique brass loupe smoothly and sets it quietly beside the fine tweezers in warm amber lamp glow.\n[1.7s-3.7s] Lifting tired slender fingers to rub his weary eyes, he pauses gazing sorrowfully down at the stubborn silent gold watch."
+    },
+    {
+      "id": "E16",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen quiet dark-amber watchmaker desk 3D CG donghua tight close-up (strictly ZERO smile). Raising the open antique gold pocket watch gently right against his right ear, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) closes his weary eyes listening intensely for a single tick—hearing ONLY dead hollow silence.",
+      "vid_prompt": "3D stylized donghua listening-to-dead-watch close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm amber lamp glow sculpts Zhou Ye's pale lean profile as he presses the antique gold pocket watch tenderly against his ear with eyes closed tight.\n[1.8s-3.7s] Only dead silence answers him—his brow furrows subtly with bitter aching disappointment."
+    },
+    {
+      "id": "E17",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dark amber watchmaker desk 3D CG donghua side medium close-up. Slowly lowering the silent gold watch back onto the worn leather workpad, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) leans gently forward until his tired forehead rests silently against the cool gold metal case, his thin shoulders trembling subtly once in quiet midnight solitude.",
+      "vid_prompt": "3D stylized donghua forehead-on-watch grief of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Zhou Ye lowers the motionless gold watch softly onto the dark workbench and bows his head until his brow rests silently against cold brass.\n[1.8s-3.7s] Beneath the lone warm green-shaded lamp while wall clocks tick steadily behind him, his quiet exhaustion speaks volumes."
+    },
+    {
+      "id": "E18",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dark vintage watchmaker workshop wide shot pan across the walnut clock wall (dry interior): dozens of antique ornate wooden wall clocks tick smoothly forward in warm amber light, their gleaming brass pendulums swinging steadily across moving dust motes.",
+      "vid_prompt": "3D cinema wall-of-time pan from <Picture 1>.\n[0s-1.8s] Camera glides smoothly past rows of ticking vintage walnut clocks whose slender dark hands sweep briskly forward while brass pendulums sway relentlessly.\n[1.8s-3.7s] Time marches mercilessly forward across the entire room."
+    },
+    {
+      "id": "E19",
+      "out_dur": 3.68,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen STRICTLY SINGLE-SEASON AUTUMN AFTERNOON shot inside the watchmaker workshop looking toward the vintage mullioned wooden window (dry crisp sunny autumn afternoon, ZERO winter snow, ZERO rain): slanted warm golden autumn sunbeams pour inside while vibrant golden-amber dry sycamore leaves swirl and flutter briskly past the outside windowpane!",
+      "vid_prompt": "3D cinema autumn-passing-window shot from <Picture 1>.\n[0s-1.8s] Slanted golden autumn afternoon rays illuminate floating dust while crisp golden-amber dry sycamore leaves blow and spin actively across the wooden windowpane outside.\n[1.8s-3.7s] Inside on the wall beside the window, an antique clock sweeps steadily forward marking passing years."
+    },
+    {
+      "id": "E20",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen warm golden autumn afternoon 3D CG donghua medium shot at the workshop bench (dry crisp autumn sunbeams, zero rain). Surrounded by customer vintage wristwatches and mantel clocks awaiting repair, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) works steadily with quiet patience while that lone open antique gold pocket watch rests untouched right beside his lamp.",
+      "vid_prompt": "3D stylized donghua autumn-repair-routine of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm autumn afternoon sunlight shifts gently across Zhou Ye's corduroy rolled sleeves and leather apron as he carefully repairs a customer's silver wristwatch.\n[1.8s-3.7s] His eyes drift briefly with longing toward the quiet gold pocket watch resting nearby."
+    },
+    {
+      "id": "E21",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen warm autumn workbench close-up: fine brass screwdriver tightens a tiny gleaming gear inside an ordinary vintage silver wristwatch—instantly its thin metal second hand sweeps smoothly to life, repaired perfectly while the antique gold watch sits silent just inches left (zero readable numbers).",
+      "vid_prompt": "3D cinema repairing-others-watches macro from <Picture 1>.\n[0s-1.7s] Zhou Ye's steady hand lifts the tiny brass screwdriver out of a silver customer watch whose gears instantly spring smoothly into fluid motion.\n[1.7s-3.7s] Focus shifts softly left onto Tang Wei's silent, still-motionless gold pocket watch beside it."
+    },
+    {
+      "id": "E22",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen crisp dry autumn evening 3D CG donghua medium shot standing briefly outside his dimly lit vintage watch shop doorway gazing quietly across a quiet retro Hong Kong style street (dry autumn breeze blowing fallen leaves, zero rain, zero readable text signs).",
+      "vid_prompt": "3D stylized donghua waiting-outside-shop shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Dry autumn evening breeze sweeps golden fallen leaves along the quiet pavement as Zhou Ye stands silently by his warm shop doorway looking down the empty lane.\n[1.8s-3.7s] Nobody familiar walks past—he turns quietly back inside his workshop."
+    },
+    {
+      "id": "E23",
+      "out_dur": 3.68,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen STRICTLY SINGLE-SEASON CRISP DRY WINTER MORNING shot inside the watchmaker workshop (ZERO autumn leaves, ZERO rain, ZERO heavy outdoor storm): crisp cool pale winter morning daylight filters cleanly through delicate lacy white frost crystals rimming the old wooden windowpane onto the scarred walnut workbench!",
+      "vid_prompt": "3D cinema crisp-winter-frost-morning shot from <Picture 1>.\n[0s-1.8s] Pale crisp dry winter morning sunlight shimmers gently across delicate frosty ice patterns framing the old wooden workshop windowpane.\n[1.8s-3.7s] Camera glides smoothly downward onto the heavily worn dark leather watchmaking pad."
+    },
+    {
+      "id": "E24",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen crisp cool winter morning tabletop panning shot across Zhou Ye's walnut workbench: DOZENS of completely repaired vintage watches and pocket watches tick smoothly in crisp neat rows all around the desk—while right in the exact center sits ONLY Tang Wei's open antique gold pocket watch still silent and waiting (STRICTLY ZERO numbers or text on any dial).",
+      "vid_prompt": "3D cinema repaired-city-watches-except-one shot from <Picture 1>.\n[0s-1.8s] Camera pushes gently across neat shining rows of smoothly ticking repaired customer watches gleaming in cool winter morning daylight.\n[1.8s-3.7s] Right at the dead center lies Tang Wei's open antique gold pocket watch—still stubbornly silent."
+    },
+    {
+      "id": "E25",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen crisp winter morning 3D CG donghua medium close-up inside the frosty-windowed workshop. Subtle maturity and faint sleepless shadow resting beneath his deep steady eyes now years older, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) warms his chilled fingers briefly around a ceramic mug of dark tea while staring pensively at the open gold watch.",
+      "vid_prompt": "3D stylized donghua winter-devotion shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Delicate pale tea steam rises gently into cool winter morning window light across Zhou Ye's refined weathered profile.\n[1.8s-3.7s] Years have passed, yet his quiet faithful gaze toward her gold pocket watch has never wavered."
+    },
+    {
+      "id": "E26",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen warm amber night workbench macro close-up: opening a vintage wooden compartment box lined with velvet, Zhou Ye's tweezers lift tiny gleaming precision micro-springs and tiny brass cogs searching endlessly for the one exact replacement hairspring.",
+      "vid_prompt": "3D cinema searching-tiny-springs macro from <Picture 1>.\n[0s-1.8s] Under warm green-shaded banker's lamp glow, slender brass tweezers sift delicately through dozens of shimmering microscopic brass gears and hairsprings inside a dark wooden parts tray.\n[1.8s-3.7s] Fine dust sparkles quietly in the warm focused spotlight."
+    },
+    {
+      "id": "E27",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen warm amber midnight workshop 3D CG donghua close-up wearing his antique single-eye brass watchmaker loupe. Breath held completely steady under the focused warm lamp cone, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) lowers his finely tuned hands intently over the gold movement once again.",
+      "vid_prompt": "3D stylized donghua midnight-precision close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Focused warm golden light reflects off the single-eye brass watchmaker loupe while Zhou Ye's steady fingers work with surgical patience.\n[1.8s-3.7s] Deep silent obsession radiates from his unwavering concentration."
+    },
+    {
+      "id": "E28",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen nostalgic hazy 2016 misty-autumn memory flash close-up (dry soft river mist, zero rain): Tang Wei's gentle hand closing Zhou Ye's fingers softly around the antique gold watch under glowing vintage pier light.",
+      "vid_prompt": "3D cinema brief-memory-flash shot from <Picture 1>.\n[0s-1.8s] Soft glowing dry autumn mist swirls dreamily around their clasped hands holding the antique gold pocket watch on the timber pier.\n[1.8s-3.7s] Warm amber pier light shimmers fleetingly before dissolving cleanly back to the midnight desk."
+    },
+    {
+      "id": "E29",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_22_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen brief glowing autumn-mist memory 3D CG donghua close-up of 22-year-old exact 22-year-old 3D CG donghua Tang Wei from reference (gentle classic oval face, soft wistful warm-brown eyes, flowing center-parted long jet-black hair, muted pale-beige wool trench coat wrapped with a deep burgundy knitted scarf, ZERO 2D outlines) smiling softly over her deep burgundy knitted scarf from the departing ferry stern as pale mist drifts gently across her flowing black hair.",
+      "vid_prompt": "3D stylized donghua memory-smile close-up of 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Swirling dry autumn river mist softens around Tang Wei's tender wistful closed-lips smile as breeze stirs her silky dark hair.\n[1.8s-3.7s] The cherished memory lingers warmly like bittersweet amber film."
+    },
+    {
+      "id": "E30",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dark warm-amber midnight watchmaker workshop 3D CG donghua medium close-up snapping back from memory to quiet solitude. Still wearing his dark-espresso leather apron, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) sets his tweezers gently down and gazes silently out his dark window into the quiet midnight city.",
+      "vid_prompt": "3D stylized donghua sleepless-night shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm banker's lamp light bathes Zhou Ye's solitary silhouette while distant wall pendulums swing steadily in deep shadow.\n[1.8s-3.7s] His quiet soulful eyes carry the weight of three thousand sleepless nights."
+    },
+    {
+      "id": "E31",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dark midnight workshop close-up of a worn vintage leather notebook resting open beside the banker's lamp covered ONLY in neat hand-drawn mechanical gear diagrams and tiny sketched watch spirals (STRICTLY ZERO readable words or numbers).",
+      "vid_prompt": "3D cinema watch-diagrams notebook shot from <Picture 1>.\n[0s-1.8s] Warm amber lamp glow sweeps softly across dozens of meticulous hand-drawn gold-ink gear sketches and movement diagrams showing years of relentless trial.\n[1.8s-3.7s] Fine shadows sway faintly as a wall pendulum passes nearby."
+    },
+    {
+      "id": "E32",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen quiet twilight dry-winter river pier 3D CG donghua medium wide shot years into his wait (dry cold clear twilight sky, ZERO rain). Visiting the empty old timber river pier alone in his charcoal wool overcoat, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) stands looking quietly out over rippling dark twilight river water remembering her.",
+      "vid_prompt": "3D stylized donghua lone-pier-pilgrimage shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Crisp cold twilight wind ruffles Zhou Ye's retro black hair and dark charcoal wool coat hem as dark river ripples glint beneath pale evening sky.\n[1.8s-3.7s] Standing alone on the quiet dock, he slips his chilled hand into his coat pocket feeling the silent gold watch."
+    },
+    {
+      "id": "E33",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen quiet cold twilight wide river shot viewed from the empty timber pier (dry clear cold sky, zero rain): a solitary small river ferry glides smoothly past across shimmering dark indigo water leaving a straight delicate silver wake.",
+      "vid_prompt": "3D cinema passing-twilight-ferry shot from <Picture 1>.\n[0s-1.8s] Gentle winter river waves shimmer softly as the lit vintage ferry cruises silently past the quiet wooden pier leaving white wake trails.\n[1.8s-3.7s] Nobody steps ashore for him—only quiet dusk water flows onward."
+    },
+    {
+      "id": "E34",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen cold twilight river pier 3D CG donghua close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) turning slowly away from the empty pier as vintage amber dock lamps flicker on softly behind him in crisp winter dusk.",
+      "vid_prompt": "3D stylized donghua turning-back-to-work close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Crisp winter evening wind shifts Zhou Ye's dark hair as warm pier lights glow softly behind his calm melancholic profile.\n[1.8s-3.7s] Quietly enduring the years, he heads steadily back toward his glowing watchmaker bench."
+    },
+    {
+      "id": "E35",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dark vintage watchmaker workshop wide shot showing the passage of ten full years: a neat stack of worn velvet watch trays, countless smooth-ticking antique clocks lining the dark walnut wall, and the steady eternal warm glow of the lone green-shaded banker's lamp.",
+      "vid_prompt": "3D cinema ten-years-of-clocks wide shot from <Picture 1>.\n[0s-1.8s] Dozens of gleaming brass wall pendulums swing smoothly in flawless hypnotic choreography across warm dark workshop shadows.\n[1.8s-3.7s] Camera glides steadily toward the worn walnut desk where the tenth year finally arrives."
+    },
+    {
+      "id": "E36",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dark warm-amber workshop 3D CG donghua close-up of 32-year-old exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) looking more seasoned, serene, and deeply focused than ever as he holds a brand-new microscopic gleaming golden hairspring delicately between pointed brass tweezers.",
+      "vid_prompt": "3D stylized donghua final-hairspring close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm amber lamp glow gleams sharply off the gossamer-thin brand-new golden hairspring gripped steadily in Zhou Ye's pointed brass tweezers.\n[1.8s-3.7s] Ten years of craft converge in one calm, completely steady breath."
+    },
+    {
+      "id": "E37",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dark vintage workshop macro close-up: fine brass tweezers lift a gleaming hair-thin golden balance hairspring cleanly into the warm cone of amber banker's lamp light above the open antique gold watch.",
+      "vid_prompt": "3D cinema gossamer-hairspring macro from <Picture 1>.\n[0s-1.8s] The luminous hair-thin coiled golden spring glints like liquid gold inside the amber spotlight as steady brass tweezers lower it smoothly toward the center jewel pivot.\n[1.8s-3.7s] Utter breath-holding precision hangs in the silent warm air."
+    },
+    {
+      "id": "E38",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dark warm-amber workshop 3D CG donghua close-up of 32-year-old exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) wearing his brass single-eye jeweler's loupe, jaw calm and steady, holding his breath completely as his steady right hand lowers the final component into place.",
+      "vid_prompt": "3D stylized donghua breathless-placement shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm amber desk light illuminates Zhou Ye's intensely focused expression behind his brass loupe while background dust motes drift gently.\n[1.8s-3.7s] With millimeter precision, his wrist settles cleanly onto the watch movement."
+    },
+    {
+      "id": "E39",
+      "out_dur": 3.68,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen warm amber darkroom macro shot directly over an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere): the gleaming fresh hair-thin golden hairspring rests seated perfectly inside the central jewel pivot just as the pointed brass tweezers begin lifting cleanly away!",
+      "vid_prompt": "3D cinema hairspring-seated suspense macro from <Picture 1>.\n[0s-1.8s] The pointed brass tweezers release the newly seated golden hairspring delicately and pull slowly upward out of the amber-lit brass watch movement.\n[1.8s-3.7s] For one breathless eternal beat, every intricate brass gear sits poised right at the edge of resurrection."
+    },
+    {
+      "id": "E40",
+      "out_dur": 3.7,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking extreme macro close-up inside an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere) bathed in glowing warm amber banker's lamp light: one millisecond after the tweezers clear frame, the golden coiled hairspring SPRINGS VIBRANTLY ALIVE—snapping EVERY interlocking golden brass gear into crisp, dazzling, ceaseless rhythmic rotation!",
+      "vid_prompt": "3D cinema watch-resurrection miracle macro from <Picture 1>.\n[0s-1.0s] The fine brass tweezers lift smoothly clear of the open antique gold pocket watch.\n[1.0s-2.4s] Suddenly the coiled golden balance hairspring snaps vividly into rhythmic pulsing oscillation, engaging every tiny interlocking brass gear cleanly!\n[2.4s-3.7s] All gleaming golden cogs spin briskly and joyfully in radiant warm amber highlights—bringing ten frozen years back to life!"
+    },
+    {
+      "id": "E41",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen glowing warm amber macro close-up flipped to the clean front face of an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere): the slender gleaming brass second hand leaps smoothly alive, sweeping steadily tick by crisp tick across the twelve pure geometric gold dot markers (STRICTLY ZERO numerals or text)!",
+      "vid_prompt": "3D cinema sweeping-watch-hand macro from <Picture 1>.\n[0s-1.8s] Warm amber banker's lamp glow shimmers across the antique cream-gold face as the slender brass hand sweeps smoothly past the raised pure gold dot ticks.\n[1.8s-3.7s] Time is finally moving again after three thousand silent nights."
+    },
+    {
+      "id": "E42",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen glowing warm-amber workshop 3D CG donghua close-up of 32-year-old exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) ripping off his brass jeweler's loupe and pressing the newly alive antique gold pocket watch urgently straight against his ear—as crisp rhythmic ticking hits his ear, ten years of somber darkness shatter instantly into raw luminous disbelief and a blazing warm closed-lips smile!",
+      "vid_prompt": "3D stylized donghua listening-alive euphoria of 3D Zhou Ye from <Picture 1>.\n[0s-1.6s] Whipping his brass loupe off, Zhou Ye presses the gold pocket watch swiftly against his ear, eyes widening in stunned radiant joy as clear lively ticking returns.\n[1.6s-3.7s] A blazing, deeply moved closed-lips smile breaks across his weathered face for the very first time in ten years!"
+    },
+    {
+      "id": "E43",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen warm amber workshop 3D CG donghua medium shot springing energetically upright from the walnut workbench: exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) snaps the gleaming gold pocket watch lid crisply shut and unfastens the neck strap of the dark-espresso leather work apron he has worn for ten long years!",
+      "vid_prompt": "3D stylized donghua throwing-off-apron shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.6s] Zhou Ye snaps the antique gold watch cover firmly shut and rises swiftly from his chair, tossing his worn dark-espresso canvas-and-leather watchmaker apron cleanly onto the workbench.\n[1.6s-3.7s] Striding briskly toward the vintage wooden doorway, he reaches straight for his dark charcoal wool overcoat."
+    },
+    {
+      "id": "E44",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dramatic backlit doorway 3D CG donghua medium shot inside the vintage watchmaker shop: swinging on his structured dark charcoal double-breasted wool overcoat and sliding the running gold watch securely into his right coat pocket, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) shoves the heavy old wooden shop door wide open into clear cold New Year's Eve city lights!",
+      "vid_prompt": "3D stylized donghua leaving-workshop shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.6s] Pulling his dark charcoal wool overcoat briskly over his shoulders and slipping the ticking gold watch inside his pocket, Zhou Ye strides decisively to the door.\n[1.6s-3.7s] He swings the heavy old wooden shop door wide open, letting crisp sparkling winter evening lights flood into the shadowy workshop as he steps boldly out!"
+    },
+    {
+      "id": "E45",
+      "out_dur": 3.68,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking CLEAR COLD DRY NEW YEAR'S EVE NIGHT wide shot of the renovated festive waterfront ferry pier plaza in 2026 (STRICTLY CLEAR COLD WINTER NIGHT, ZERO rain, ZERO snow!): warm glowing amber-orange festive string lanterns drape high overhead above joyful blurred crowds gathered beside the dark twinkling river awaiting midnight fireworks!",
+      "vid_prompt": "3D cinema 2026-New-Years-Eve-pier establishing shot from <Picture 1>.\n[0s-1.8s] Warm golden festive lantern strings sway gently in crisp dry winter breeze high above the lively waterfront pier plaza reflecting warmly across dark shimmering river water.\n[1.8s-3.7s] Joyful blurred holiday revelers gather eagerly along the gleaming river balustrade waiting for midnight."
+    },
+    {
+      "id": "E46",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen festive clear cold New Year's Eve waterfront plaza 3D CG donghua handheld-style tracking shot (ZERO rain): pulling his dark charcoal wool overcoat collar tight with visible faint cold breath, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) pushes urgently against the joyful holiday crowd flowing toward the river, scanning anxiously left and right under warm overhead lantern strings!",
+      "vid_prompt": "3D stylized donghua searching-crowd walk of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm festive overhead string lights bob softly above blurred passing revelers as Zhou Ye weaves swiftly against the festive current with eager searching eyes.\n[1.8s-3.7s] His right hand stays protectively inside his overcoat pocket clasping the freshly alive gold pocket watch."
+    },
+    {
+      "id": "E47",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen festive warm-lantern-lit New Year's Eve plaza 3D CG donghua close-up weaving through blurred holiday silhouettes (clear cold dry night, zero rain). exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines)'s eyes scan eagerly past warm lantern bokeh, heart racing with hope—until suddenly his eyes lock dead ahead and his stride halts instantly!",
+      "vid_prompt": "3D stylized donghua freezing-in-crowd close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.7s] Warm orange festive lantern bokeh glides rapidly behind Zhou Ye as he hurries along the riverside scanning faces eagerly.\n[1.7s-3.7s] Suddenly his gaze snaps rigid forward, every step halting dead in complete stunned stillness!"
+    },
+    {
+      "id": "E48",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_TANGWEI_32_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen iconic telephoto 85mm over-the-shoulder New Year's Eve waterfront shot (clear dry winter night, warm amber overhead string lanterns, ZERO rain): frozen in foreground left stands exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines)'s dark charcoal wool shoulder; fifteen meters ahead under glowing warm golden lanterns beside the river railing stands 32-year-old exact 32-year-old radiant peaceful 3D CG donghua Tang Wei from reference (same gentle face now serene and happy, long dark hair gathered neatly into a soft low bun, warm creamy-camel cashmere overcoat with soft ivory scarf, ZERO 2D outlines) (creamy-camel cashmere coat, soft low bun, ivory scarf) bending gracefully to hold a tiny blurred child's warm-red-coated hand!",
+      "vid_prompt": "3D stylized donghua painful-discovery telephoto shot of 3D Zhou Ye and 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Blurred holiday passersby drift softly across foreground shadow past Zhou Ye's completely frozen dark charcoal shoulder.\n[1.8s-3.7s] Fifteen meters ahead under radiant warm festive lanterns, serene 32-year-old Tang Wei bends lovingly smiling down at a small red-coated child beside the river railing."
+    },
+    {
+      "id": "E49",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_32_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen warm festive-lantern telephoto 3D CG donghua medium shot by the river railing (clear dry winter night, zero rain). Beside smiling 32-year-old exact 32-year-old radiant peaceful 3D CG donghua Tang Wei from reference (same gentle face now serene and happy, long dark hair gathered neatly into a soft low bun, warm creamy-camel cashmere overcoat with soft ivory scarf, ZERO 2D outlines), a softly out-of-focus tall man seen ONLY from rear-side silhouette tenderly adjusts her soft ivory wool scarf snugly around her neck—and exact 32-year-old radiant peaceful 3D CG donghua Tang Wei from reference (same gentle face now serene and happy, long dark hair gathered neatly into a soft low bun, warm creamy-camel cashmere overcoat with soft ivory scarf, ZERO 2D outlines) turns smoothly toward him beaming with the purest, most unclouded serene joyful smile imaginable!",
+      "vid_prompt": "3D stylized donghua her-new-happiness shot of 3D Tang Wei from <Picture 1>.\n[0s-1.7s] Under glowing warm orange holiday lanterns beside the dark river, the softly blurred rear-silhouette husband figure gently tucks Tang Wei's ivory scarf neatly around her collar.\n[1.7s-3.7s] Tang Wei turns her radiant peaceful face up toward him with a luminous completely unburdened smile—time truly healed her completely."
+    },
+    {
+      "id": "E50",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen festive-lantern-lit clear cold winter night 3D CG donghua close-up of 32-year-old exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) frozen fifteen meters away amidst blurred laughing holiday revelers: watching her radiant serene happiness across the warm lights, every drop of eager hope quietly drains from his pale face as his dark eyes glisten sharp red (strictly zero smile).",
+      "vid_prompt": "3D stylized donghua silent-shattering close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.7s] Blurred warm orange lanterns and festive passersby drift indifferently past Zhou Ye's completely motionless figure.\n[1.7s-3.7s] Watching her fulfilled happy life from afar, his chest tightens silently and deep red rims his stunned dark eyes."
+    },
+    {
+      "id": "E51",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_32_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen warm festive-lantern telephoto 3D CG donghua medium close-up by the river railing: completely unaware anyone from ten years ago stands nearby, radiant 32-year-old exact 32-year-old radiant peaceful 3D CG donghua Tang Wei from reference (same gentle face now serene and happy, long dark hair gathered neatly into a soft low bun, warm creamy-camel cashmere overcoat with soft ivory scarf, ZERO 2D outlines) laughs softly holding her little child's hand while pointing out excitedly over the dark starry river where fireworks are about to rise.",
+      "vid_prompt": "3D stylized donghua serene-unaware-family shot of 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Warm lantern light glows gently across Tang Wei's elegant low bun and creamy-camel cashmere coat as she points happily out over the shimmering dark river.\n[1.8s-3.7s] Warm peaceful joy surrounds her little family completely."
+    },
+    {
+      "id": "E52",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen cold festive waterfront 3D CG donghua medium close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) standing completely motionless in the glowing night plaza: slowly, gently, his chilled right hand withdraws the freshly repaired open antique gold pocket watch from his dark charcoal coat pocket.",
+      "vid_prompt": "3D stylized donghua withdrawing-watch shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.7s] Crisp cold river wind ruffles Zhou Ye's retro black hair as distant holiday crowds blur warmly around him.\n[1.7s-3.7s] Slowly he raises his open right palm looking down at the gleaming gold pocket watch ticking steadily in his hand."
+    },
+    {
+      "id": "E53",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen warm festive-bokeh extreme macro close-up looking down into Zhou Ye's open right palm at the waterfront plaza (clear dry night, zero rain): an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere) ticks smoothly and crisply—its slender gleaming brass hand advancing tick by inexorable tick just three ticks shy of the top midnight dot!",
+      "vid_prompt": "3D cinema three-seconds-to-midnight macro from <Picture 1>.\n[0s-1.8s] Blurred warm orange festive plaza lanterns shimmer behind Zhou Ye's open palm as the slender brass hand of the resurrected gold pocket watch clicks steadily closer to the top midnight marker.\n[1.8s-3.7s] Ten long years narrow cleanly down to three final quiet ticks."
+    },
+    {
+      "id": "E54",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen hushed cold waterfront plaza 3D CG donghua close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) lifting his red-rimmed eyes slowly back up from the ticking gold watch toward distant smiling Tang Wei: his throat swallows once heavily, tightly pressed lips trembling subtly—refusing to call her name or take even half a step to disturb her peace!",
+      "vid_prompt": "3D stylized donghua silent-noble-choice close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.7s] Cold river wind brushes Zhou Ye's dark hair across his pale brow as warm orange festival light glints in his deeply reddened eyes.\n[1.7s-3.7s] Swallowing down ten years of unspoken longing with dignified quiet love, he makes his silent noble choice—zero intrusion."
+    },
+    {
+      "id": "E55",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dramatic clear cold winter river night sky wide shot above the festive dark waterfront: ONE lone brilliant blazing golden-white comet tail rockets whistling straight upward out of the dark river horizon into pitch-black starry midnight sky—counting down to zero!",
+      "vid_prompt": "3D cinema first-firework-launch shot from <Picture 1>.\n[0s-1.8s] A dazzling single trail of bright golden sparks rockets rapidly straight upward from the dark river surface high into the clear starry winter night sky.\n[1.8s-3.7s] Right at the sky apex it reaches full height poised to detonate into New Year's glory!"
+    },
+    {
+      "id": "E56",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking CLEAR COLD NEW YEAR'S EVE NIGHT wide shot over the dark wide river (ZERO rain): gigantic brilliant GOLDEN AND CRIMSON FIREWORKS EXPLODE massively across the black starry sky, illuminating the entire river surface and cheering waterfront silhouette crowd in blinding dazzling amber-red firelight!",
+      "vid_prompt": "3D cinema midnight-fireworks-eruption wide shot from <Picture 1>.\n[0s-1.6s] Colossal golden chrysanthemum and crimson willow fireworks detonate simultaneously high over the wide black river, showering sparkling luminous light trails downward through clear cold night air.\n[1.6s-3.7s] Blazing reflections ignite across every gentle ripple of the vast river below."
+    },
+    {
+      "id": "E57",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_32_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant firework-lit New Year's Eve waterfront 3D CG donghua medium close-up by the river balustrade. Bathed in dazzling flickering golden and crimson sky reflections, serene 32-year-old exact 32-year-old radiant peaceful 3D CG donghua Tang Wei from reference (same gentle face now serene and happy, long dark hair gathered neatly into a soft low bun, warm creamy-camel cashmere overcoat with soft ivory scarf, ZERO 2D outlines) tilts her glowing face happily skyward beside her little family, beaming with unshadowed peaceful joy!",
+      "vid_prompt": "3D stylized donghua Tang-Wei-in-fireworks shot of 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Dazzling golden and crimson firework light shimmers vibrantly across Tang Wei's serene smiling eyes, ivory scarf, and camel cashmere coat.\n[1.8s-3.7s] Looking upward in total fulfilled happiness, she radiates peaceful sunlit warmth right in the middle of winter night."
+    },
+    {
+      "id": "E58",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen blazing golden-and-crimson firework-lit 3D CG donghua medium shot on the waterfront plaza amidst blurred cheering silhouettes raising arms toward the sky (clear cold winter night, zero rain). Standing totally still like an island in the roaring celebration, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) watches distant glowing Tang Wei with flickering fiery reflections dancing across his pale face and charcoal wool coat.",
+      "vid_prompt": "3D stylized donghua still-island-in-fireworks shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Huge golden and red fireworks blossom continuously behind blurred cheering holiday silhouettes while flickering orange firelight dances across motionless Zhou Ye.\n[1.8s-3.7s] Surrounded by joyous celebration, he gazes across at her peaceful happiness with tender quiet reverence."
+    },
+    {
+      "id": "E59",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen blazing golden-firework-lit macro close-up down onto Zhou Ye's open palm: under flickering warm gold and crimson sky flashes, the slender brass hand of an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere) clicks cleanly, decisively STRAIGHT PAST THE TOP MIDNIGHT MARKER—completing the full ten-year term!",
+      "vid_prompt": "3D cinema midnight-crossed macro from <Picture 1>.\n[0s-1.8s] Flickering golden firework light dances vividly across the pure geometric gold dial as the slender brass hand crosses cleanly over the crowning midnight dot.\n[1.8s-3.7s] Ten years have officially reached midnight—the promise is fulfilled."
+    },
+    {
+      "id": "E60",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen blazing firework-lit New Year's Eve 3D CG donghua close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) looking down at the gold watch ticking smoothly past midnight in his hand—his thumb moves tenderly onto the hinged gold watch lid.",
+      "vid_prompt": "3D stylized donghua thumb-on-lid close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Blazing golden-red sky blooms illuminate Zhou Ye's quiet glistening eyes as he looks gently down at the ticking watch he spent ten years fixing.\n[1.8s-3.7s] Soft peaceful acceptance begins warming the grief in his gaze."
+    },
+    {
+      "id": "E61",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dazzling clear-winter-sky wide shot of continuous soaring golden willow and sparkling silver-crimson fireworks bursting gracefully one after another above the glittering dark river while bright falling embers drift slowly down toward the water.",
+      "vid_prompt": "3D cinema cascading-firework-sparks shot from <Picture 1>.\n[0s-1.8s] Vast sparkling golden willow firework plumes bloom gracefully across the clear black starry sky, cascading thousands of slow drifting embers downward.\n[1.8s-3.7s] Shimmering mirror ribbons of gold and red dance continuously across the dark river."
+    },
+    {
+      "id": "E62",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen quiet poignant firework-lit 3D CG donghua medium shot. Lowering his gaze from the blazing sky for a moment, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) sees the exact same weathered river pier planks beneath his vintage leather boots where 22-year-old Tang Wei stood ten autumns ago.",
+      "vid_prompt": "3D stylized donghua pier-echo shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Golden firework light flickers across Zhou Ye's dark wool coat and the weathered wooden pier planks as memories of 2016 rush gently back.\n[1.8s-3.7s] Ten years dissolve for one brief heartbeat between past mist and present firelight."
+    },
+    {
+      "id": "E63",
+      "out_dur": 3.58,
+      "trans": "dissolve",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_TANGWEI_22_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen poetic 2016 autumn-mist memory flash 3D CG donghua medium shot on the quiet foggy wooden pier (dry mist, zero rain): young exact 22-year-old 3D CG donghua Tang Wei from reference (gentle classic oval face, soft wistful warm-brown eyes, flowing center-parted long jet-black hair, muted pale-beige wool trench coat wrapped with a deep burgundy knitted scarf, ZERO 2D outlines) in her pale-beige coat and deep burgundy scarf smiling softly as she closes young exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines)'s hand around the watch.",
+      "vid_prompt": "3D stylized donghua 2016-memory-echo of 3D Tang Wei and 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Soft glowing dry autumn mist swirls tenderly around their younger selves on the quiet lamp-lit timber pier.\n[1.8s-3.7s] That tender ten-year promise now shines without bitterness."
+    },
+    {
+      "id": "E64",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_WORKSHOP_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen brief poetic dark-workshop memory flash 3D CG donghua medium close-up: exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, dark-brown vintage corduroy shirt with rolled sleeves under worn dark-espresso canvas-and-leather watchmaker apron, ZERO 2D outlines) bent faithfully under the warm green-shaded banker's lamp surrounded by gently swaying brass wall pendulums—remembering every lonely midnight that shaped him.",
+      "vid_prompt": "3D stylized donghua workshop-years-echo of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm amber banker's lamp glow illuminates Zhou Ye's dedicated artisan hands amidst swinging background clock pendulums.\n[1.8s-3.7s] Every sleepless hour finally makes gentle sense."
+    },
+    {
+      "id": "E65",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen golden amber memory-flash extreme macro shot inside the antique gold pocket watch: intricate gleaming interlocking brass gears spinning joyfully in crisp synchronized beauty!",
+      "vid_prompt": "3D cinema golden-gears-turning echo from <Picture 1>.\n[0s-1.8s] Interlocking golden brass watch gears spin fluently and tirelessly beneath warm amber highlights.\n[1.8s-3.7s] He did not fail—he fixed time itself."
+    },
+    {
+      "id": "E66",
+      "out_dur": 3.68,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen dramatic clear-night wide shot snapping cleanly back to the blazing 2026 New Year's Eve waterfront plaza as huge twin crimson-and-gold peony fireworks erupt skyward above the cheering shoreline and dark sparkling river (ZERO rain).",
+      "vid_prompt": "3D cinema return-to-fireworks wide shot from <Picture 1>.\n[0s-1.8s] Huge blazing crimson and golden peony fireworks burst magnificently over the dark wide river, illuminating blurred celebrating crowds along the pier.\n[1.8s-3.7s] Sparkling cascading golden firework sparks drifts steadily through the crisp winter air."
+    },
+    {
+      "id": "E67",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_32_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen luminous firework-lit 3D CG donghua close-up across the plaza of radiant 32-year-old exact 32-year-old radiant peaceful 3D CG donghua Tang Wei from reference (same gentle face now serene and happy, long dark hair gathered neatly into a soft low bun, warm creamy-camel cashmere overcoat with soft ivory scarf, ZERO 2D outlines) smiling warmly with glowing amber-lit eyes as golden fireworks reflect softly on her peaceful face and ivory cashmere scarf.",
+      "vid_prompt": "3D stylized donghua Tang-Wei-radiance close-up of 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Shimmering golden firework sparks reflect softly across Tang Wei's serene smiling eyes and elegant low bun.\n[1.8s-3.7s] Complete unshadowed peace radiates from her happy face."
+    },
+    {
+      "id": "E68",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen dramatic guitar-solo 3D CG donghua orbiting medium close-up around 32-year-old exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) standing tall in blazing gold and red firework reflections on the pier (ZERO rain): his chest rises deeply as ten years of ache begin transforming into towering mature grace!",
+      "vid_prompt": "3D stylized donghua guitar-solo-catharsis orbit of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Camera sweeps gracefully around Zhou Ye's tall charcoal-overcoat silhouette while colossal golden and red fireworks roar behind blurred celebrating crowds.\n[1.8s-3.7s] Crisp river wind lifts his retro black hair as quiet towering strength fills his deep dark eyes."
+    },
+    {
+      "id": "E69",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen grand soaring clear-winter-night sky shot during the roaring guitar solo: waves of dazzling golden, silver, and crimson chrysanthemum fireworks bloom across the entire river sky sending cascading trails of sparkling embers drifting endlessly down toward shimmering black water!",
+      "vid_prompt": "3D cinema guitar-solo firework symphony from <Picture 1>.\n[0s-1.8s] Layer upon layer of gigantic golden and crimson fireworks detonate harmoniously across the crisp starry sky above the gleaming dark river.\n[1.8s-3.7s] Sparkling curtains of glowing embers drift softly down across the night horizon."
+    },
+    {
+      "id": "E70",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen intense golden-firelit 3D CG donghua close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) gazing across the roaring plaza toward distant Tang Wei one steady, deep, unhurried time—memorizing her safe happy smile forever in his heart.",
+      "vid_prompt": "3D stylized donghua memorizing-her-smile close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Flickering golden-amber firework light dances across Zhou Ye's sculpted cheek and deep glistening eyes.\n[1.8s-3.7s] The tense furrow held between his brows for ten full years begins softening completely away."
+    },
+    {
+      "id": "E71",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen vibrant clear-night close-up over the dark river balustrade: blazing orange and crimson firework reflections shimmer wildly across rippling dark winter river water beside softly swaying warm holiday lantern strings.",
+      "vid_prompt": "3D cinema river-fire-reflections shot from <Picture 1>.\n[0s-1.8s] Rippling black winter river water reflects dazzling cascading trails of liquid gold and crimson fireworks while warm pier lanterns bob gently in crisp breeze.\n[1.8s-3.7s] The crescendo nears its ultimate emotional peak."
+    },
+    {
+      "id": "E72",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen poised firework-lit 3D CG donghua medium close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) raising his open right palm bearing the smoothly ticking antique gold pocket watch cleanly into blazing warm golden sky glow, his right thumb resting lovingly on the hinged brass lid.",
+      "vid_prompt": "3D stylized donghua poised-for-closure shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Blazing golden fireworks bloom behind Zhou Ye as he glances softly down at the running antique gold watch resting in his warm palm.\n[1.8s-3.7s] With tender deliberate finality, his thumb prepares to close the lid."
+    },
+    {
+      "id": "E73",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen electric guitar-solo crescendo wide shot looking straight up through clear starry winter night sky as a breathtaking mega-burst of shimmering pure-gold willow fireworks spans the entire 16:9 frame showering blazing gold starlight!",
+      "vid_prompt": "3D cinema mega-gold-firework crescendo from <Picture 1>.\n[0s-1.8s] An immense pure-gold willow firework blooms across the entire starry sky, cascading shimmering trails of blazing liquid gold downward.\n[1.8s-3.7s] Dazzling radiance heralds the ultimate final chorus!"
+    },
+    {
+      "id": "E74",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen blazing golden-lit 3D CG donghua close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) shutting his glistening eyes briefly in deep peaceful exhale as glowing gold embers reflect off his dark wool coat collar—completely ready to let go.",
+      "vid_prompt": "3D stylized donghua peaceful-exhale close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Golden firework light bathes Zhou Ye's serene face as he draws one deep cleansing breath and opens his dark eyes completely clear.\n[1.8s-3.7s] Everything heavy falls softly away."
+    },
+    {
+      "id": "E75",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_TANGWEI_32_PORTRAIT.png"
+      ],
+      "key_prompt": "16:9 widescreen distant warm-firelit telephoto 3D CG donghua medium shot of radiant 32-year-old exact 32-year-old radiant peaceful 3D CG donghua Tang Wei from reference (same gentle face now serene and happy, long dark hair gathered neatly into a soft low bun, warm creamy-camel cashmere overcoat with soft ivory scarf, ZERO 2D outlines) smiling happily beside her blurred family under falling golden sky light—safe, warm, and whole.",
+      "vid_prompt": "3D stylized donghua final-glimpse-of-her-peace shot of 3D Tang Wei from <Picture 1>.\n[0s-1.8s] Dazzling cascading golden firework sparks lights Tang Wei's gentle serene smile as she holds her little child's hand beside the river railing.\n[1.8s-3.7s] That warm unclouded happiness is the only cure he ever truly needed."
+    },
+    {
+      "id": "E76",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen blazing golden-firework macro close-up of Zhou Ye's hands holding an open antique brushed-gold mechanical pocket watch with a minimalist antique dial showing ONLY twelve raised pure gold geometric dot ticks, exposed intricate interlocking golden brass gears, and two slender brass hands (STRICTLY ZERO Roman numerals, ZERO Arabic digits, ZERO text or logos anywhere): with extraordinary gentle reverence, his right thumb presses the hinged antique gold lid smoothly downward until it snaps cleanly, lovingly SHUT!",
+      "vid_prompt": "3D cinema Peak-1 closing-watch-lid macro from <Picture 1>.\n[0s-1.5s] Under glowing golden firework light, Zhou Ye's right thumb lowers the gleaming antique gold pocket watch lid gently downward over the smoothly ticking geometric dial.\n[1.5s-3.7s] With one crisp tender snap, the gold cover clicks lovingly shut—treasuring the memory forever without clinging."
+    },
+    {
+      "id": "E77",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen iconic Peak-1 firework-lit 3D CG donghua medium close-up on the bustling clear-night waterfront plaza (ZERO rain): as colossal golden and crimson fireworks erupt magnificently across the starry sky behind him, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) gently tucks the freshly closed, smoothly ticking antique gold pocket watch carefully inside the left inner chest pocket of his dark charcoal wool overcoat right over his heart!",
+      "vid_prompt": "3D stylized donghua Peak-1 tucking-watch-over-heart shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.7s] Colossal golden and crimson fireworks blossom across the starry river sky behind Zhou Ye as he opens his dark charcoal overcoat lapel smoothly.\n[1.7s-3.7s] With sacred quiet care, he slides the closed ticking gold pocket watch snugly inside his left chest pocket right against his heart and rests his palm softly over it."
+    },
+    {
+      "id": "E78",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen blazing golden-lit 3D CG donghua close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) resting his right hand briefly flat over his left wool overcoat chest pocket where the watch beats quietly in rhythm with his own heart, eyes deeply serene.",
+      "vid_prompt": "3D stylized donghua hand-over-heart close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Blazing warm firework reflections dance smoothly across Zhou Ye's dark wool coat as his hand presses gently once over his left heart pocket.\n[1.8s-3.7s] Lifting his eyes one last time toward distant smiling Tang Wei, a profound gentle peace fills his whole face."
+    },
+    {
+      "id": "E79",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen roaring celebratory clear-night waterfront wide shot: dozens of blurred jubilant holiday couples and friends cheer and hug joyfully beneath showering curtains of golden and crimson firework sparks over the shimmering dark river.",
+      "vid_prompt": "3D cinema jubilant-crowd-contrast shot from <Picture 1>.\n[0s-1.8s] Showering golden firework light rains down across joyous blurred silhouettes cheering and embracing along the festive waterfront.\n[1.8s-3.7s] Amidst the roaring festive joy, camera glides back to one quiet dignified figure."
+    },
+    {
+      "id": "E80",
+      "out_dur": 3.7,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen devastatingly beautiful Peak-2 firework-lit 3D CG donghua front close-up on the waterfront plaza (ZERO rain): watching distant smiling Tang Wei one very last time as brilliant golden fireworks blaze across the starry sky behind him, ten years of tight restraint melt completely off exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines)'s brow—a single blazing hot tear glides smoothly down his cheek right as a genuinely radiant, completely liberated, deeply peaceful CLOSED-LIPS SMILE blooms across his face!",
+      "vid_prompt": "3D stylized donghua Peak-2 smiling-through-one-tear climax of 3D Zhou Ye from <Picture 1>.\n[0s-1.6s] Brilliant golden and crimson fireworks ignite across the starry sky behind Zhou Ye as his ten-year rigid brow finally softens completely.\n[1.6s-3.7s] One solitary bright glistening tear rolls down his firelit cheek while a deeply genuine, completely liberated closed-lips smile warms his soulful eyes—truly wishing her happiness!"
+    },
+    {
+      "id": "E81",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen iconic slow-motion firework-lit 3D CG donghua medium-to-wide pull-back on the waterfront plaza: smiling softly with tear-shined eyes, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) pivots cleanly and decisively 180 degrees away from the roaring firework skyline, walking calmly and steadily AGAINST the surging tide of jubilant cheering revelers toward the quiet shadowed river pier!",
+      "vid_prompt": "3D stylized donghua graceful-exit-against-crowd of 3D Zhou Ye from <Picture 1>.\n[0s-1.7s] Beneath cascading showers of golden firework light, Zhou Ye turns cleanly away from the blazing waterfront with quiet dignified grace.\n[1.7s-3.7s] Striding steadily straight against the flowing joyful crowd with hands tucked calmly in his charcoal overcoat, he leaves the noisy past behind."
+    },
+    {
+      "id": "E82",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen firework-lit clear-night 3D CG donghua rear tracking medium shot following exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines)'s tall upright dark charcoal overcoat back moving calmly out of the warm orange lantern glare into the peaceful cool deep-blue shadow of the late-night ferry dock.",
+      "vid_prompt": "3D stylized donghua stepping-into-peaceful-night shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Walking smoothly away from warm cheering holiday lantern glow into cool tranquil starlit river quiet, Zhou Ye's stride is lighter and steadier than it has been in ten years.\n[1.8s-3.7s] Distant fading fireworks twinkle gently behind his composed shoulders."
+    },
+    {
+      "id": "E83",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen poetic clear-winter-night wide river shot right after midnight: the very last colossal golden firework dissolves smoothly into hundreds of tiny delicate glowing embers drifting slowly downward toward the calm glassy deep-blue river surface.",
+      "vid_prompt": "3D cinema last-embers-falling wide shot from <Picture 1>.\n[0s-1.8s] The final fading golden firework trails melt gracefully into fine drifting glowing sparks floating gently down toward the tranquil deep-blue river.\n[1.8s-3.7s] Loud festival excitement hushes cleanly back into vast serene river silence."
+    },
+    {
+      "id": "E84",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen serene deep-blue after-midnight 3D CG donghua medium shot at the quiet wooden late-night ferry dock lit by warm white deck lamps (zero rain): exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) steps calmly across the timber boarding gangplank onto the nearly empty last night river ferry.",
+      "vid_prompt": "3D stylized donghua boarding-last-ferry shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Warm white ferry deck lamps glow softly over dark tranquil river ripples as Zhou Ye walks calmly aboard the quiet late-night vessel.\n[1.8s-3.7s] Ten years ago the ferry carried her away; tonight the ferry carries him into freedom."
+    },
+    {
+      "id": "E85",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen tranquil deep-blue after-midnight wide shot of the vintage river ferry glowing softly with warm white deck lights pulling smoothly away from the twinkling festive waterfront pier out into the vast calm deep-blue open river.",
+      "vid_prompt": "3D cinema last-ferry-departure wide shot from <Picture 1>.\n[0s-1.8s] The warm-lit vintage river ferry glides smoothly off the wooden dock out across glassy deep-indigo open water, churning a soft delicate silver wake behind.\n[1.8s-3.7s] The distant glowing orange holiday shoreline recedes gently smaller across the dark river."
+    },
+    {
+      "id": "E86",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen tranquil deep-blue midnight ferry deck 3D CG donghua side close-up leaning relaxed against the cool iron deck railing (clear crisp night breeze, ZERO rain): clean river wind lifts exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines)'s retro jet-black hair gently while distant shore lights shatter into soft golden sparkles across the gliding dark water.",
+      "vid_prompt": "3D stylized donghua ferry-railing-breeze close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Crisp refreshing river breeze sweeps steadily through Zhou Ye's retro black hair and charcoal coat collar while distant shoreline lights shimmer gently across dark passing water.\n[1.8s-3.7s] Completely unburdened, he closes his eyes calmly for a moment drinking in the cool clean air."
+    },
+    {
+      "id": "E87",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen tranquil deep-blue ferry deck 3D CG donghua close-up of exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) slowly opening his dark eyes clear, rested, and peaceful under cool starlight as distant receding city lights glitter softly behind him.",
+      "vid_prompt": "3D stylized donghua clear-eyes close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Soft white ferry deck glow warms Zhou Ye's calm poised profile while dark river wind stirs his hair lightly.\n[1.8s-3.7s] Not a shred of bitter regret remains—only quiet deep serenity."
+    },
+    {
+      "id": "E88",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen poetic warm-white deck-light close-up on Zhou Ye's left dark charcoal wool overcoat chest lapel: his calm right hand lifts gently and lays flat over his left inner chest pocket where the freshly repaired gold pocket watch rests ticking smoothly against his heart—patting it gently twice with quiet fond affection before dropping peacefully away!",
+      "vid_prompt": "3D cinema patting-heart-pocket callback from <Picture 1>.\n[0s-1.7s] Under soft warm white ferry deck light, Zhou Ye's relaxed hand rests gently over his left charcoal wool coat chest pocket feeling the quiet steady heartbeat of the repaired watch.\n[1.7s-3.7s] Giving two tender grateful light pats to the treasured memory inside, his hand lowers peacefully into his coat pocket."
+    },
+    {
+      "id": "E89",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen serene late-night wide shot looking back from the moving ferry stern across vast shimmering deep-blue water: the bright festive shoreline and distant glowing city shrink gently into tiny warm twinkling dots along the dark horizon.",
+      "vid_prompt": "3D cinema receding-shoreline-wake shot from <Picture 1>.\n[0s-1.8s] The ferry's white frothy wake stretches straight and smooth across vast glassy deep-blue river water leading back toward the shrinking distant festive lights.\n[1.8s-3.7s] The past grows small, gentle, and completely at peace."
+    },
+    {
+      "id": "E90",
+      "out_dur": 3.58,
+      "trans": "dissolve",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen serene pre-dawn wide river horizon shot looking forward past the ferry bow (dry crisp dawn mist thinning away): along the wide eastern river horizon, the very first delicate translucent streak of clear cyan-gold dawn light breaks cleanly across the dark indigo sky!",
+      "vid_prompt": "3D cinema river-dawn-break wide shot from <Picture 1>.\n[0s-1.8s] Thin pale river mist drifts softly aside revealing a luminous expanding ribbon of pale cyan-gold early dawn breaking across the far wide river horizon.\n[1.8s-3.7s] Gentle shimmering ripples catch the very first delicate morning light."
+    },
+    {
+      "id": "E91",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen luminous pale cyan-gold breaking-dawn 3D CG donghua medium shot walking smoothly forward to the open front bow of the vintage river ferry: hands resting comfortably in his charcoal wool overcoat pockets, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) steps straight into the crisp brightening morning breeze looking out toward the far opposite shore!",
+      "vid_prompt": "3D stylized donghua stepping-to-ferry-bow shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Fresh crisp dawn river wind sweeps Zhou Ye's retro black hair and charcoal coat cleanly back as he strides comfortably to the open front ferry bow.\n[1.8s-3.7s] Luminous pale cyan-and-gold dawn sky brightens across his calm uplifted face."
+    },
+    {
+      "id": "E92",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen radiant pale cyan-gold dawn 3D CG donghua close-up at the open ferry bow: taking in a deep clean lungful of fresh morning river air as thinning dawn mist glows golden-blue behind him, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) wears an effortless, genuinely peaceful, forward-looking closed-lips smile!",
+      "vid_prompt": "3D stylized donghua dawn-freedom close-up of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Crisp morning breeze lifts Zhou Ye's dark hair as luminous pale gold dawn rays illuminate his serene rested face.\n[1.8s-3.7s] His eyes shine clear and gentle with an unclouded peaceful smile welcoming his next ten years."
+    },
+    {
+      "id": "E93",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen luminous pale cyan-gold dawn wide shot looking forward past the gently cutting ferry bow across boundless calm shimmering river water: gentle thinning morning mist reveals the crisp welcoming skyline of the far sunlit shore.",
+      "vid_prompt": "3D cinema approaching-far-shore POV from <Picture 1>.\n[0s-1.8s] The vintage iron ferry bow slices cleanly through calm shimmering pale cyan-gold morning water sending gentle glistening silver waves outward.\n[1.8s-3.7s] Ahead across the clearing mist, bright dawn sunbeams gently gild the distant shore."
+    },
+    {
+      "id": "E94",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen luminous breaking-dawn 3D CG donghua medium wide shot orbiting slowly around exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) standing tall and serene at the ferry bow against vast glowing pale-gold and cool-cyan morning clouds.",
+      "vid_prompt": "3D stylized donghua heroic-dawn-calm orbit of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Camera sweeps gracefully around Zhou Ye's calm tall silhouette standing freely at the front ferry railing while golden morning light spreads across the river.\n[1.8s-3.7s] He stands completely whole—no longer trapped inside a frozen room."
+    },
+    {
+      "id": "E95",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen serene breaking-dawn river close-up of pale cyan-gold sunlight shimmering warmly across endless gentle river ripples while a pair of sleek white river gulls glides effortlessly across the brightening dawn mist.",
+      "vid_prompt": "3D cinema dawn-gulls-over-river shot from <Picture 1>.\n[0s-1.8s] Two graceful white river gulls glide effortlessly through glowing pale cyan-gold morning mist above shimmering gentle river swells.\n[1.8s-3.7s] Fresh morning clarity fills every corner of the open water."
+    },
+    {
+      "id": "E96",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen warm quiet morning interior echo cutaway inside Zhou Ye's vintage watchmaker workshop: crisp pale golden morning sunlight beams through the clean window onto his tidy walnut workbench—dozens of repaired antique wall clocks ticking peacefully in gentle sunlit harmony while his old leather apron rests folded calmly on the chair.",
+      "vid_prompt": "3D cinema sunlit-workshop-peace cutaway from <Picture 1>.\n[0s-1.8s] Crisp golden dawn sunbeams stream across the peaceful sunlit watchmaker workbench while rows of antique wall clock pendulums swing serenely in unison.\n[1.8s-3.7s] Even the quiet old room now breathes clean morning light."
+    },
+    {
+      "id": "E97",
+      "out_dur": 3.58,
+      "trans": "dissolve",
+      "is_char": true,
+      "refs": [
+        "CHAR_ZHOUYE_PORTRAIT.png",
+        "CHAR_ZHOUYE_COAT_FULLBODY.png"
+      ],
+      "key_prompt": "16:9 widescreen luminous pale-gold dawn 3D CG donghua rear medium wide shot on the ferry bow: framed softly by morning river mist parting ahead, exact 3D CG donghua vintage watchmaker Zhou Ye from references (lean sculpted poet face, quiet deep-set dark eyes, slightly longer retro layered jet-black hair, structured dark charcoal vintage double-breasted wool overcoat over charcoal ribbed turtleneck sweater, loose dark wool trousers, ZERO 2D outlines) gazes peacefully out across the limitless sunlit water.",
+      "vid_prompt": "3D stylized donghua tranquil-bow-rear shot of 3D Zhou Ye from <Picture 1>.\n[0s-1.8s] Crisp morning wind flutters Zhou Ye's dark charcoal wool overcoat gently as pale golden dawn spreads across the wide tranquil river.\n[1.8s-3.7s] Camera begins gliding smoothly upward and back off the ferry stern."
+    },
+    {
+      "id": "E98",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen sweeping pale cyan-gold breaking-dawn wide shot pulling smoothly back from the vintage river ferry cruising steadily across vast gleaming morning river water, tracing a crisp straight foamy white wake trail behind it.",
+      "vid_prompt": "3D cinema ferry-wake-pullback wide shot from <Picture 1>.\n[0s-1.8s] Camera pulls gracefully back and upward as the vintage ferry glides steadily across broad glowing cyan-gold river water leaving a crisp straight white water trail.\n[1.8s-3.7s] Thin glowing dawn mist lifts smoothly off the glassy river surface."
+    },
+    {
+      "id": "E99",
+      "out_dur": 3.58,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen soaring pale-gold breaking-dawn aerial wide shot high above the vast open river: the steady little ferry sails unwaveringly toward the bright golden horizon while distant morning clouds blush luminous peach and pale gold.",
+      "vid_prompt": "3D cinema soaring-river-aerial shot from <Picture 1>.\n[0s-1.8s] Rising steadily higher over the majestic shimmering pale-gold river, the solitary ferry charts a clean unwavering white line toward the brightening far horizon.\n[1.8s-3.7s] Vast serene openness replaces every narrow wall of the past."
+    },
+    {
+      "id": "E100",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen poetic pale cyan-gold dawn sky panorama over the vast shimmering morning river: luminous sunlit clouds unfold smoothly across clear golden-blue sky while glistening light dances endlessly over calm water ripples.",
+      "vid_prompt": "3D cinema luminous-dawn-sky shot from <Picture 1>.\n[0s-1.8s] Soft morning light spreads smoothly across boundless glowing cyan-gold sky and calm shimmering river swells.\n[1.8s-3.7s] Time flows freely, effortlessly, and warmly onward."
+    },
+    {
+      "id": "E101",
+      "out_dur": 3.68,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking grand aerial panorama of the vast shimmering cyan-gold breaking-dawn river: far below, the tiny steady river ferry leaves a straight delicate silver-white ribbon stretching peacefully all the way toward bright sunrise light!",
+      "vid_prompt": "3D cinema silver-ribbon-wake panorama from <Picture 1>.\n[0s-1.8s] Camera drifts calmly over the endless glittering cyan-gold morning river watching the tiny ferry glide steadily forward leaving a razor-straight silver wake.\n[1.8s-3.7s] Poignant, mature, hard-won serenity fills the entire wide canvas."
+    },
+    {
+      "id": "E102",
+      "out_dur": 4.21,
+      "trans": "cut",
+      "is_char": false,
+      "refs": [],
+      "key_prompt": "16:9 widescreen breathtaking final wide breaking-dawn river horizon panorama bathed in gentle luminous pale-gold and cool-cyan sky: the tiny ferry nears the sunlit far horizon as soft dawn light glows timelessly across peaceful endless water.",
+      "vid_prompt": "3D cinema final dawn-healing fade from <Picture 1>.\n[0s-1.8s] Gentle golden dawn ripples shimmer smoothly across the immense serene river as the tiny ferry sails peacefully toward bright morning light.\n[1.8s-3.7s] Camera holds timeless and calm as the final tender electric guitar note fades softly away."
+    }
+  ],
+  "slug": "s3_antidote_manju",
+  "lyrics_file": "verified_full_lyrics.json",
+  "style_extra": "",
+  "negative_extra": ""
+}

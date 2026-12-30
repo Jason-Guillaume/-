@@ -1,0 +1,124 @@
+{
+  "song": "解药",
+  "slug": "song3_jieyao",
+  "title": "解药",
+  "artist": "H.M.G 乐队",
+  "style_extra": "Retro Hong Kong 35mm cinema film color palette, rich tactile brass, antique wood, and heavy wool textures, grounded directional lighting.",
+  "negative_extra": "rain, pouring rain, storm rain, umbrella, Roman numerals, Arabic digits, watch dial numbers, readable clock face text",
+  "year_stamps": [
+    [18.0, 24.0, "2016"],
+    [180.0, 186.0, "2026"]
+  ],
+  "shots": [
+    {
+      "id": "V01", "dur": 5, "refs": [],
+      "key_prompt": "Extreme macro shot of an open antique gold mechanical pocket watch resting on a dark walnut watchmaker workbench under a classic vintage green-shaded banker's lamp casting warm amber light, shot on 100mm macro lens. Intricate exposed interlocking brass gears and fine coiled hairspring sit completely frozen and motionless; a tiny speck of dust floats downward onto the still brass gears. Minimalist antique dial with pure gold geometric dot markers ONLY (strictly ZERO numbers, ZERO Roman numerals, ZERO letters).",
+      "vid_prompt": "100mm macro lens, slow intimate push-in across the warm amber-lit open gold pocket watch on dark wood; a tiny dust mote drifts slowly down onto the completely frozen motionless brass gears."
+    },
+    {
+      "id": "V02", "dur": 5, "refs": ["CAST_CHAR_TANGWEI_FULL_L1_AGE22_3D.png", "CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Poetic medium close-up two-shot at an old wooden river ferry pier at dry cool autumn dusk mist (ZERO rain), vintage wrought-iron pier lamp glowing softly in autumn haze, shot on 50mm lens. The 22-year-old woman with loose long dark-black hair wearing pale-beige wool trench coat and deep burgundy knitted scarf (exact face and Look 1 from reference 1) solemnly places the antique gold pocket watch (pure geometric dot dial, zero numbers) into the palm of the young 22-year-old man in dark charcoal vintage wool overcoat and dark turtleneck (exact face and Look 1 from reference 2), closing both her hands gently over his fingers with glistening eyes.",
+      "vid_prompt": "50mm lens, gentle upward tilt from their hands closing tightly around the antique gold pocket watch in cool autumn river mist to her glistening eyes as she gives one solemn bittersweet nod of promise."
+    },
+    {
+      "id": "V03", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png", "CAST_CHAR_TANGWEI_FULL_L1_AGE22_3D.png"],
+      "key_prompt": "Cinematic medium-wide static shot along the old wooden river ferry pier shrouded in cool dry autumn dusk mist (ZERO rain), shot on 35mm lens. On the foreground right edge of the wooden pier stands the young man in dark charcoal vintage double-breasted wool overcoat (exact Look 1 from reference 1), standing motionless with eyes downcast and right fist clenched tightly around the cold gold pocket watch. Pulling slowly away into the pale autumn river fog in the background left is an old steel river ferry; on its stern deck stands the blurred silhouette of the woman in pale-beige coat and deep burgundy scarf (reference 2) looking back once.",
+      "vid_prompt": "35mm locked static camera. Thick autumn dusk mist wraps around the departing old river ferry as the woman's deep burgundy scarf slowly fades completely into white fog; on the pier foreground, the young man never chases after her, bowing his head silently while clenching the gold pocket watch tighter until his knuckles whiten. zero smile."
+    },
+    {
+      "id": "V04", "dur": 5, "refs": ["CAST_CHAR_ZHOUYE_FULL_L2_WORKSHOP_3D.png"],
+      "key_prompt": "Atmospheric medium close-up inside a dimly lit vintage mechanical watchmaker workshop at night, shot on 50mm lens. In the softly blurred wood-paneled background hang a dozen antique wall clocks with swinging brass pendulums. Beneath a focused warm amber pool from a vintage green-shaded desk lamp sits the young watchmaker wearing his washed dark-brown corduroy shirt with rolled sleeves under a worn dark-espresso canvas-and-leather tool apron (exact face and Look 2 from reference 1), wearing a single removable brass jeweler loupe at his eye and using fine brass tweezers to carefully nudge the tiny hairspring inside the open gold pocket watch.",
+      "vid_prompt": "50mm lens, slow subtle push-in inside the amber-lit watchmaker workshop. Wall clock pendulums swing steadily in the dark background while he gently nudges the pocket watch hairspring with fine brass tweezers—the tiny brass gear shudders half a millimeter then jams completely dead again, freezing his hand in mid-air."
+    },
+    {
+      "id": "V05", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L2_WORKSHOP_3D.png"],
+      "key_prompt": "Intimate side close-up at the amber-lit watchmaker workbench late at night, shot on 85mm lens. Warm directional desk-lamp light carves half his face out of deep workshop shadow. Wearing his dark-brown corduroy shirt and leather workshop apron (exact face from reference 1, brass loupe removed and resting on the wood desk), the tired young watchmaker holds the silent gold pocket watch pressed closely against his right ear with eyes closed, listening desperately for a tick that never comes. Somber exhausted expression, zero smile.",
+      "vid_prompt": "85mm steady locked camera. Eyes closed tightly as he presses the silent gold pocket watch to his ear, hearing only dead silence; he slowly lowers the watch, sets it gently down, and rests his forehead quietly against his hand in deep wordless exhaustion, shoulders trembling once. zero smile."
+    },
+    {
+      "id": "V06", "dur": 5, "refs": [],
+      "key_prompt": "Poetic medium shot inside the vintage watchmaker workshop facing an old wooden mullioned window during a clear dry late-autumn golden afternoon (STRICTLY single autumn season, ZERO rain, ZERO snow), shot on 35mm lens. Golden autumn slant sunlight streams past dry amber sycamore leaves drifting outside the glass onto a dark timber wall lined with classic vintage pendulum wall clocks (pure geometric tick marks only, ZERO numbers or letters) and a worn leather watchmaking mat on the workbench.",
+      "vid_prompt": "35mm lens, slow smooth horizontal pan from the spinning hands of antique wall clocks bathed in warm autumn sunlight across the wooden windowpane where golden autumn leaves flutter past outside."
+    },
+    {
+      "id": "V07", "dur": 5, "refs": [],
+      "key_prompt": "Quiet medium shot across the vintage watchmaker workbench on a crisp dry winter morning (STRICTLY single dry winter morning, pale icy frost crystals on wooden window corners, ZERO rain), shot on 50mm lens. Cool pale winter morning daylight illuminates a dozen repaired antique pocket watches and mechanical wristwatches neatly arrayed and running smoothly across the wooden desk (pure geometric markers only, ZERO numbers or letters), while right at the center of the worn leather pad rests the one gold pocket watch still lying open awaiting its final part.",
+      "vid_prompt": "50mm lens, slow contemplative push-in across the frost-lit workbench lined with neatly repaired ticking antique watches toward the single open gold pocket watch waiting silently at the center."
+    },
+    {
+      "id": "V08", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L2_WORKSHOP_3D.png"],
+      "key_prompt": "Focused tight close-up at the vintage watchmaker workbench under the focused warm amber beam of the green-shaded lamp, shot on 85mm lens. Wearing his dark-brown corduroy rolled-sleeve shirt and worn leather apron (exact face from reference 1, now calm, lean, and deeply focused), he holds the antique gold pocket watch steady in his left hand while his right hand uses ultra-fine brass tweezers to lower a gleaming brand-new hair-thin coiled golden hairspring directly into the central pivot of the open movement. Breathless precision.",
+      "vid_prompt": "85mm lens, ultra-slow steady push-in on his breathless precision. Holding the gold pocket watch rock-steady under warm amber light, his fine brass tweezers lower the gleaming new golden hairspring smoothly into the central gear pivot."
+    },
+    {
+      "id": "V09", "dur": 5, "refs": [],
+      "key_prompt": "Extreme top-down macro shot filling the frame with the interior of the open antique gold mechanical pocket watch resting on worn dark leather under warm amber lamp light, shot on 100mm macro lens. Gleaming interlocking brass gears, ruby jewel bearings, and the newly seated golden coiled hairspring shine sharply; fine brass tweezer tips hover just a millimeter above the hairspring. STRICTLY zero numbers, zero letters, zero logos anywhere.",
+      "vid_prompt": "100mm locked macro lens. The fine brass tweezers lift gently away out of frame; one heartbeat later, the coiled golden hairspring springs vividly alive, snapping every interlocking brass gear into smooth rhythmic unstoppable rotation under warm amber light."
+    },
+    {
+      "id": "V10", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L2_WORKSHOP_3D.png"],
+      "key_prompt": "Emotional front close-up of the watchmaker at his amber-lit workbench (exact face, dark-brown corduroy shirt, and worn leather workshop apron from reference 1, brass loupe removed), shot on 50mm lens. Warm desk light illuminates his eyes lighting up for the first time in years as he holds the gold pocket watch tightly pressed to his ear in disbelief, hearing its clear steady tick, a raw radiant tear-bright smile breaking across his face.",
+      "vid_prompt": "50mm lens, slow intimate push-in. Pressing the gold pocket watch to his ear, his anxious stillness dissolves into pure glowing disbelief; a warm fervent smile spreads across his face as he lowers the watch and crisply clicks the hinged gold lid firmly shut."
+    },
+    {
+      "id": "V11", "dur": 5, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Dynamic medium shot by the wooden exit door of the dim vintage watchmaker workshop, shot on 35mm lens. Cool blue-and-amber New Year's Eve city glow leaks through the opening doorway. Having tossed his leather apron aside, the young man (exact face and dark charcoal vintage double-breasted wool overcoat over charcoal turtleneck from reference 1) slips the running gold pocket watch into his right coat pocket while pulling open the heavy timber door to stride eagerly out into the night.",
+      "vid_prompt": "35mm smooth lateral tracking shot. Finishing shrugging on his dark charcoal wool overcoat, he tucks the gold pocket watch securely inside his pocket, pulls open the heavy timber workshop door, and strides briskly out into the glowing New Year's Eve night."
+    },
+    {
+      "id": "V12", "dur": 5, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Cinematic medium tracking shot at the bustling riverfront ferry plaza on a clear cold dry New Year's Eve night (ZERO rain), shot on 35mm lens. Warm amber festive overhead string lights and blurred colorful waterfront reflections glow across the celebrating crowd. Striding urgently against the flow of blurred happy pedestrians in his dark charcoal vintage double-breasted wool overcoat and charcoal turtleneck (exact face and Look 1 from reference 1), he scans eagerly ahead through the crowd, right hand guarding the pocket watch in his coat pocket.",
+      "vid_prompt": "35mm gentle handheld follow shot. Pulling his dark wool coat collar up against the crisp dry night air, he weaves briskly through blurred festive New Year's Eve pedestrians scanning urgently left and right—then abruptly stops dead in his tracks staring ahead."
+    },
+    {
+      "id": "V13", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png", "CAST_CHAR_TANGWEI_FULL_L2_AGE32_3D.png"],
+      "key_prompt": "Long-lens over-the-shoulder medium-wide shot through a gap in the blurred New Year's Eve riverfront crowd on a clear cold dry night (ZERO rain), warm orange festive lanterns glowing softly overhead, shot on 85mm lens. On the foreground left, the dark charcoal wool coat shoulder of the man (reference 1) stands completely frozen. Twelve meters ahead under soft warm festive lights by the river railing stands the 32-year-old woman in her warm creamy-camel cashmere overcoat, ivory scarf, and soft low bun (exact face and Look 2 from reference 2), smiling peacefully while gently holding the hand of a small child in a warm red winter jacket; beside her, a softly blurred man seen strictly from side-rear gently tucks her ivory scarf closer around her neck.",
+      "vid_prompt": "85mm lens, slow subtle dolly-in past the motionless foreground wool shoulder. Blurred holiday passersby drift softly along frame edges; under warm lanterns ahead, the out-of-focus husband figure finishes gently tucking her ivory scarf as she turns to him with a completely serene radiant smile and squeezes the little girl's hand."
+    },
+    {
+      "id": "V14", "dur": 5, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Silent intimate macro close-up strictly on a man's slender right hand emerging from a dark charcoal wool overcoat sleeve cuff (reference 1, NO face, NO torso) holding open the antique gold mechanical pocket watch in his open palm at the riverfront plaza on a clear cold night (ZERO rain), shot on 100mm macro lens. Warm festive golden bokeh lights blur softly behind. Minimalist antique watch face with twelve pure raised gold dot markers and two slender brass hands ONLY (strictly ZERO numbers, ZERO letters), the slender hand ticking right up to the very top 12-o'clock mark.",
+      "vid_prompt": "100mm locked macro lens. Background festive bokeh shimmers silently as the slender brass hand on the minimalist geometric gold dial ticks crisply up to the top midnight mark in his open palm."
+    },
+    {
+      "id": "V15", "dur": 5, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Poignant tight close-up of the young man in dark charcoal vintage wool overcoat and charcoal turtleneck (exact face from reference 1) standing motionless in the crisp dry New Year's Eve river wind (ZERO rain), shot on 85mm lens. Cool breeze stirs stray strands across his brow while warm orange festival lantern reflections catch his reddened glistening eyes. Looking quietly across the plaza with eyes full of unspoken ache and deep tender restraint, throat tightening, refusing to call out or intrude. Zero smile.",
+      "vid_prompt": "85mm lens, slow gentle push-in on his deeply restrained face. Crisp night wind brushes his hair; he swallows hard once with eyes glistening bright red in warm lantern light, holding back every word in silent noble acceptance. zero smile."
+    },
+    {
+      "id": "V16", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Climactic medium close-up at the riverfront plaza on midnight New Year's Eve (Peak 1, clear cold dry night, ZERO rain), shot on 50mm lens. Enormous dazzling golden and crimson fireworks explode across the pitch-black sky over the river behind blurred cheering silhouettes, bathing his dark charcoal wool overcoat and composed face (exact face from reference 1) in flickering warm firelight. Looking down tenderly at the open antique gold pocket watch in his palm (pure geometric dot dial, zero numbers), his thumb rests gently on the hinged gold lid ready to close it.",
+      "vid_prompt": "50mm lens, slow graceful orbital arc as massive golden and crimson fireworks blossom across the dark river sky behind him. Looking down at the running gold watch in blazing firelight, he gently and decisively snaps the gold watch lid shut with his thumb and slips it reverently into the left chest inner pocket of his dark wool coat."
+    },
+    {
+      "id": "V17", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Heartbreakingly noble medium close-up beneath exploding golden New Year's Eve fireworks over the river plaza (Peak 2, ZERO rain), shot on 50mm lens. Golden sparks rain down across the dark sky behind blurred celebrating crowds. Standing in his dark charcoal vintage wool overcoat (exact face from reference 1), he gazes one last time toward the warm lantern light with his brow finally completely unknotted—a genuine warm bittersweet smile of total peace forming on his lips even as one single shining tear glides down his cheek in the firework glow.",
+      "vid_prompt": "50mm lens, slow poignant pull-back beneath continuous blooming golden fireworks. A single gleaming tear rolls down his cheek as a warm peaceful smile of genuine release blooms on his face; then he turns crisply around and walks calmly away against the cheering crowd toward the quiet dark waterfront."
+    },
+    {
+      "id": "V18", "dur": 5, "refs": [],
+      "key_prompt": "Wide cinematic night riverfront shot right after midnight fireworks fade (clear dry cold night, ZERO rain), shot on 24mm anamorphic lens. Last fading golden embers drift gently down toward the wide calm dark-blue river as distant warm shoreline pier lights recede. Pulling serenely away from the quiet pier into wide open water is an old steel river ferry softly glowing with warm white deck lights.",
+      "vid_prompt": "24mm anamorphic lens, slow gentle pan as final faint firework embers dissolve over the dark blue river and the warm-lit late-night ferry glides smoothly away from the pier into quiet open water."
+    },
+    {
+      "id": "V19", "dur": 5, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Peaceful side close-up on the open deck of the late-night river ferry gliding across calm dark-blue water (clear cool night, ZERO rain), shot on 85mm lens. Distant warm shoreline city lights shimmer into soft golden bokeh across the river behind. Leaning calmly against the iron railing in his dark charcoal vintage wool overcoat and dark turtleneck (exact face from reference 1), cool river breeze softly ruffling his hair, his eyes look completely clear, unburdened, and deeply calm.",
+      "vid_prompt": "85mm fixed serene camera on the moving ferry deck. Cool river breeze gently ruffles his dark hair as distant golden shoreline reflections glide softly across the water; he closes his eyes briefly to breathe in the cool air, then opens them in total calm clarity."
+    },
+    {
+      "id": "V20", "dur": 5, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Quiet tight close-up focusing strictly on the man's left chest lapel of his dark charcoal vintage wool overcoat under warm white ferry deck light (NO face needed, reference 1 wool texture & turtleneck), shot on 85mm lens. His slender right hand rests warmly and calmly flat over his left inner chest coat pocket where the repaired gold pocket watch ticks peacefully inside. Zero text, tactile wool weave.",
+      "vid_prompt": "85mm fixed intimate camera under soft warm ferry deck glow. His right hand rests tenderly over his left chest wool coat pocket over the ticking hidden pocket watch, gives two gentle reassuring pats, and lowers peacefully down."
+    },
+    {
+      "id": "V21", "dur": 10, "refs": ["CAST_CHAR_ZHOUYE_FULL_L1_COAT_3D.png"],
+      "key_prompt": "Uplifting dawn medium shot at the open bow of the river ferry as pale blue-gold first light of morning breaks across the wide calm river and faint mist lifts off the distant city skyline (clear dry dawn, ZERO rain), shot on 35mm lens. Standing relaxed at the bow railing with hands tucked comfortably into the pockets of his dark charcoal vintage wool overcoat (exact face and Look 1 from reference 1), he gazes forward into the brightening pale-gold morning horizon with a calm, light, unclouded gentle smile.",
+      "vid_prompt": "35mm lens, slow graceful orbital arc around him at the ferry bow as pale blue-gold dawn brightens across the wide river. Hands warm in his dark coat pockets, he inhales the crisp morning river air and smiles quietly toward the brightening horizon ahead."
+    },
+    {
+      "id": "V22", "dur": 5, "refs": [],
+      "key_prompt": "Sweeping aerial wide farewell shot high above the vast calm river bathed in clean pale blue-gold dawn light as faint morning mist dissipates (clear dry dawn, ZERO rain), shot on 24mm anamorphic lens. Far below, the vintage river ferry cuts steadily forward across the shimmering water, trailing one long straight crisp white wake line stretching straight toward the brightening golden horizon.",
+      "vid_prompt": "24mm wide aerial lens, slow majestic pull-back over the shimmering pale-gold dawn river as the lone vintage ferry glides smoothly forward leaving a long graceful white wake toward the brightening morning horizon."
+    }
+  ]
+}

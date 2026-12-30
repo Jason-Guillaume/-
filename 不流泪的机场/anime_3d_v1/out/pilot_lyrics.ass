@@ -1,0 +1,28 @@
+[Script Info]
+Title: 不流泪的机场 - 3D动态AI漫剧样片 (49s)
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Noto Serif CJK SC,48,&H00FFFFFF,&H000000FF,&H400A101C,&H8004060A,0,0,0,0,100,100,3.5,0,1,2.6,1.6,2,80,80,52,1
+Style: SceneTag,Noto Sans CJK SC,26,&H25F2F5FA,&H000000FF,&H500A101C,&H8004060A,0,0,0,0,100,100,5,0,1,1.6,1.0,7,68,60,44,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.40,0:00:04.00,SceneTag,,0,0,0,,{\fad(300,500)}深夜 · 强雷暴返航进近
+Dialogue: 1,0:00:33.40,0:00:37.20,SceneTag,,0,0,0,,{\fad(400,600)}破晓 · 停机坪
+Dialogue: 0,0:00:00.50,0:00:05.35,Lyric,,0,0,0,,{\fad(140,160)}爱 三万里程的孤单
+Dialogue: 0,0:00:05.80,0:00:08.95,Lyric,,0,0,0,,{\fad(140,160)}闪着等待的泪光
+Dialogue: 0,0:00:09.20,0:00:12.25,Lyric,,0,0,0,,{\fad(140,160)}眺望可能的远方
+Dialogue: 0,0:00:12.60,0:00:17.80,Lyric,,0,0,0,,{\fad(140,160)}Oh 爱 再远都在你身旁
+Dialogue: 0,0:00:18.20,0:00:21.85,Lyric,,0,0,0,,{\fad(140,160)}心疼了解的目光
+Dialogue: 0,0:00:22.25,0:00:25.45,Lyric,,0,0,0,,{\fad(140,160)}不流泪的机场
+Dialogue: 0,0:00:25.70,0:00:29.45,Lyric,,0,0,0,,{\fad(140,160)}划下或多或少的伤
+Dialogue: 0,0:00:29.95,0:00:33.20,Lyric,,0,0,0,,{\fad(140,160)}或真或假的谎
+Dialogue: 0,0:00:33.75,0:00:36.95,Lyric,,0,0,0,,{\fad(140,160)}只求不忘了我
+Dialogue: 0,0:00:37.20,0:00:41.40,Lyric,,0,0,0,,{\fad(140,160)}最真的模样
+Dialogue: 0,0:00:43.55,0:00:48.50,Lyric,,0,0,0,,{\fad(140,160)}最真的微笑
